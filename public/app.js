@@ -5,7 +5,7 @@
   // Backend Google Apps Script (apps-script/Code.gs) untuk GitHub Pages.
   // Tampal URL Web App (.../exec) di GAS_URL selepas deploy — biarkan kosong
   // untuk menggunakan snapshot statik sahaja (read-only di Pages).
-  const GAS_URL = "";
+  const GAS_URL = "https://script.google.com/macros/s/AKfycbwenUQVU9l8GJ2uTcLDBYYFWx10yBuqJeou_fdmPWQHZpNN0g-ljvdMbUGK-AlcFXpt/exec";
   const IS_PAGES = window.location.hostname.endsWith("github.io");
   const GAS_MODE = IS_PAGES && Boolean(GAS_URL);
   const EDITOR_KEY = "spm:editorName";

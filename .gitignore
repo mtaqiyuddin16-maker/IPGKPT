@@ -12,3 +12,5 @@ Thumbs.db
 *.pfx
 *.sqlite
 *.db
+# Backend Apps Script versi Sheets — lokal sahaja, jangan push
+apps-script/GoogleSheets/
