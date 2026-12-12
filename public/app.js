@@ -2536,7 +2536,7 @@
       els.loginForm.addEventListener("submit", async (event) => {
         event.preventDefault();
         const username = els.loginUsername ? els.loginUsername.value.trim() : "";
-        const password = els.loginPassword ? els.loginPassword.value : "";
+        const password = els.loginPassword ? els.loginPassword.value.trim() : "";
         const showError = (msg) => {
           if (els.loginError) {
             els.loginError.hidden = false;
@@ -2550,7 +2550,11 @@
             body: JSON.stringify({ username, password }),
           });
           if (!res.ok) {
-            showError("Username atau kata laluan tidak betul.");
+            showError(
+              res.status === 404
+                ? "Log masuk hanya boleh dilakukan pada pelayan lokal/LAN, bukan GitHub Pages. Buka http://localhost:3000/log-in untuk menyunting."
+                : "Username atau kata laluan tidak betul."
+            );
             return;
           }
           state.loggedIn = true;
