@@ -1,0 +1,1645 @@
+<!doctype html>
+<html lang="ms">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>TaHu Arkib USJ 7 — Kursus Sejarah &amp; Pedagogi</title>
+    <meta
+      name="description"
+      content="Arkib pembelajaran komuniti: kursus Sejarah Pendidikan di Malaysia dan Pedagogi Sekolah Rendah. Semua orang boleh membaca; pengemaskinian memerlukan log masuk."
+    />
+    <meta name="theme-color" content="#0a3528" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="icon" type="image/webp" href="/images/logo-arkib.webp" />
+    <link rel="apple-touch-icon" href="/images/logo-arkib.webp" />
+  </head>
+  <body>
+    <script>
+      (function () {
+        var path = window.location.pathname.replace(/\/+$/, "") || "/";
+        var weekMatch = path.match(
+          /^\/kursus\/(pedagogi-sekolah-rendah|pengajian-pendidikan-inklusif)\/minggu-\d{1,2}$/
+        );
+        document.body.dataset.view = weekMatch
+          ? "minggu"
+          : path === "/kursus"
+            ? "courses"
+            : path.indexOf("/kursus/pedagogi-sekolah-rendah") === 0
+              ? "pedagogi"
+              : path.indexOf("/kursus/pengajian-pendidikan-inklusif") === 0
+                ? "inklusif"
+                : path.indexOf("/kursus/sejarah-pendidikan-malaysia") === 0
+                  ? "sejarah"
+                  : path.indexOf("/takwim") === 0
+                    ? "takwim"
+                    : path.indexOf("/log-in") === 0
+                      ? "login"
+                      : "home";
+      })();
+    </script>
+    <a class="skip-link" href="#utama">Langkau ke kandungan</a>
+
+    <header class="site-header" id="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="/" aria-label="TaHu Arkib USJ 7 — kembali ke laman utama">
+          <span class="brand-mark" aria-hidden="true">
+            <img src="/images/logo-arkib.webp" alt="" width="512" height="512" decoding="async" />
+          </span>
+          <span class="brand-text">
+            <strong>TaHu Arkib</strong>
+            <small>USJ 7</small>
+          </span>
+        </a>
+
+        <nav class="site-nav" aria-label="Navigasi utama">
+          <a href="/#biodata" data-nav="home">Utama</a>
+          <div class="nav-drop" id="nav-drop">
+            <button
+              class="nav-drop-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-haspopup="true"
+              aria-controls="nav-drop-menu"
+            >
+              Kursus
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+            <div class="nav-drop-menu" id="nav-drop-menu" role="menu">
+              <a href="/kursus" role="menuitem" data-nav="courses">
+                <strong>Semua kursus</strong>
+                <span>Pilih kursus untuk diterokai</span>
+              </a>
+              <a href="/kursus/sejarah-pendidikan-malaysia" role="menuitem" data-nav="sejarah">
+                <strong>Sejarah Pendidikan di Malaysia</strong>
+                <span>14 minggu · EDUP7013</span>
+              </a>
+              <a href="/kursus/pedagogi-sekolah-rendah" role="menuitem" data-nav="pedagogi">
+                <strong>Pedagogi Sekolah Rendah</strong>
+                <span>14 minggu · PSRP7023</span>
+              </a>
+              <a href="/kursus/pengajian-pendidikan-inklusif" role="menuitem" data-nav="inklusif">
+                <strong>Pengajian Pendidikan Inklusif</strong>
+                <span>14 minggu · PKUK7043</span>
+              </a>
+              <a href="/kursus#kursus-psikologi" role="menuitem">
+                <strong>Psikologi Pendidikan</strong>
+                <span>14 minggu · EDUP7023</span>
+              </a>
+              <a href="/kursus/kurikulum-sekolah-rendah" role="menuitem" data-nav="kurikulum">
+                <strong>Kurikulum Sekolah Rendah</strong>
+                <span>14 minggu · PSRK7013</span>
+              </a>
+              <a href="/kursus#kursus-kokurikulum" role="menuitem">
+                <strong>Pengurusan Kokurikulum</strong>
+                <span>14 minggu · MPU7011</span>
+              </a>
+            </div>
+          </div>
+          <div class="nav-drop" id="takwim-drop">
+            <button
+              class="nav-drop-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-haspopup="true"
+              aria-controls="takwim-drop-menu"
+            >
+              Takwim
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+            <div class="nav-drop-menu takwim-drop-menu" id="takwim-drop-menu" role="menu">
+              <a href="/takwim" role="menuitem" data-nav="takwim">
+                <strong>Kalender 2027 penuh</strong>
+                <span>Januari hingga Disember 2027</span>
+              </a>
+              <a href="/takwim#bulan-2026-12" role="menuitem"><strong>Disember 2026</strong><span>31 hari · sebelum Januari 2027</span></a>
+              <a href="/takwim#bulan-1" role="menuitem"><strong>Januari 2027</strong><span>31 hari</span></a>
+              <a href="/takwim#bulan-2" role="menuitem"><strong>Februari 2027</strong><span>28 hari</span></a>
+              <a href="/takwim#bulan-3" role="menuitem"><strong>Mac 2027</strong><span>31 hari</span></a>
+              <a href="/takwim#bulan-4" role="menuitem"><strong>April 2027</strong><span>30 hari</span></a>
+              <a href="/takwim#bulan-5" role="menuitem"><strong>Mei 2027</strong><span>31 hari</span></a>
+              <a href="/takwim#bulan-6" role="menuitem"><strong>Jun 2027</strong><span>30 hari</span></a>
+              <a href="/takwim#bulan-7" role="menuitem"><strong>Julai 2027</strong><span>31 hari</span></a>
+              <a href="/takwim#bulan-8" role="menuitem"><strong>Ogos 2027</strong><span>31 hari</span></a>
+              <a href="/takwim#bulan-9" role="menuitem"><strong>September 2027</strong><span>30 hari</span></a>
+              <a href="/takwim#bulan-10" role="menuitem"><strong>Oktober 2027</strong><span>31 hari</span></a>
+              <a href="/takwim#bulan-11" role="menuitem"><strong>November 2027</strong><span>30 hari</span></a>
+              <a href="/takwim#bulan-12" role="menuitem"><strong>Disember 2027</strong><span>31 hari</span></a>
+            </div>
+          </div>
+          <div class="nav-drop" id="individu-drop">
+            <button
+              class="nav-drop-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-haspopup="true"
+              aria-controls="individu-drop-menu"
+            >
+              Individu
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+            <div class="nav-drop-menu" id="individu-drop-menu" role="menu">
+              <a href="/individu/taqi" role="menuitem"><strong>Taqi</strong><span>Diari peribadi Taqi</span></a>
+              <a href="/individu/huzaifa" role="menuitem"><strong>Huzaifa</strong><span>Diari peribadi Huzaifa</span></a>
+            </div>
+          </div>
+          <div class="nav-drop" id="kumpulan-drop">
+            <button
+              class="nav-drop-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-haspopup="true"
+              aria-controls="kumpulan-drop-menu"
+            >
+              Kumpulan
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+            <div class="nav-drop-menu" id="kumpulan-drop-menu" role="menu">
+              <a href="/kumpulan/kumpulan-1" role="menuitem"><strong>Kumpulan TaHu</strong><span>Diari Kumpulan TaHu</span></a>
+            </div>
+          </div>
+          <a href="/game" data-nav="game">Game</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            class="btn btn-ghost nav-toggle"
+            type="button"
+            id="nav-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            aria-label="Buka menu navigasi"
+          >
+            <span class="nav-toggle-icon" aria-hidden="true">
+              <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+                <path d="M4 7h16" /><path d="M4 12h16" /><path d="M4 17h16" />
+              </svg>
+              <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+                <path d="M6 6l12 12" /><path d="M18 6 6 18" />
+              </svg>
+            </span>
+          </button>
+          <a class="btn btn-ghost" href="/log-in" id="login-link">Log In</a>
+          <button class="btn btn-solid" type="button" id="edit-btn" aria-pressed="false">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 20h9" /><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z" />
+              </svg>
+            </span>
+            <span class="btn-label" id="edit-btn-label">Sunting</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-nav" id="mobile-nav" hidden>
+        <nav aria-label="Navigasi mudah alih">
+          <a href="/#biodata" data-nav="home">
+            <span>Utama</span>
+            <small>Profil penyunting arkib</small>
+          </a>
+          <a href="/kursus" data-nav="courses">
+            <span>Semua kursus</span>
+            <small>Pilih kursus untuk diterokai</small>
+          </a>
+          <a href="/kursus/sejarah-pendidikan-malaysia" data-nav="sejarah">
+            <span>Sejarah Pendidikan di Malaysia</span>
+            <small>14 minggu · EDUP7013</small>
+          </a>
+          <a href="/kursus/pedagogi-sekolah-rendah" data-nav="pedagogi">
+            <span>Pedagogi Sekolah Rendah</span>
+            <small>14 minggu · PSRP7023</small>
+          </a>
+          <a href="/kursus/pengajian-pendidikan-inklusif" data-nav="inklusif">
+            <span>Pengajian Pendidikan Inklusif</span>
+            <small>14 minggu · PKUK7043</small>
+          </a>
+          <a href="/kursus#kursus-psikologi">
+            <span>Psikologi Pendidikan</span>
+            <small>14 minggu · EDUP7023</small>
+          </a>
+          <a href="/kursus/kurikulum-sekolah-rendah" data-nav="kurikulum">
+            <span>Kurikulum Sekolah Rendah</span>
+            <small>14 minggu · PSRK7013</small>
+          </a>
+          <a href="/kursus#kursus-kokurikulum">
+            <span>Pengurusan Kokurikulum</span>
+            <small>14 minggu · MPU7011</small>
+          </a>
+          <a href="/takwim" data-nav="takwim">
+            <span>Takwim 2027</span>
+            <small>Kalender penuh Januari hingga Disember 2027</small>
+          </a>
+          <a href="/individu/taqi">
+            <span>Individu · Taqi</span>
+            <small>Diari peribadi Taqi</small>
+          </a>
+          <a href="/individu/huzaifa">
+            <span>Individu · Huzaifa</span>
+            <small>Diari peribadi Huzaifa</small>
+          </a>
+          <a href="/kumpulan/kumpulan-1">
+            <span>Kumpulan TaHu</span>
+            <small>Diari Kumpulan TaHu</small>
+          </a>
+          <a href="/game" data-nav="game">
+            <span>Game</span>
+            <small>Space Shooter · Level 1–10</small>
+          </a>
+          <a href="/log-in" id="mobile-login-link">
+            <span>Log In</span>
+            <small>Masuk dengan akaun anda</small>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="edit-bar" id="edit-bar" hidden>
+      <div class="shell edit-bar-inner">
+        <span class="edit-status"><span class="pulse" aria-hidden="true"></span> Mod sunting</span>
+        <label class="editor-name">
+          <span>Nama anda</span>
+          <input id="editor-name" type="text" maxlength="40" placeholder="Pilihan sahaja" autocomplete="nickname" />
+        </label>
+        <span class="edit-hint" id="edit-hint">Klik mana-mana teks untuk mengubah.</span>
+        <div class="edit-actions">
+          <button class="btn btn-ghost-light" type="button" id="cancel-btn">Batal</button>
+          <button class="btn btn-gold" type="button" id="save-btn">Simpan perubahan</button>
+        </div>
+      </div>
+    </div>
+
+    <main id="utama">
+      <section class="intro-video" id="home-hero" data-view-only="home" aria-labelledby="hero-title">
+        <canvas id="particle-canvas" aria-hidden="true"></canvas>
+        <div class="intro-vignette" aria-hidden="true"></div>
+        <img class="hero-ship" id="hero-ship" src="/images/kapal-angkasa.webp" alt="" width="560" height="197" decoding="async" aria-hidden="true" />
+        <div class="shell intro-inner">
+          <div class="intro-copy">
+            <p class="kicker" id="hero-kicker">Arkib pembelajaran · Sejak 1816</p>
+            <h1 id="hero-title">TaHu Arkib USJ 7</h1>
+            <p class="lead" id="hero-lead"></p>
+            <div class="intro-actions">
+              <a class="btn btn-gold" href="/kursus">
+                Terokai kursus
+                <span class="icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14" /><path d="m13 6 6 6-6 6" />
+                  </svg>
+                </span>
+              </a>
+              <a class="btn btn-ghost-light" href="#biodata">Lihat biodata</a>
+            </div>
+            <div class="hero-meta intro-meta">
+              <span id="updated-line">Memuatkan arkib…</span>
+              <span class="dot" aria-hidden="true"></span>
+              <span class="open-badge"><span class="live-dot" aria-hidden="true"></span> Terbuka untuk dibaca</span>
+            </div>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#biodata" aria-label="Tatal ke bahagian biodata">
+          <span>Biodata</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 4v16" /><path d="m6 14 6 6 6-6" />
+          </svg>
+        </a>
+      </section>
+
+      <section class="section course-index" id="kursus-senarai" data-view-only="courses" aria-labelledby="courses-heading" hidden>
+        <div class="shell">
+          <header class="page-hero">
+            <p class="eyebrow" id="courses-eyebrow">Kursus terbuka</p>
+            <h1 id="courses-heading">Pilih kursus anda</h1>
+            <p class="section-lead" id="courses-lead">
+              Enam kursus dalam satu arkib komuniti — empat kursus terbuka dan dua kursus baharu yang akan datang. Setiap kursus boleh dibaca secara bebas, dan sesiapa yang mempunyai pautan boleh menambah atau membetulkan kandungan.
+            </p>
+          </header>
+
+          <div class="course-grid">
+            <a class="course-card" href="/kursus/sejarah-pendidikan-malaysia">
+              <span class="course-num" aria-hidden="true">01</span>
+              <div class="course-card-body">
+                <p class="course-kicker" id="card-sejarah-kicker">Kursus teras</p>
+                <h2 id="card-sejarah-title">Sejarah Pendidikan di Malaysia</h2>
+                <p id="card-sejarah-text">
+                  Jejak pendidikan daripada pondok dan surau, sekolah vernakular dan laporan dasar, hingga bilik darjah digital dan Rancangan Pendidikan Malaysia 2026–2035.
+                </p>
+                <dl class="course-stats">
+                  <div><dt>Minggu</dt><dd id="card-sejarah-minggu">14</dd></div>
+                  <div><dt>Kod</dt><dd id="card-sejarah-kod">EDUP7013</dd></div>
+                  <div><dt>Kredit</dt><dd id="card-sejarah-kredit">3</dd></div>
+                </dl>
+              </div>
+              <span class="course-go">
+                Masuk kursus
+                <span class="icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14" /><path d="m13 6 6 6-6 6" />
+                  </svg>
+                </span>
+              </span>
+            </a>
+
+            <a class="course-card course-card-alt" href="/kursus/pedagogi-sekolah-rendah">
+              <span class="course-num" aria-hidden="true">02</span>
+              <div class="course-card-body">
+                <p class="course-kicker" id="card-pedagogi-kicker">Kursus pedagogi</p>
+                <h2 id="card-pedagogi-title">Pedagogi Sekolah Rendah</h2>
+                <p id="card-pedagogi-text">
+                  Asas mengajar murid sekolah rendah: pembelajaran berpusatkan murid, pengurusan bilik darjah, pentaksiran bilik darjah dan pembelajaran abad ke-21.
+                </p>
+                <dl class="course-stats">
+                  <div><dt>Minggu</dt><dd id="card-pedagogi-minggu">14</dd></div>
+                  <div><dt>Kod</dt><dd id="card-pedagogi-kod">PSRP7023</dd></div>
+                  <div><dt>Kredit</dt><dd id="card-pedagogi-kredit">3</dd></div>
+                </dl>
+              </div>
+              <span class="course-go">
+                Masuk kursus
+                <span class="icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14" /><path d="m13 6 6 6-6 6" />
+                  </svg>
+                </span>
+              </span>
+            </a>
+
+            <a class="course-card course-card-alt" href="/kursus/pengajian-pendidikan-inklusif">
+              <span class="course-num" aria-hidden="true">03</span>
+              <div class="course-card-body">
+                <p class="course-kicker" id="card-inklusif-kicker">Kursus baharu</p>
+                <h2 id="card-inklusif-title">Pengajian Pendidikan Inklusif</h2>
+                <p id="card-inklusif-text">
+                  Kursus berkaitan pengajian pendidikan inklusif: memahami murid
+                  berkeperluan pendidikan khas, pembelajaran bersama dalam kelas arus
+                  perdana, dan sokongan inklusif di sekolah untuk semua murid.
+                </p>
+                <dl class="course-stats">
+                  <div><dt>Minggu</dt><dd id="card-inklusif-minggu">14</dd></div>
+                  <div><dt>Kod</dt><dd id="card-inklusif-kod">PKUK7043</dd></div>
+                  <div><dt>Kredit</dt><dd id="card-inklusif-kredit">3</dd></div>
+                </dl>
+              </div>
+              <span class="course-go">
+                Masuk kursus
+                <span class="icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14" /><path d="m13 6 6 6-6 6" />
+                  </svg>
+                </span>
+              </span>
+            </a>
+
+            <div class="course-card course-card-soon" id="kursus-psikologi" aria-label="Psikologi Pendidikan — akan datang">
+              <span class="course-num" aria-hidden="true">04</span>
+              <div class="course-card-body">
+                <p class="course-kicker" id="card-psikologi-kicker">Kursus baharu</p>
+                <h2 id="card-psikologi-title">Psikologi Pendidikan</h2>
+                <p id="card-psikologi-text">
+                  Kursus berkaitan psikologi pendidikan: memahami perkembangan murid,
+                  proses pembelajaran, motivasi, emosi dan sosial, serta bagaimana guru
+                  dapat menyokong pembelajaran yang berkesan.
+                </p>
+                <dl class="course-stats">
+                  <div><dt>Minggu</dt><dd id="card-psikologi-minggu">14</dd></div>
+                  <div><dt>Kod</dt><dd id="card-psikologi-kod">EDUP7023</dd></div>
+                  <div><dt>Kredit</dt><dd id="card-psikologi-kredit">3</dd></div>
+                </dl>
+              </div>
+              <span class="course-go">
+                Akan datang
+                <span class="icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="9" /><path d="M12 7v5l3.5 2" />
+                  </svg>
+                </span>
+              </span>
+            </div>
+
+            <a class="course-card" href="/kursus/kurikulum-sekolah-rendah">
+              <span class="course-num" aria-hidden="true">05</span>
+              <div class="course-card-body">
+                <p class="course-kicker" id="card-kurikulum-kicker">Kursus kurikulum</p>
+                <h2 id="card-kurikulum-title">Kurikulum Sekolah Rendah</h2>
+                <p id="card-kurikulum-text">
+                  Memahami dan menganalisis kurikulum sekolah rendah: konsep dan reka
+                  bentuk kurikulum, kurikulum bahasa, pengurusan dan perancangan
+                  kurikulum sekolah, serta isu dan cabaran pendidikan semasa.
+                </p>
+                <dl class="course-stats">
+                  <div><dt>Minggu</dt><dd id="card-kurikulum-minggu">14</dd></div>
+                  <div><dt>Kod</dt><dd id="card-kurikulum-kod">PSRK7013</dd></div>
+                  <div><dt>Kredit</dt><dd id="card-kurikulum-kredit">3</dd></div>
+                </dl>
+              </div>
+              <span class="course-go">
+                Masuk kursus
+                <span class="icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14" /><path d="m13 6 6 6-6 6" />
+                  </svg>
+                </span>
+              </span>
+            </a>
+
+            <div class="course-card course-card-alt course-card-soon" id="kursus-kokurikulum" aria-label="Pengurusan Kokurikulum — akan datang">
+              <span class="course-num" aria-hidden="true">06</span>
+              <div class="course-card-body">
+                <p class="course-kicker" id="card-kokurikulum-kicker">Kursus baharu</p>
+                <h2 id="card-kokurikulum-title">Pengurusan Kokurikulum</h2>
+                <p id="card-kokurikulum-text">
+                  Kursus berkaitan pengurusan kokurikulum: memahami perancangan,
+                  pelaksanaan dan pentaksiran aktiviti kokurikulum yang menyokong
+                  pembangunan sahsiah, bakat dan kepimpinan murid.
+                </p>
+                <dl class="course-stats">
+                  <div><dt>Minggu</dt><dd id="card-kokurikulum-minggu">14</dd></div>
+                  <div><dt>Kod</dt><dd id="card-kokurikulum-kod">MPU7011</dd></div>
+                  <div><dt>Kredit</dt><dd id="card-kokurikulum-kredit">3</dd></div>
+                </dl>
+              </div>
+              <span class="course-go">
+                Akan datang
+                <span class="icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="9" /><path d="M12 7v5l3.5 2" />
+                  </svg>
+                </span>
+              </span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="page-banner" data-view-only="sejarah" aria-labelledby="sejarah-heading" hidden>
+        <div class="shell">
+          <div class="sejarah-banner-layout">
+            <div class="sejarah-banner-text">
+              <a class="breadcrumb" href="/kursus">Semua kursus</a>
+              <p class="eyebrow" id="sejarah-eyebrow">Kursus 01 · Sejarah</p>
+              <h1 id="sejarah-heading">Sejarah Pendidikan di Malaysia</h1>
+              <p class="section-lead" id="sejarah-lead">
+                Daripada pondok dan sekolah vernakular hingga dasar pendidikan negara dan bilik darjah digital. Telusuri garis masa, baca artikel dan uji pengetahuan anda.
+              </p>
+            </div>
+            <div class="lecturer-block">
+              <img class="lecturer-photo" src="/images/dr-santhi.webp" alt="Dr Santhi A/P Letchumanan" width="760" height="873" decoding="async" />
+              <div class="lecturer-text">
+                <p class="lecturer-name" id="lecturer-name">DR SANTHI A/P LETCHUMANAN</p>
+                <p class="lecturer-role" id="lecturer-role">Pensyarah Akademik</p>
+                <p class="lecturer-dept" id="lecturer-department">Jabatan Sains Sosial</p>
+                <p class="lecturer-inst" id="lecturer-institute">IPGM Kampus Pendidikan Teknik</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="garis-masa" data-view-only="sejarah" aria-labelledby="timeline-heading" hidden>
+        <div class="shell">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow" id="timeline-eyebrow">Jejak masa</p>
+              <h2 id="timeline-heading">Garis masa pendidikan</h2>
+              <p class="section-lead" id="timeline-lead">
+                Peristiwa-peristiwa penting yang membentuk sekolah, kurikulum dan dasar pendidikan negara.
+              </p>
+            </div>
+            <button class="btn btn-outline only-editing" type="button" data-add="era">+ Tambah era</button>
+          </div>
+          <div class="timeline" id="timeline"></div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="artikel" data-view-only="sejarah" aria-labelledby="articles-heading" hidden>
+        <div class="shell">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow" id="articles-eyebrow">Bacaan lanjut</p>
+              <h2 id="articles-heading">Artikel &amp; catatan</h2>
+              <p class="section-lead" id="articles-lead">
+                Cerita yang mendalami dokumen, tokoh dan perdebatan dalam sejarah pendidikan Malaysia.
+              </p>
+            </div>
+            <button class="btn btn-outline only-editing" type="button" data-add="article">+ Tambah artikel</button>
+          </div>
+          <div class="cards" id="articles"></div>
+        </div>
+      </section>
+
+      <section class="page-banner" data-view-only="pedagogi" aria-labelledby="pedagogi-heading" hidden>
+        <div class="shell">
+          <a class="breadcrumb" href="/kursus">Semua kursus</a>
+          <p class="eyebrow" id="pedagogi-eyebrow">Kursus 02 · Pedagogi</p>
+          <h1 id="pedagogi-heading">Pedagogi Sekolah Rendah</h1>
+          <p class="section-lead" id="pedagogi-lead">
+            Asas mengajar murid sekolah rendah: memahami kanak-kanak, merancang pembelajaran aktif, mengurus bilik darjah dan menilai untuk belajar.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="pecahan-minggu" data-view-only="pedagogi" aria-labelledby="minggu-heading" hidden>
+        <div class="shell">
+          <div class="weeks-menu-panel" id="minggu-pedagogi">
+            <div class="weeks-menu-head">
+              <div>
+                <p class="weeks-menu-eyebrow" id="pedagogi-panel-eyebrow">Kursus 02 · Pedagogi Sekolah Rendah · PSRP7023</p>
+                <h2 id="minggu-heading">Di bawah Pedagogi: Minggu 1 hingga 14</h2>
+                <p id="pedagogi-panel-lead"> laman baharu yang berasingan. Pilih minggu untuk
+                  membuka laman minggu tersebut — Minggu 1 disertakan dengan PDF borang kursus.
+                </p>
+              </div>
+              <a class="btn btn-gold" href="/kursus/pedagogi-sekolah-rendah/minggu-1">Mula Minggu 1</a>
+            </div>
+
+            <div class="panel-doc">
+              <div>
+                <p class="panel-doc-eyebrow" id="pedagogi-doc-eyebrow">Dokumen kursus</p>
+                <h3 class="panel-doc-title" id="pedagogi-doc-title">Borang Maklumat Kursus PSRP7023</h3>
+                <p class="panel-doc-text" id="pedagogi-doc-text">
+                  Pedagogi Sekolah Rendah (Primary School Pedagogy) · Kod PSRP7023 ·
+                  Klasifikasi Teras · Nilai kredit 3
+                </p>
+              </div>
+              <div class="panel-doc-actions">
+                <a class="btn btn-gold" href="/docs/psrp7023-pedagogi-sekolah-rendah.pdf" target="_blank" rel="noopener noreferrer">Lihat PDF</a>
+                <a class="btn btn-ghost-light" href="/docs/psrp7023-pedagogi-sekolah-rendah.pdf" download>Muat turun PDF</a>
+              </div>
+            </div>
+
+            <ol class="week-menu-list" id="kursus-minggu-list">
+              <li class="week-menu-loading">Memuatkan senarai Minggu 1 hingga 14…</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="section week-detail-section" id="laman-minggu" data-view-only="minggu" aria-labelledby="week-title" hidden>
+        <div class="shell">
+          <a class="breadcrumb" id="week-breadcrumb" href="/kursus/pedagogi-sekolah-rendah">Pedagogi Sekolah Rendah</a>
+          <p class="eyebrow" id="week-eyebrow">Pedagogi Sekolah Rendah</p>
+          <h1 class="week-detail-title week-title" id="week-title">Minggu</h1>
+          <p class="lead week-detail-lead week-details" id="week-details"></p>
+
+          <div class="week-explain" id="week-explain-content" hidden></div>
+
+          <p class="week-no-file" id="week-no-file" hidden>
+            Bahan PDF untuk minggu ini akan dikemas kini.
+          </p>
+
+          <nav class="week-pager" aria-label="Navigasi minggu">
+            <a class="btn btn-ghost" id="week-prev" href="/kursus/pedagogi-sekolah-rendah">← Minggu sebelumnya</a>
+            <a class="btn btn-ghost" id="week-all" href="/kursus/pedagogi-sekolah-rendah#minggu-pedagogi">Semua minggu</a>
+            <a class="btn btn-ghost" id="week-next" href="/kursus/pedagogi-sekolah-rendah">Minggu berikutnya →</a>
+          </nav>
+        </div>
+      </section>
+
+      <section class="section" id="kursus-pedagogi" data-view-only="pedagogi" aria-labelledby="pedagogi-topik-heading" hidden>
+        <div class="shell">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow" id="pedagogi-topik-eyebrow">Topik kursus</p>
+              <h2 id="pedagogi-topik-heading">Asas pedagogi sekolah rendah</h2>
+              <p class="section-lead" id="pedagogi-topik-lead">
+                Lima topik permulaan. Klik mana-mana kad untuk membaca nota penuh.
+              </p>
+            </div>
+            <button class="btn btn-outline only-editing" type="button" data-add="article" data-course="pedagogi">+ Tambah topik</button>
+          </div>
+          <div class="cards" id="pedagogi-articles"></div>
+        </div>
+      </section>
+
+      <section class="section section-alt references" data-view-only="pedagogi" aria-labelledby="pedagogi-ref-heading" hidden>
+        <div class="shell">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow" id="pedagogi-ref-eyebrow">Untuk dipercayai</p>
+              <h2 id="pedagogi-ref-heading">Rujukan pedagogi</h2>
+              <p class="section-lead" id="pedagogi-ref-lead">
+                Sumber rujukan asas untuk topik pengajaran dan pembelajaran sekolah rendah.
+              </p>
+            </div>
+          </div>
+          <div class="ref-grid">
+            <a class="ref-card" href="https://www.moe.gov.my/" target="_blank" rel="noopener noreferrer">
+              <span class="ref-number">01</span>
+              <strong id="ped-ref1-title">Kementerian Pendidikan Malaysia</strong>
+              <span id="ped-ref1-desc">Dasar, kurikulum dan panduan pengajaran</span>
+            </a>
+            <a class="ref-card" href="https://bpk.moe.gov.my/" target="_blank" rel="noopener noreferrer">
+              <span class="ref-number">02</span>
+              <strong id="ped-ref2-title">Bahagian Pembangunan Kurikulum</strong>
+              <span id="ped-ref2-desc">Dokumen kurikulum KSSR dan panduan PdP</span>
+            </a>
+            <a class="ref-card" href="https://www.moe.gov.my/" target="_blank" rel="noopener noreferrer">
+              <span class="ref-number">03</span>
+              <strong id="ped-ref3-title">Pentaksiran Bilik Darjah</strong>
+              <span id="ped-ref3-desc">Panduan pentaksiran berterusan sekolah rendah</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="page-banner" data-view-only="kurikulum" aria-labelledby="kurikulum-heading" hidden>
+        <div class="shell">
+          <a class="breadcrumb" href="/kursus">Semua kursus</a>
+          <p class="eyebrow" id="kurikulum-eyebrow">Kursus 05 · Kurikulum</p>
+          <h1 id="kurikulum-heading">Kurikulum Sekolah Rendah</h1>
+          <p class="section-lead" id="kurikulum-lead">
+            Pemahaman dan analisis kurikulum sekolah rendah: konsep dan reka bentuk
+            kurikulum, kurikulum bahasa, pengurusan dan perancangan kurikulum sekolah,
+            serta isu dan cabaran pendidikan semasa.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="pecahan-minggu-kurikulum" data-view-only="kurikulum" aria-labelledby="kurikulum-minggu-heading" hidden>
+        <div class="shell">
+          <div class="weeks-menu-panel" id="minggu-kurikulum">
+            <div class="weeks-menu-head">
+              <div>
+                <p class="weeks-menu-eyebrow" id="kurikulum-panel-eyebrow">Kursus 05 · Kurikulum Sekolah Rendah · PSRK7013</p>
+                <h2 id="kurikulum-minggu-heading">Di bawah Kurikulum: Minggu 1 hingga 14</h2>
+                <p id="kurikulum-panel-lead">
+                  Setiap minggu ialah laman baharu yang berasingan. Pilih minggu untuk
+                  membuka laman minggu tersebut — Minggu 1 disertakan dengan PDF borang
+                  maklumat kursus (MK).
+                </p>
+              </div>
+              <a class="btn btn-gold" href="/kursus/kurikulum-sekolah-rendah/minggu-1">Mula Minggu 1</a>
+            </div>
+
+            <div class="panel-doc">
+              <div>
+                <p class="panel-doc-eyebrow" id="kurikulum-doc-eyebrow">Dokumen kursus (MK)</p>
+                <h3 class="panel-doc-title" id="kurikulum-doc-title">Borang Maklumat Kursus PSRK7013</h3>
+                <p class="panel-doc-text" id="kurikulum-doc-text">
+                  Kurikulum Sekolah Rendah (Primary School Curriculum) · Kod PSRK7013 ·
+                  Klasifikasi Teras · Nilai kredit 3 · Berkuat kuasa November 2026
+                </p>
+              </div>
+              <div class="panel-doc-actions">
+                <a class="btn btn-gold" href="/docs/mk-psrk7013-kurikulum-sekolah-rendah.pdf" target="_blank" rel="noopener noreferrer">Lihat PDF</a>
+                <a class="btn btn-ghost-light" href="/docs/mk-psrk7013-kurikulum-sekolah-rendah.pdf" download>Muat turun PDF</a>
+              </div>
+            </div>
+
+            <ol class="week-menu-list" id="kurikulum-minggu-list">
+              <li class="week-menu-loading">Memuatkan senarai Minggu 1 hingga 14…</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="kursus-kurikulum-topik" data-view-only="kurikulum" aria-labelledby="kurikulum-topik-heading" hidden>
+        <div class="shell">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow" id="kurikulum-topik-eyebrow">Topik kursus</p>
+              <h2 id="kurikulum-topik-heading">Terokai kurikulum sekolah rendah</h2>
+              <p class="section-lead" id="kurikulum-topik-lead">
+                Lima topik mengikut kerangka kandungan kursus. Klik mana-mana kad untuk membaca nota penuh.
+              </p>
+            </div>
+            <button class="btn btn-outline only-editing" type="button" data-add="article" data-course="kurikulum">+ Tambah topik</button>
+          </div>
+          <div class="cards" id="kurikulum-articles"></div>
+        </div>
+      </section>
+
+      <section class="section section-alt references" data-view-only="kurikulum" aria-labelledby="kurikulum-ref-heading" hidden>
+        <div class="shell">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow" id="kurikulum-ref-eyebrow">Untuk dipercayai</p>
+              <h2 id="kurikulum-ref-heading">Rujukan kurikulum</h2>
+              <p class="section-lead" id="kurikulum-ref-lead">
+                Sumber rujukan asas untuk kurikulum sekolah rendah dan Kurikulum Persekolahan 2027.
+              </p>
+            </div>
+          </div>
+          <div class="ref-grid">
+            <a class="ref-card" href="https://bpk.moe.gov.my/kurikulum/kp2027" target="_blank" rel="noopener noreferrer">
+              <span class="ref-number">01</span>
+              <strong id="kur-ref1-title">Kurikulum Persekolahan 2027</strong>
+              <span id="kur-ref1-desc">Dokumen kurikulum baharu · Bahagian Pembangunan Kurikulum</span>
+            </a>
+            <a class="ref-card" href="https://bpk.moe.gov.my/" target="_blank" rel="noopener noreferrer">
+              <span class="ref-number">02</span>
+              <strong id="kur-ref2-title">Bahagian Pembangunan Kurikulum</strong>
+              <span id="kur-ref2-desc">Sumber khusus kursus ini · Dokumen kurikulum KSSR</span>
+            </a>
+            <a class="ref-card" href="https://www.moe.gov.my/" target="_blank" rel="noopener noreferrer">
+              <span class="ref-number">03</span>
+              <strong id="kur-ref3-title">Kementerian Pendidikan Malaysia</strong>
+              <span id="kur-ref3-desc">Dasar dan hala tuju pendidikan negara</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="page-banner" data-view-only="inklusif" aria-labelledby="inklusif-heading" hidden>
+        <div class="shell">
+          <a class="breadcrumb" href="/kursus">Semua kursus</a>
+          <p class="eyebrow" id="inklusif-eyebrow">Kursus 03 · Inklusif</p>
+          <h1 id="inklusif-heading">Pengajian Pendidikan Inklusif</h1>
+          <p class="section-lead" id="inklusif-lead">
+            Pengenalan pendidikan inklusif, teori dan dasarnya di Malaysia, model
+            pengajaran dan pembelajaran inklusif, kepelbagaian murid, pengurusan bilik
+            darjah inklusif, sosioemosi dan tingkah laku, serta isu dan cabaran dalam
+            pendidikan inklusif.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="pecahan-minggu-inklusif" data-view-only="inklusif" aria-labelledby="inklusif-minggu-heading" hidden>
+        <div class="shell">
+          <div class="weeks-menu-panel" id="minggu-inklusif">
+            <div class="weeks-menu-head">
+              <div>
+                <p class="weeks-menu-eyebrow" id="inklusif-panel-eyebrow">Kursus 03 · Pengajian Pendidikan Inklusif · PKUK7043</p>
+                <h2 id="inklusif-minggu-heading">Di bawah Inklusif: Minggu 1 hingga 14</h2>
+                <p id="inklusif-panel-lead"> laman baharu yang berasingan. Pilih minggu untuk
+                  membuka laman minggu tersebut — borang maklumat kursus disertakan di bawah.
+                </p>
+              </div>
+              <a class="btn btn-gold" href="/kursus/pengajian-pendidikan-inklusif/minggu-1">Mula Minggu 1</a>
+            </div>
+
+            <div class="panel-doc">
+              <div>
+                <p class="panel-doc-eyebrow" id="inklusif-doc-eyebrow">Dokumen kursus</p>
+                <h3 class="panel-doc-title" id="inklusif-doc-title">Borang Maklumat Kursus PKUK7043</h3>
+                <p class="panel-doc-text" id="inklusif-doc-text">
+                  Pengajian Pendidikan Inklusif (Inclusive Education Studies) · Kod PKUK7043 ·
+                  Klasifikasi Elective (core) · Nilai kredit 3
+                </p>
+              </div>
+              <div class="panel-doc-actions">
+                <a class="btn btn-gold" href="/docs/pkuk7043-pengajian-pendidikan-inklusif.pdf" target="_blank" rel="noopener noreferrer">Lihat PDF</a>
+                <a class="btn btn-ghost-light" href="/docs/pkuk7043-pengajian-pendidikan-inklusif.pdf" download>Muat turun PDF</a>
+              </div>
+            </div>
+
+            <ol class="week-menu-list" id="inklusif-minggu-list">
+              <li class="week-menu-loading">Memuatkan senarai Minggu 1 hingga 14…</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt references" data-view-only="inklusif" aria-labelledby="inklusif-ref-heading" hidden>
+        <div class="shell">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow" id="inklusif-ref-eyebrow">Untuk dipercayai</p>
+              <h2 id="inklusif-ref-heading">Rujukan inklusif</h2>
+              <p class="section-lead" id="inklusif-ref-lead">
+                Sumber rujukan asas untuk pengajian pendidikan inklusif.
+              </p>
+            </div>
+          </div>
+          <div class="ref-grid">
+            <a class="ref-card" href="https://udlguidelines.cast.org/" target="_blank" rel="noopener noreferrer">
+              <span class="ref-number">01</span>
+              <strong id="ink-ref1-title">CAST UDL Guidelines</strong>
+              <span id="ink-ref1-desc">Prinsip Universal Design for Learning (versi 3.0)</span>
+            </a>
+            <div class="ref-card">
+              <span class="ref-number">02</span>
+              <strong id="ink-ref2-title">Garis Panduan Program Pendidikan Inklusif MBPK</strong>
+              <span id="ink-ref2-desc">Edisi 2018 · Bahagian Pendidikan Khas, KPM</span>
+            </div>
+            <div class="ref-card">
+              <span class="ref-number">03</span>
+              <strong id="ink-ref3-title">Tomlinson (2023) — The Differentiated Classroom</strong>
+              <span id="ink-ref3-desc">Pengajaran terbeza untuk semua murid · ASCD</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="page-banner" data-view-only="takwim" aria-labelledby="takwim-heading" hidden>
+        <div class="shell">
+          <p class="eyebrow" id="takwim-eyebrow">Menu baharu · Takwim</p>
+          <h1 id="takwim-heading">Takwim 2027</h1>
+          <p class="section-lead" id="takwim-lead">
+            Kalender dari Disember 2026 hingga Disember 2027 — Disember 2026 disertakan
+            sebelum Januari 2027. Pilih bulan dalam menu Takwim di bahagian atas laman
+            untuk terus ke bulan berkenaan.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="kalender-2027" data-view-only="takwim" aria-labelledby="kalender-heading" hidden>
+        <div class="shell">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow" id="cal-eyebrow">Kalender tahunan</p>
+              <h2 id="kalender-heading">Disember 2026 hingga Disember 2027</h2>
+              <p class="section-lead" id="cal-lead">
+                Satu bulan dipaparkan pada satu masa, bermula Disember 2026 dan
+                kemudian Januari 2027. Tekan <strong>Bulan seterusnya</strong> untuk
+                ke bulan berikutnya hingga Disember 2027, dan tekan mana-mana tarikh untuk melihat maklumat peristiwa
+                pada tarikh itu. Hari Sabtu ditandakan dengan warna emas dan hari Ahad
+                dengan warna merah.
+              </p>
+            </div>
+          </div>
+          <div class="cal-year" id="calendar-2027">
+            <p>Memuatkan kalender 2027…</p>
+          </div>
+          <div class="cal-pager">
+            <button class="btn btn-ghost" id="cal-prev" type="button">← Bulan sebelumnya</button>
+            <p class="cal-counter" id="cal-counter" aria-live="polite"></p>
+            <button class="btn btn-solid" id="cal-next" type="button">Bulan seterusnya →</button>
+          </div>
+
+          <div class="cal-info" id="cal-event-info" aria-live="polite">
+            <p class="cal-info-eyebrow">Maklumat tarikh</p>
+            <h3 id="cal-info-title">Tekan mana-mana tarikh</h3>
+            <div id="cal-info-body">
+              <p>Pilih tarikh pada kalender untuk melihat peristiwa pada tarikh tersebut.</p>
+            </div>
+          </div>
+
+          <div class="cal-events">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow" id="cal-events-eyebrow">Peristiwa</p>
+                <h2 id="cal-events-heading">Peristiwa penting 2026–2027</h2>
+                <p class="section-lead" id="cal-events-lead">
+                  Dokumen rasmi Kalendar Akademik PDPP KDC CoS, Ambilan Disember 2026
+                  (Semester Disember 2026 – April 2027) dipaparkan di bawah.
+                  Tarikh-tarikh dalam Catatan PDF dilabelkan pada kalender di atas —
+                  tekan mana-mana tarikh untuk melihat maklumatnya.
+                </p>
+              </div>
+            </div>
+            <div class="cal-legend" aria-label="Legenda peristiwa">
+              <span><i class="cal-dot" style="background: rgba(195, 155, 79, 0.18); border: 1px solid #c39b4f"></i>Minggu dalam PDF</span>
+              <span><i class="cal-dot kind-fizikal"></i>Kuliah Bersemuka Fizikal (Catatan)</span>
+              <span><i class="cal-dot kind-cuti"></i>Cuti dalam Catatan</span>
+              <span><i class="cal-dot kind-penting"></i>Tarikh penting dalam Catatan</span>
+            </div>
+            <div class="cal-pdf-box">
+              <div class="cal-pdf-head">
+                <div>
+                  <p class="week-file-eyebrow">Dokumen rasmi</p>
+                  <h3 class="cal-pdf-title">Kalendar Akademik PDPP KDC CoS — Ambilan Disember 2026</h3>
+                  <p class="cal-pdf-text">Semester Disember 2026 – April 2027 (Umum, BM &amp; BI)</p>
+                </div>
+                <div class="week-file-actions">
+                  <a class="btn btn-solid" href="/docs/kalendar-akademik-pdpp-dis2026-apr2027.pdf" target="_blank" rel="noopener noreferrer">Lihat PDF</a>
+                  <a class="btn btn-ghost" href="/docs/kalendar-akademik-pdpp-dis2026-apr2027.pdf" download>Muat turun PDF</a>
+                </div>
+              </div>
+              <iframe class="cal-pdf-frame" src="/docs/kalendar-akademik-pdpp-dis2026-apr2027.pdf" title="Kalendar Akademik PDPP KDC CoS Ambilan Disember 2026" loading="lazy"></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section login-section" id="laman-login" data-view-only="login" aria-labelledby="login-heading" hidden>
+        <div class="shell">
+          <div class="login-card">
+            <p class="eyebrow">Akses penyunting</p>
+            <h1 id="login-heading">Log In</h1>
+            <p class="section-lead login-lead">
+              Masuk dengan akaun yang diberikan untuk mengemas kini blog ini.
+              Pembacaan kekal terbuka kepada semua orang.
+            </p>
+            <form id="login-form" novalidate>
+              <label class="login-field">
+                <span>Username</span>
+                <input id="login-username" name="username" type="text" placeholder="Masukkan username" autocomplete="username" required />
+              </label>
+              <label class="login-field">
+                <span>Password</span>
+                <input id="login-password" name="password" type="password" placeholder="Masukkan password" autocomplete="current-password" required />
+              </label>
+              <p class="login-error" id="login-error" hidden></p>
+              <button class="btn btn-solid login-submit" type="submit">Log In</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="section falsafah-section" id="falsafah" data-view-only="home" aria-labelledby="falsafah-heading" hidden>
+        <div class="shell">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow" id="falsafah-eyebrow">Asas pendidikan negara</p>
+              <h2 id="falsafah-heading">Falsafah Pendidikan Kebangsaan</h2>
+            </div>
+          </div>
+          <blockquote class="falsafah-quote">
+            <p class="falsafah-text" id="falsafah-text">Pendidikan di Malaysia adalah satu usaha berterusan ke arah memperkembangkan lagi potensi individu secara menyeluruh dan bersepadu untuk melahirkan insan yang seimbang dan harmonis dari segi intelek, rohani, emosi dan jasmani berdasarkan keyakinan dan kepercayaan kepada Tuhan. Usaha ini adalah bertujuan untuk melahirkan rakyat Malaysia yang berilmu pengetahuan, berkemahiran, mempunyai akhlak mulia, bertanggungjawab dan berkeupayaan mencapai kesejahteraan diri serta memberikan sumbangan terhadap keharmonian dan kemakmuran keluarga, masyarakat dan negara.</p>
+          </blockquote>
+        </div>
+      </section>
+
+      <section class="section biodata-section" id="biodata" data-view-only="home" aria-labelledby="biodata-heading">
+        <div class="shell">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow" id="biodata-eyebrow">Tentang penyunting</p>
+              <h2 id="biodata-heading">Biodata</h2>
+              <p class="section-lead" id="biodata-lead">
+                Profil penyunting arkib ini.
+              </p>
+            </div>
+          </div>
+          <div id="biodata-card" class="biodata-wrap"></div>
+        </div>
+      </section>
+
+      <section class="section kuiz-section" id="kuiz" data-view-only="sejarah" aria-labelledby="kuiz-heading" hidden>
+        <div class="shell">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow" id="kuiz-eyebrow">Uji pengetahuan anda</p>
+              <h2 id="kuiz-heading">Kuiz Sejarah Pendidikan Malaysia</h2>
+              <p class="section-lead" id="kuiz-lead">
+                10 soalan pilihan berganda, 20 saat setiap soalan. Slide akan ketepi secara automatik apabila masa tamat atau anda memilih jawapan.
+              </p>
+            </div>
+          </div>
+          <div id="kuiz-wrap" class="kuiz-wrap">
+            <div class="kuiz-screen kuiz-intro active">
+              <div class="kuiz-card">
+                <div class="kuiz-icon" aria-hidden="true">&#128396;</div>
+                <h3 id="kuiz-intro-title">Selamat datang ke Kuiz</h3>
+                <p id="kuiz-intro-text">Sedia uji pengetahuan tentang sejarah pendidikan Malaysia? Anda akan menjawab 10 soalan. Setiap soalan diberi masa 20 saat dan slide akan ketepi secara automatik.</p>
+                <button class="btn btn-gold" type="button" id="kuiz-start-btn">Mula Kuiz</button>
+              </div>
+            </div>
+
+            <div class="kuiz-screen kuiz-question">
+              <div class="kuiz-header">
+                <div class="kuiz-progress">
+                  <span class="kuiz-qnum">Soalan <span id="kuiz-qcur">1</span> / 10</span>
+                  <div class="kuiz-timer-bar"><div class="kuiz-timer-fill" id="kuiz-timer-fill"></div></div>
+                  <span class="kuiz-time" id="kuiz-time">20s</span>
+                </div>
+              </div>
+              <div class="kuiz-card">
+                <h3 id="kuiz-question">Soalan di sini?</h3>
+                <div class="kuiz-options" id="kuiz-options"></div>
+              </div>
+              <div class="kuiz-feedback" id="kuiz-feedback" style="display:none;"></div>
+            </div>
+
+            <div class="kuiz-screen kuiz-result">
+              <div class="kuiz-card">
+                <div class="kuiz-score" id="kuiz-score">0 / 10</div>
+                <h3 id="kuiz-result-title">Tamadat!</h3>
+                <p id="kuiz-result-msg">Cuba lagi untuk meningkatkan skor anda.</p>
+                <div class="kuiz-actions">
+                  <button class="btn btn-ghost-light" type="button" id="kuiz-restart-btn">Cuba Lagi</button>
+                  <button class="btn btn-gold" type="button" id="kuiz-close-btn">Kembali ke Bacaan</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section references" id="rujukan" data-view-only="sejarah" aria-labelledby="references-heading" hidden>
+        <div class="shell">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow" id="references-eyebrow">Untuk dipercayai</p>
+              <h2 id="references-heading">Rujukan asas</h2>
+              <p class="section-lead" id="references-lead">
+                Sumber utama yang menjadi tulang belakang catatan dalam blog ini.
+              </p>
+            </div>
+          </div>
+
+          <div class="ref-grid">
+            <a class="ref-card" href="https://ms.wikipedia.org/wiki/Penyata_Razak_1956" target="_blank" rel="noopener noreferrer">
+              <span class="ref-number">01</span>
+              <strong id="ref1-title">Laporan Razak</strong>
+              <span id="ref1-desc">1956 · Dokumen asas sistem pendidikan kebangsaan</span>
+            </a>
+            <a class="ref-card" href="https://www.moe.gov.my/" target="_blank" rel="noopener noreferrer">
+              <span class="ref-number">02</span>
+              <strong id="ref2-title">Akta Pelajaran 1961 &amp; Akta Pendidikan 1996</strong>
+              <span id="ref2-desc">Kerangka undang-undang pendidikan Malaysia</span>
+            </a>
+            <a class="ref-card" href="https://www.moe.gov.my/" target="_blank" rel="noopener noreferrer">
+              <span class="ref-number">03</span>
+              <strong id="ref3-title">PPPM 2013–2025</strong>
+              <span id="ref3-desc">Pelan Pembangunan Pendidikan Malaysia</span>
+            </a>
+            <a class="ref-card" href="https://www.moe.gov.my/" target="_blank" rel="noopener noreferrer">
+              <span class="ref-number">04</span>
+              <strong id="ref4-title">Kementerian Pendidikan Malaysia</strong>
+              <span id="ref4-desc">Dasar, statistik dan arkib rasmi</span>
+            </a>
+          </div>
+
+          <div class="community-note">
+            <div class="community-note-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 21s-7-4.3-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.7-7 10-7 10Z" />
+              </svg>
+            </div>
+            <div>
+              <strong id="community-note-title">Nota komuniti</strong>
+              <p id="community-note-text">
+                Blog ini ialah arkib pembelajaran tidak formal, bukan penerbitan rasmi mana-mana agensi.
+                Maklumat dalam blog ini dikemas kini oleh penyunting berlog masuk, jadi sila semak fakta dengan sumber asal sebelum memetiknya.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section diary-section" data-view-only="diary" aria-labelledby="diary-title" hidden>
+        <div class="shell">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow" id="diary-eyebrow">Individu · Diari peribadi</p>
+              <h1 id="diary-title">Diari</h1>
+              <p class="section-lead" id="diary-lead">
+                Catatan bertarikh, ayat, PDF, gambar dan video.
+              </p>
+            </div>
+          </div>
+
+          <div class="diary-add" id="diary-add-wrap" hidden>
+            <h2>Tambah catatan baharu</h2>
+            <form class="diary-form" id="diary-form">
+              <label class="diary-field">
+                <span>Tarikh *</span>
+                <input id="diary-date" type="date" required />
+              </label>
+              <label class="diary-field">
+                <span>Tajuk (pilihan)</span>
+                <input id="diary-entry-title" type="text" maxlength="200" placeholder="Tajuk catatan" />
+              </label>
+              <label class="diary-field diary-field-wide">
+                <span>Ayat catatan *</span>
+                <textarea id="diary-text" rows="5" maxlength="5000" placeholder="Tulis ayat catatan di sini…" required></textarea>
+              </label>
+              <label class="diary-field">
+                <span>Pautan PDF (pilihan)</span>
+                <input id="diary-pdf" type="text" placeholder="/docs/nama-fail.pdf atau https://…" />
+              </label>
+              <label class="diary-field">
+                <span>Pautan gambar (pilihan)</span>
+                <input id="diary-image" type="text" placeholder="/images/nama.jpg atau https://…" />
+              </label>
+              <label class="diary-field diary-field-wide">
+                <span>Pautan video (pilihan)</span>
+                <input id="diary-video" type="text" placeholder="Pautan YouTube atau https://…" />
+              </label>
+              <p class="login-error diary-error" id="diary-error" hidden></p>
+              <button class="btn btn-solid diary-submit" type="submit">Tambah catatan</button>
+            </form>
+          </div>
+
+          <div class="diary-entries" id="diary-entries"></div>
+        </div>
+      </section>
+
+      <section class="section game-section" data-view-only="game" aria-labelledby="game-heading" hidden>
+        <div class="shell">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Permainan Arcade · Level 1 hingga 10</p>
+              <h1 id="game-heading">Space Shooter</h1>
+              <p class="section-lead">
+                Kawal kapal angkasa anda, tembak dan musnahkan armada alien merentasi
+                10 level — dari Patroli Orbit hingga Boss Akhir Mothership.
+              </p>
+            </div>
+          </div>
+
+          <div class="game-hud" aria-label="Paparan permainan">
+            <div class="game-hud-item">
+              <span class="game-hud-label">Skor</span>
+              <strong id="game-score">0</strong>
+            </div>
+            <div class="game-hud-item">
+              <span class="game-hud-label">Level</span>
+              <strong id="game-level">1</strong>
+              <span class="game-progress" id="game-progress"></span>
+            </div>
+            <div class="game-hud-item">
+              <span class="game-hud-label">Nyawa</span>
+              <strong class="game-lives" id="game-lives">&#9829;&#9829;&#9829;</strong>
+            </div>
+            <div class="game-hud-item game-hud-shield">
+              <span class="game-hud-label">Shield</span>
+              <div class="game-shield-bar"><div class="game-shield-fill" id="game-shield-fill"></div></div>
+            </div>
+            <div class="game-hud-item">
+              <span class="game-hud-label">Power-Up</span>
+              <strong id="game-power">Tiada</strong>
+            </div>
+            <button class="btn btn-ghost game-mute-btn" type="button" id="game-mute-btn" aria-pressed="false">&#128266; Bunyi ON</button>
+          </div>
+
+          <div class="game-stage" id="game-stage">
+            <canvas id="game-canvas" aria-label="Arena permainan Space Shooter"></canvas>
+            <div class="game-banner" id="game-banner" hidden></div>
+            <button class="game-touch-btn game-auto-btn" type="button" id="game-auto-btn" aria-pressed="false">AUTO</button>
+            <button class="game-touch-btn game-fire-btn" type="button" id="game-fire-btn">FIRE</button>
+            <div class="game-overlay" id="game-overlay">
+              <div class="game-overlay-card">
+                <p class="game-overlay-eyebrow" id="game-overlay-eyebrow">Space Shooter</p>
+                <h2 id="game-overlay-title">Sedia Dilancarkan?</h2>
+                <p id="game-overlay-text">
+                  Komputer: gerak dengan WASD / anak panah, tembak dengan Spasi atau tahan klik.
+                  Telefon: seret untuk bergerak, tahan butang FIRE untuk menembak (atau hidupkan AUTO).
+                </p>
+                <button class="btn btn-gold" type="button" id="game-start-btn">MULAI MAIN</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="game-legend">
+            <div class="game-legend-card">
+              <h3>Cara Bermain</h3>
+              <ul>
+                <li><strong>Komputer:</strong> WASD / anak panah untuk bergerak, Spasi atau tahan klik kiri untuk menembak.</li>
+                <li><strong>Telefon:</strong> seret pada skrin untuk menggerakkan kapal, tahan FIRE untuk menembak.</li>
+                <li>Kumpul power-up untuk Double/Triple Shot, Shield, Rapid Fire dan pulihkan nyawa.</li>
+              </ul>
+            </div>
+            <div class="game-legend-card">
+              <h3>Level 1–10</h3>
+              <ul>
+                <li><strong>L1 Patroli Orbit</strong> — Scout · kalahkan 15</li>
+                <li><strong>L2 Serangan Zig-Zag</strong> — Interceptor menembak balik · 25</li>
+                <li><strong>L3 Badai Meteor</strong> — asteroid (elak!) &amp; Tank · 30</li>
+                <li><strong>L4 Serangan Kilat</strong> — musuh pantas &amp; tepat · 40</li>
+                <li><strong>L5 Mini-Boss Saucer</strong> — Boss 40 HP: tembakan tiga hala, bergerak pantas kiri-kanan</li>
+                <li><strong>L6 Badai Meteor II</strong> — meteor lebih kerap · 50</li>
+                <li><strong>L7 Kubu Tank</strong> — lebih banyak Tank · 55</li>
+                <li><strong>L8 Serangan Kilat II</strong> — musuh lebih pantas · 60</li>
+                <li><strong>L9 Armada Terakhir</strong> — gelombang terakhir sebelum Boss · 65</li>
+                <li><strong>L10 Mothership</strong> — Boss 80 HP: laser menyebar, mini-drone, bergerak kiri-kanan</li>
+              </ul>
+            </div>
+            <div class="game-legend-card">
+              <h3>Power-Up</h3>
+              <ul>
+                <li>Peluru berganda / tiga hala menambah senjata kapal anda.</li>
+                <li>Perisai melindungi daripada tembakan sementara.</li>
+                <li>Tembakan Pantas meningkatkan kadar tembakan.</li>
+                <li>Salib merah memulihkan 1 nyawa.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <div class="footer-brand">
+          <span class="brand-mark brand-mark-light" aria-hidden="true">
+            <img src="/images/logo-arkib.webp" alt="" width="512" height="512" loading="lazy" decoding="async" />
+          </span>
+          <div>
+            <strong id="footer-brand-title">TaHu Arkib USJ 7</strong>
+            <p id="footer-brand-text">Blog komuniti untuk belajar sejarah pendidikan dan pedagogi bersama.</p>
+          </div>
+        </div>
+        <div class="footer-actions">
+          <a class="back-top" href="#utama">Kembali ke atas ↑</a>
+        </div>
+      </div>
+      <div class="shell footer-bottom">
+        <span id="footer-bottom-text">Penyuntingan memerlukan log masuk · Perubahan disimpan di pelayan ini.</span>
+        <span id="footer-year"></span>
+      </div>
+    </footer>
+
+    <div class="chat-widget" id="chat-widget">
+      <section class="chat-panel" id="chat-panel" aria-label="Chatbot blog" hidden>
+        <header class="chat-head">
+          <div class="chat-head-main">
+            <img class="chat-head-logo" src="/images/logo-arkib.webp" alt="" width="512" height="512" decoding="async" aria-hidden="true" />
+            <div>
+              <p class="chat-title">TaHu CHATBOT</p>
+              <p class="chat-sub">Cari maklumat dalam blog ini</p>
+              <p class="chat-clock" id="chat-clock">Memuatkan masa…</p>
+            </div>
+          </div>
+          <button class="chat-close" id="chat-close" type="button" aria-label="Tutup chat">&times;</button>
+        </header>
+        <div class="chat-messages" id="chat-messages" aria-live="polite">
+          <div class="chat-msg bot">
+            <p>Assalamualaikum! Saya boleh bantu cari maklumat dalam blog ini — cuba tanya tentang kursus, minggu pembelajaran, peristiwa Takwim atau artikel sejarah.</p>
+          </div>
+        </div>
+        <div class="chat-chips">
+          <button class="chat-chip" type="button" data-query="Senarai kursus">Senarai kursus</button>
+          <button class="chat-chip" type="button" data-query="Laporan Razak">Laporan Razak</button>
+          <button class="chat-chip" type="button" data-query="Takwim 2027 cuti">Takwim 2027</button>
+          <button class="chat-chip" type="button" data-query="Minggu 5 pedagogi">Minggu 5 Pedagogi</button>
+        </div>
+        <form class="chat-form" id="chat-form">
+          <input id="chat-input" type="text" placeholder="Tanya sesuatu… contoh: Laporan Razak" autocomplete="off" aria-label="Soalan kepada chatbot" />
+          <button class="btn btn-solid" type="submit">Hantar</button>
+        </form>
+      </section>
+      <button class="chat-toggle" id="chat-toggle" type="button" aria-expanded="false" aria-controls="chat-panel" aria-label="Buka chat bantuan">
+        <img class="chat-toggle-logo" src="/images/logo-arkib.webp" alt="" width="512" height="512" decoding="async" aria-hidden="true" />
+        <span class="chat-toggle-label">TaHu CHATBOT</span>
+      </button>
+    </div>
+
+    <div id="modal-root"></div>
+    <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+
+    <noscript>
+      <div class="noscript">JavaScript diperlukan untuk memaparkan blog ini.</div>
+    </noscript>
+
+    <script src="/hero-particles.js" defer></script>
+    <script src="/game.js" defer></script>
+    <script src="/app.js" defer></script>
+    <script>
+      (function () {
+        const QUIZ_MASTER = [
+          {
+            q: "Sekolah apakah yang dikenali sebagai sekolah Inggeris tertua di Asia Tenggara?",
+            o: ["Penang Free School", "Malay College Kuala Kangsar", "Sekolah Melayu", "Sekolah Cina"],
+            a: 0,
+            x: "Penang Free School ialah sekolah Inggeris tertua di Asia Tenggara."
+          },
+          {
+            q: "Institusi apa yang bertujuan melatih guru Melayu pada zaman kolonial?",
+            o: ["MCKK", "SITC (Sultan Idris Training College)", "UiTM", "MARA"],
+            a: 1,
+            x: "Sultan Idris Training College (SITC) di Tanjong Malim melatih guru Melayu dan menjadi pusat pemartabatan bahasa Melayu."
+          },
+          {
+            q: "Bahasa mana yang dijadikan bahasa pengantar utama dalam sistem pendidikan kebangsaan?",
+            o: ["Bahasa Inggeris", "Bahasa Melayu", "Bahasa Cina", "Bahasa Tamil"],
+            a: 1,
+            x: "Sistem pendidikan kebangsaan menggunakan Bahasa Melayu sebagai bahasa pengantar utama."
+          },
+          {
+            q: "PPSMI singkatan kepada apa?",
+            o: ["Pengajaran dan Pembelajaran Sains dan Matematik dalam Bahasa Inggeris", "Program Pendidikan Siswa Muda Indonesia", "Pelan Pembangunan Sekolah Malaysia", "Pusat Data Latihan Malaysia"],
+            a: 0,
+            x: "PPSMI ialah Pengajaran dan Pembelajaran Sains dan Matematik dalam Bahasa Inggeris."
+          },
+          {
+            q: "Apakah yang dimaksudkan dengan sekolah vernakular?",
+            o: ["Sekolah antarabangsa", "Sekolah berasrama penuh", "Sekolah dengan bahasa ibunda sebagai medium, contohnya Melayu, Cina dan Tamil", "Sekolah swasta"],
+            a: 2,
+            x: "Sekolah vernakular ialah sekolah yang menggunakan bahasa ibunda murid sebagai medium pengajaran."
+          },
+          {
+            q: "Akta Pendidikan 1996 (Akta 550) menggantikan akta pendidikan yang manakah?",
+            o: ["Akta Pelajaran 1961", "Akta Guru 1950", "Akta Sekolah 1920", "Akta Universiti 1971"],
+            a: 0,
+            x: "Akta Pendidikan 1996 menggantikan Akta Pelajaran 1961 sebagai rangka undang-undang utama pendidikan Malaysia."
+          },
+          {
+            q: "DELIMA adalah platform untuk apa?",
+            o: ["Perbelanjaan dalam talian", "Pembelajaran digital sekolah Malaysia", "Sistem gaji guru", "Pendaftaran universiti"],
+            a: 1,
+            x: "DELIMA (Digital Educational Learning Initiative Malaysia) menyediakan sumber pembelajaran dalam talian untuk sekolah."
+          },
+          {
+            q: "Pelan Pembangunan Pendidikan Malaysia mempunyai berapa banyak lonjakan transformasi?",
+            o: ["5", "11", "6", "13"],
+            a: 1,
+            x: "Pelan Pembangunan Pendidikan Malaysia mencetuskan 11 lonjakan transformasi untuk memajukan sistem pendidikan negara."
+          },
+          {
+            q: "MCKK (Malay College Kuala Kangsar) lebih dikenali dengan julukan apa?",
+            o: ["Sekolah Rakyat", "Eton of the East", "Kilang Guru", "Madrasah King"],
+            a: 1,
+            x: "MCKK di Kuala Kangsar dikenali sebagai 'Eton of the East' kerana modelnya meniru sekolah elite di Britain."
+          },
+          {
+            q: "Apakah objektif utama Dasar Ekonomi Baru (DEB) melalui pendidikan?",
+            o: ["Membasmi kemiskinan dan menyusun semula masyarakat", "Menutup semua sekolah vernakular", "Mengawal universiti swasta", "Meningkatkan sekolah pondok"],
+            a: 0,
+            x: "DEB menggunakan pendidikan untuk membasmi kemiskinan dan mengurangkan pengenalan ekonomi yang terikat kepada kaum."
+          },
+          {
+            q: "Sekolah pondok adalah apa?",
+            o: ["Sekolah antarabangsa", "Sekolah Islam tradisional yang menggunakan Al-Quran dan kitab kuning", "Sekolah berasrama penuh", "Sekolah swasta"],
+            a: 1,
+            x: "Sekolah pondok adalah sekolah Islam tradisional yang biasanya di rumah atau bangunan sederhana."
+          },
+          {
+            q: "Laporan Barnes cadangkan sistem sekolah dengan bahasa pengantar apa?",
+            o: ["Bahasa Melayu sahaja", "Bahasa Melayu dan Bahasa Inggeris", "Bahasa Cina sahaja", "Bahasa Tamil sahaja"],
+            a: 1,
+            x: "Laporan Barnes mencadangkan satu sistem sekolah kebangsaan dengan Bahasa Melayu dan Bahasa Inggeris."
+          },
+          {
+            q: "Laporan Fenn-Wu mempertahankan pendidikan dalam bahasa apa untuk sekolah Cina?",
+            o: ["Bahasa Melayu", "Bahasa Inggeris", "Bahasa Cina / bahasa ibunda", "Bahasa Tamil"],
+            a: 2,
+            x: "Laporan Fenn-Wu menegaskan nilai budaya dan pendidikan sekolah Cina dengan bahasa ibunda."
+          },
+          {
+            q: "KBSR singkatan kepada apa?",
+            o: ["Kurikulum Baru Sekolah Rendah", "Kurikulum Bersepadu Sekolah Rendah", "Kebajikan Sekolah Rendah", "Kemahiran Sekolah Rendah"],
+            a: 0,
+            x: "KBSR ialah Kurikulum Baru Sekolah Rendah."
+          },
+          {
+            q: "KBSM singkatan kepada apa?",
+            o: ["Kurikulum Baru Sekolah Menengah", "Kurikulum Bersepadu Sekolah Menengah", "Kebajikan Sekolah Menengah", "Kemahiran Sekolah Menengah"],
+            a: 1,
+            x: "KBSM ialah Kurikulum Bersepadu Sekolah Menengah."
+          },
+          {
+            q: "KSSR singkatan kepada apa?",
+            o: ["Kurikulum Standard Sekolah Rendah", "Kurikulum Sistem Sekolah Rendah", "Kebajikan Sekolah Rendah", "Kemahiran Sekolah Rendah"],
+            a: 0,
+            x: "KSSR ialah Kurikulum Standard Sekolah Rendah."
+          },
+          {
+            q: "KSSM singkatan kepada apa?",
+            o: ["Kurikulum Standard Sekolah Menengah", "Kurikulum Sistem Sekolah Menengah", "Kebajikan Sekolah Menengah", "Kemahiran Sekolah Menengah"],
+            a: 0,
+            x: "KSSM ialah Kurikulum Standard Sekolah Menengah."
+          },
+          {
+            q: "Program 1BestariNet menyediakan apa kepada sekolah?",
+            o: ["Makanan percuma", "Akses internet bersepakat dan platform pembelajaran", "Buku teks percuma", "Bas sekolah"],
+            a: 1,
+            x: "1BestariNet menyediakan akses internet dan platform pembelajaran dalam talian kepada sekolah."
+          },
+          {
+            q: "DELIMA dilancarkan oleh badan mana?",
+            o: ["Kementerian Pendidikan Malaysia", "Kementerian Kesihatan", "Kementerian Perdagangan", "Kementerian Belia dan Sukan"],
+            a: 0,
+            x: "DELIMA adalah inisiatif Kementerian Pendidikan Malaysia untuk pembelajaran digital."
+          },
+          {
+            q: "Za'ba dikenal sebagai tokoh di mana institusi?",
+            o: ["UiTM", "Sultan Idris Training College", "MARA", "MCKK"],
+            a: 1,
+            x: "Za'ba (Zainal Abidin Ahmad) adalah tokoh Sultan Idris Training College yang memartabatkan bahasa Melayu."
+          },
+          {
+            q: "Sekolah menengah jenis kebangsaan (SMJK) asalnya dari jenis sekolah apa?",
+            o: ["Sekolah Melayu", "Sekolah Cina", "Sekolah Tamil", "Sekolah Pondok"],
+            a: 1,
+            x: "SMJK berasal daripada sekolah Cina yang menjadi bantuan kerajaan."
+          },
+          {
+            q: "Pendidikan khas diperuntukkan bagi kumpulan mana?",
+            o: ["Murid berprestasi tinggi", "Murid dengan keperluan pembelajaran istimewa", "Murid sekolah pondok", "Guru sahaja"],
+            a: 1,
+            x: "Pendidikan khas adalah untuk murid yang mempunyai keperluan pembelajaran atau fizikal istimewa."
+          },
+          {
+            q: "Maktab Perguruan Sultan Idris berganti nama menjadi apa?",
+            o: ["UiTM", "Universiti Pendidikan Sultan Idris (UPSI)", "MARA", "UKM"],
+            a: 1,
+            x: "Sultan Idris Training College berkembang menjadi Universiti Pendidikan Sultan Idris (UPSI)."
+          },
+          {
+            q: "Bahasa Inggeris diajar sebagai bahasa apa dalam sistem kebangsaan?",
+            o: ["Bahasa pertama", "Bahasa kedua wajib", "Bahasa ketiga", "Bahasa antarabangsa sahaja"],
+            a: 1,
+            x: "Dalam sistem kebangsaan, Bahasa Inggeris adalah bahasa kedua wajib."
+          },
+          {
+            q: "Laporan Razak mendoahkan apakah sebagai bahasa kebangsaan?",
+            o: ["Bahasa Inggeris", "Bahasa Melayu", "Bahasa Cina", "Bahasa Tamil"],
+            a: 1,
+            x: "Laporan Razak 1956 mendoahkan Bahasa Melayu sebagai bahasa kebangsaan."
+          },
+          {
+            q: "JPN singkatan kepada apa?",
+            o: ["Jabatan Pelajaran Negeri", "Jabatan Pendidikan Negara", "Jabatan Pembangunan Negara", "Jabatan Pelajar Negara"],
+            a: 0,
+            x: "JPN ialah Jabatan Pelajaran Negeri di setiap negeri Malaysia."
+          },
+          {
+            q: "PPD singkatan kepada apa?",
+            o: ["Pejabat Pendidikan Daerah", "Pusat Pendidikan Daerah", "Pejabat Pelajar Daerah", "Pusat Pelajar Daerah"],
+            a: 0,
+            x: "PPD ialah Pejabat Pendidikan Daerah yang memantau sekolah-sekolah di daerah."
+          },
+          {
+            q: "Pendidikan STEM bermaksud apa?",
+            o: ["Sains, Teknologi, Kejuruteraan dan Matematik", "Sejarah, Tamil, English dan Matematik", "Sains, Teknik, Ekonomi dan Matematik", "Sains, Teknologi, Ekonomi dan Matematik"],
+            a: 0,
+            x: "STEM ialah singkatan bagi Sains, Teknologi, Kejuruteraan dan Matematik."
+          },
+          {
+            q: "Lembaga Akreditasi Negara (LAN) bertanggungjawab bagi apa?",
+            o: ["Jaminan kualiti pendidikan tinggi swasta", "Sekolah pondok", "Makanan sekolah", "Bas sekolah"],
+            a: 0,
+            x: "LAN bertanggungjawab untuk mengakreditasi dan menjamin kualiti pendidikan tinggi swasta."
+          },
+          {
+            q: "UiTM bermula sebagai institusi latihan apa?",
+            o: ["Maktab MARA", "Sekolah pondok", "Universiti Teknologi", "Institut Perguruan"],
+            a: 0,
+            x: "UiTM bermula sebagai Maktab MARA sebelum menjadi Universiti Teknologi MARA."
+          }
+        ];
+
+        function shuffle(array) {
+          const shuffled = array.slice();
+          for (let i = shuffled.length - 1; i > 0; i -= 1) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+          }
+          return shuffled;
+        }
+
+        let QUIZ = shuffle(QUIZ_MASTER).slice(0, 10);
+
+        let state = {
+          current: 0,
+          score: 0,
+          timeLeft: 20,
+          timer: null,
+          answered: false
+        };
+
+        const wrap = document.getElementById("kuiz-wrap");
+        const intro = wrap.querySelector(".kuiz-intro");
+        const questionScreen = wrap.querySelector(".kuiz-question");
+        const resultScreen = wrap.querySelector(".kuiz-result");
+        const startBtn = document.getElementById("kuiz-start-btn");
+        const restartBtn = document.getElementById("kuiz-restart-btn");
+        const closeBtn = document.getElementById("kuiz-close-btn");
+        const qNum = document.getElementById("kuiz-qcur");
+        const qText = document.getElementById("kuiz-question");
+        const opts = document.getElementById("kuiz-options");
+        const timeDisplay = document.getElementById("kuiz-time");
+        const timerFill = document.getElementById("kuiz-timer-fill");
+        const feedback = document.getElementById("kuiz-feedback");
+        const scoreDisplay = document.getElementById("kuiz-score");
+        const resultTitle = document.getElementById("kuiz-result-title");
+        const resultMsg = document.getElementById("kuiz-result-msg");
+
+        function showScreen(name) {
+          intro.style.display = "none";
+          questionScreen.style.display = "none";
+          resultScreen.style.display = "none";
+          if (name === "intro") intro.style.display = "block";
+          if (name === "question") questionScreen.style.display = "block";
+          if (name === "result") resultScreen.style.display = "block";
+        }
+
+        function startTimer() {
+          state.timeLeft = 20;
+          timeDisplay.textContent = state.timeLeft + "s";
+          timerFill.style.width = "100%";
+          if (state.timer) clearInterval(state.timer);
+          state.timer = setInterval(() => {
+            state.timeLeft--;
+            timeDisplay.textContent = state.timeLeft + "s";
+            timerFill.style.width = (state.timeLeft / 20 * 100) + "%";
+            if (state.timeLeft <= 0) {
+              clearInterval(state.timer);
+              handleTimeout();
+            }
+          }, 1000);
+        }
+
+        function stopTimer() {
+          if (state.timer) clearInterval(state.timer);
+          state.timer = null;
+        }
+
+        function renderQuestion() {
+          const item = QUIZ[state.current];
+          qNum.textContent = state.current + 1;
+          qText.textContent = item.q;
+          opts.innerHTML = "";
+          item.o.forEach((opt, i) => {
+            const btn = document.createElement("button");
+            btn.type = "button";
+            btn.className = "kuiz-opt";
+            btn.textContent = String.fromCharCode(65 + i) + ". " + opt;
+            btn.dataset.index = i;
+            btn.addEventListener("click", () => handleAnswer(i));
+            opts.appendChild(btn);
+          });
+          feedback.style.display = "none";
+          state.answered = false;
+          startTimer();
+        }
+
+        function handleAnswer(idx) {
+          if (state.answered) return;
+          state.answered = true;
+          stopTimer();
+          const item = QUIZ[state.current];
+          const buttons = opts.querySelectorAll(".kuiz-opt");
+          buttons.forEach((b, i) => {
+            b.disabled = true;
+            if (i === item.a) b.classList.add("correct");
+            if (i === idx && i !== item.a) b.classList.add("wrong");
+          });
+          if (idx === item.a) {
+            state.score++;
+            feedback.textContent = "Betul! " + item.x;
+            feedback.className = "kuiz-feedback correct";
+          } else {
+            feedback.textContent = "Salah. " + item.x;
+            feedback.className = "kuiz-feedback wrong";
+          }
+          feedback.style.display = "block";
+          setTimeout(nextQuestion, 1500);
+        }
+
+        function handleTimeout() {
+          if (state.answered) return;
+          state.answered = true;
+          const item = QUIZ[state.current];
+          const buttons = opts.querySelectorAll(".kuiz-opt");
+          buttons.forEach((b, i) => {
+            b.disabled = true;
+            if (i === item.a) b.classList.add("correct");
+          });
+          feedback.textContent = "Masa tamat. " + item.x;
+          feedback.className = "kuiz-feedback wrong";
+          feedback.style.display = "block";
+          setTimeout(nextQuestion, 1500);
+        }
+
+        function nextQuestion() {
+          state.current++;
+          if (state.current < QUIZ.length) {
+            renderQuestion();
+          } else {
+            showResult();
+          }
+        }
+
+        function showResult() {
+          stopTimer();
+          showScreen("result");
+          scoreDisplay.textContent = state.score + " / 10";
+          const pct = Math.round((state.score / 10) * 100);
+          if (pct >= 80) {
+            resultTitle.textContent = "Hebat!";
+            resultMsg.textContent = "Anda memahami sejarah pendidikan Malaysia dengan baik.";
+          } else if (pct >= 50) {
+            resultTitle.textContent = "Bagus!";
+            resultMsg.textContent = "Anda mempunyai pengetahuan asas yang baik. Cuba lagi!";
+          } else {
+            resultTitle.textContent = "Cuba Lagi!";
+            resultMsg.textContent = "Sila baca artikel dan garis masa untuk meningkatkan pengetahuan.";
+          }
+        }
+
+        function resetQuiz() {
+          QUIZ = shuffle(QUIZ_MASTER).slice(0, 10);
+          state.current = 0;
+          state.score = 0;
+          state.timeLeft = 20;
+          stopTimer();
+        }
+
+        startBtn.addEventListener("click", () => {
+          resetQuiz();
+          showScreen("question");
+          renderQuestion();
+        });
+
+        restartBtn.addEventListener("click", () => {
+          resetQuiz();
+          showScreen("question");
+          renderQuestion();
+        });
+
+        closeBtn.addEventListener("click", () => {
+          stopTimer();
+          showScreen("intro");
+          document.getElementById("kuiz").scrollIntoView({ behavior: "smooth" });
+        });
+      })();
+    </script>
+  </body>
+</html>
