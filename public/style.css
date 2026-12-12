@@ -4898,8 +4898,8 @@ body[data-diary="individu-taqi"] .diary-section .section-head {
   border-radius: 24px;
   background-color: #0d2b3a;
   background-image:
-    linear-gradient(rgba(8, 26, 38, 0.55), rgba(8, 26, 38, 0.64)),
-    url("/images/taqi-header.gif");
+    linear-gradient(rgba(8, 26, 38, 0.62), rgba(8, 26, 38, 0.7)),
+    url("images/taqi-header-temple.webp");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
