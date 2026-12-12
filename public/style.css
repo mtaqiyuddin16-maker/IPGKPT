@@ -2516,24 +2516,6 @@ body[data-view="login"] #biodata {
     linear-gradient(to bottom, rgba(0, 0, 0, 0.72) 0%, rgba(0, 0, 0, 0) 30%, rgba(0, 0, 0, 0) 68%, rgba(0, 0, 0, 0.9) 100%);
 }
 
-.hero-ship {
-  position: absolute;
-  z-index: 1;
-  left: 66%;
-  top: 30%;
-  width: 118px;
-  height: auto;
-  pointer-events: none;
-  will-change: transform;
-  filter: drop-shadow(0 6px 14px rgba(56, 189, 248, 0.35));
-}
-
-@media (max-width: 760px) {
-  .hero-ship {
-    width: 74px;
-  }
-}
-
 .intro-inner {
   position: relative;
   z-index: 2;

@@ -31,8 +31,6 @@
   let startTime = performance.now();
 
   const pointer = { x: 0, y: 0, tx: 0, ty: 0 };
-  const ship = document.getElementById("hero-ship");
-  const shipPos = { x: -1, y: -1, tx: -1, ty: -1, face: 1 };
   const silverSprite = makeSprite("255, 255, 255");
   const warmSprite = makeSprite("231, 211, 163");
 
@@ -124,27 +122,6 @@
 
     pointer.x += (pointer.tx - pointer.x) * 0.045;
     pointer.y += (pointer.ty - pointer.y) * 0.045;
-
-    if (ship) {
-      const sw = ship.offsetWidth || 118;
-      const sh = ship.offsetHeight || 42;
-      if (shipPos.x < 0) {
-        shipPos.tx = width * 0.72 - sw / 2;
-        shipPos.ty = height * 0.3 - sh / 2;
-        shipPos.x = shipPos.tx;
-        shipPos.y = shipPos.ty;
-        ship.style.left = "0px";
-        ship.style.top = "0px";
-      }
-      const vx = (shipPos.tx - shipPos.x) * 0.085;
-      const vy = (shipPos.ty - shipPos.y) * 0.085;
-      shipPos.x += vx;
-      shipPos.y += vy;
-      if (vx > 0.6) shipPos.face = -1;
-      else if (vx < -0.6) shipPos.face = 1;
-      const tilt = Math.max(-12, Math.min(12, vy * 1.2));
-      ship.style.transform = `translate(${shipPos.x}px, ${shipPos.y}px) rotate(${tilt}deg) scaleX(${shipPos.face})`;
-    }
 
     for (const p of particles) {
       const flow =
@@ -247,24 +224,11 @@
   window.addEventListener("pointermove", (event) => {
     pointer.tx = (event.clientX / window.innerWidth) * 2 - 1;
     pointer.ty = (event.clientY / window.innerHeight) * 2 - 1;
-    if (ship) {
-      const rect = canvas.getBoundingClientRect();
-      const sw = ship.offsetWidth || 118;
-      const sh = ship.offsetHeight || 42;
-      shipPos.tx = Math.max(0, Math.min(Math.max(0, rect.width - sw), event.clientX - rect.left - sw / 2));
-      shipPos.ty = Math.max(0, Math.min(Math.max(0, rect.height - sh), event.clientY - rect.top - sh / 2));
-    }
   }, { passive: true });
 
   window.addEventListener("pointerleave", () => {
     pointer.tx = 0;
     pointer.ty = 0;
-    if (ship && shipPos.x >= 0) {
-      const sw = ship.offsetWidth || 118;
-      const sh = ship.offsetHeight || 42;
-      shipPos.tx = width * 0.72 - sw / 2;
-      shipPos.ty = height * 0.3 - sh / 2;
-    }
   });
 
   document.addEventListener("visibilitychange", sync);
