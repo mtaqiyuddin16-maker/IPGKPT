@@ -14,3 +14,8 @@ Thumbs.db
 *.db
 # Backend Apps Script versi Sheets — lokal sahaja, jangan push
 apps-script/GoogleSheets/
+# Nota tempatan yang mungkin mengandungi token/kredensil — jangan push
+/IPGKPT GIT.txt
+*token*.txt
+*password*.txt
+*credential*.txt

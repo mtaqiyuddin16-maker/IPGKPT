@@ -198,6 +198,20 @@ for (const pattern of SECRET) {
 const msg = process.argv.slice(2).join(' ')
   || 'Kemas kini ' + new Date().toLocaleString('sv-SE').slice(0, 16);
 
+// Segerakkan snapshot statik Pages daripada sumber kebenaran tunggal
+// (data/content.json -> public/data/content.json) sebelum commit.
+const snapshotSrc = path.join(ROOT, 'data', 'content.json');
+const snapshotDst = path.join(ROOT, 'public', 'data', 'content.json');
+if (fs.existsSync(snapshotSrc)) {
+  fs.mkdirSync(path.dirname(snapshotDst), { recursive: true });
+  const srcText = fs.readFileSync(snapshotSrc, 'utf8');
+  const dstText = fs.existsSync(snapshotDst) ? fs.readFileSync(snapshotDst, 'utf8') : '';
+  if (srcText !== dstText) {
+    fs.writeFileSync(snapshotDst, srcText);
+    console.log('🔄 Snapshot Pages disegerakkan daripada data/content.json');
+  }
+}
+
 git(['add', '-A']);
 
 const diff = git(['diff', '--cached', '--name-only']);

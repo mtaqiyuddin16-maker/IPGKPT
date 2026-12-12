@@ -5,7 +5,9 @@
   "description": "Blog komuniti tentang sejarah pendidikan Malaysia yang boleh disunting oleh sesiapa yang mempunyai pautan.",
   "scripts": {
     "start": "node server.js",
-    "dev": "node server.js"
+    "dev": "node server.js",
+    "check": "node --check server.js && node --check push.js && node --check public/app.js && node --check public/game.js && node --check public/hero-particles.js",
+    "push": "node push.js"
   },
   "engines": {
     "node": ">=18"

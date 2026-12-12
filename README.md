@@ -2,7 +2,7 @@
 
 Blog pembelajaran yang **boleh dibaca oleh sesiapa yang mempunyai pautan**. Menyunting memerlukan log masuk melalui menu **Log In** (halaman `/log-in`).
 
-Kandungan merangkumi dua kursus: **Sejarah Pendidikan di Malaysia** (15 era, 15 artikel dan kuiz 30 soalan) dan **Pedagogi Sekolah Rendah** (5 topik permulaan), serta profil biodata penyunting.
+Kandungan merangkumi empat kursus terbuka — **Sejarah Pendidikan di Malaysia**, **Pedagogi Sekolah Rendah**, **Pengajian Pendidikan Inklusif** dan **Kurikulum Sekolah Rendah** (setiap kursus 14 minggu) — serta Takwim, diari Individu/Kumpulan, profil biodata penyunting dan permainan Space Shooter.
 
 ## Struktur laman
 
@@ -15,7 +15,12 @@ Kandungan merangkumi dua kursus: **Sejarah Pendidikan di Malaysia** (15 era, 15 
 | `/kursus/pedagogi-sekolah-rendah/minggu-<1–14>` | Laman baru berasingan bagi setiap minggu; senarai Minggu 1–14 dipaparkan di dalam halaman Pedagogi Sekolah Rendah (bersama PDF borang kursus PSRP7023) |
 | `/kursus/pengajian-pendidikan-inklusif` | Halaman kursus inklusif dengan panel Minggu 1–14 dan rujukan |
 | `/kursus/pengajian-pendidikan-inklusif/minggu-<1–14>` | Laman baru berasingan bagi setiap minggu PKUK7043; senarai Minggu 1–14 dipaparkan di dalam halaman Pengajian Pendidikan Inklusif (bersama PDF borang kursus PKUK7043) |
+| `/kursus/kurikulum-sekolah-rendah` | Halaman kursus Kurikulum dengan panel Minggu 1–14 (bersama PDF MK PSRK7013), 5 topik dan rujukan |
+| `/kursus/kurikulum-sekolah-rendah/minggu-<1–14>` | Laman berasingan bagi setiap minggu PSRK7013 |
 | `/takwim` | Menu baharu Takwim dengan kalender Disember 2026 hingga Disember 2027 satu bulan pada satu masa (bermula Disember 2026, butang Bulan seterusnya hingga Disember 2027); tarikh yang disebut dalam Catatan PDF dilabelkan dan boleh ditekan untuk maklumat, senarai 22 baris PDF dipaparkan di bawah kalendar; menu Takwim di navigasi berpaut ke setiap bulan (`#bulan-2026-12`, `#bulan-1` … `#bulan-12`) |
+| `/individu/taqi`, `/individu/huzaifa` | Diari peribadi bertarikh (teks, PDF, gambar, video) |
+| `/kumpulan/kumpulan-1` | Diari Kumpulan TaHu |
+| `/game` | Permainan Space Shooter Canvas Level 1–10 |
 
 ## Telefon dan tablet
 
@@ -96,13 +101,18 @@ Cloudflare akan memberikan pautan `https://...trycloudflare.com` yang boleh diko
 
 | Fail | Fungsi |
 | --- | --- |
-| `data/content.json` | Kandungan blog semasa |
+| `data/content.json` | Kandungan blog semasa (sumber kebenaran tunggal) |
 | `data/history/` | Sandaran automatik setiap kali menyimpan |
+| `public/data/content.json` | Snapshot statik untuk GitHub Pages — **dijana automatik**, jangan sunting tangan |
 | `public/index.html` | Struktur halaman |
 | `public/style.css` | Reka bentuk |
 | `public/app.js` | Logik paparan, kursus dan penyuntingan |
+| `public/game.js` | Permainan Space Shooter |
 | `public/hero-particles.js` | Animasi zarah latar belakang laman utama |
-| `server.js` | Pelayan, laluan kursus dan API |
+| `server.js` | Pelayan lokal, laluan kursus dan API |
+| `apps-script/Code.gs` | Backend Google Apps Script versi Drive (selamat dalam repo — tiada rahsia) |
+| `apps-script/GoogleSheets/Code.gs` | Backend GAS versi Sheets (lokal sahaja, gitignored) |
+| `push.js` / `push.bat` | Commit + push ke GitHub (sync snapshot automatik sebelum commit) |
 
 Untuk memulihkan kandungan lama, hentikan pelayan, salin fail daripada `data/history/` ke `data/content.json`, kemudian mulakan semula pelayan.
 
@@ -115,6 +125,39 @@ node server.js
 
 - `PORT` — port pelayan (lalai `3000`)
 - `HOST` — antara muka rangkaian (lalai `0.0.0.0`)
+
+## Struktur sistem (amalan terbaik)
+
+Prinsip yang digunakan:
+
+1. **Satu sumber kebenaran** — `data/content.json` ialah kandungan induk.
+   `public/data/content.json` ialah snapshot **terjana** untuk GitHub Pages:
+   disegerakkan automatik oleh pelayan setiap kali menyimpan dan oleh
+   `push.js` sebelum setiap commit. Jangan sunting snapshot secara manual.
+2. **Satu frontend** — `public/` mengandungi aplikasi SPA yang sama untuk
+   lokal dan Pages. Perbezaan persekitaran dikesan daripada hos/nama domain:
+   localhost/LAN menggunakan Node API, `*.github.io` menggunakan Google
+   Apps Script, dan snapshot statik sebagai sandaran terakhir.
+3. **Satu kontrak API** — kedua-dua backend (lokal dan Apps Script)
+   mendedahkan operasi yang sama: baca kandungan, semak sesi,
+   log masuk/keluar dan simpan kandungan.
+4. **Rahsia tidak masuk repo** — kata laluan dan token hanya hidup dalam
+   `.env` (lokal) dan Script Properties GAS. Fail `.env.example`
+   mendokumenkan nama kunci tanpa nilai sebenar.
+5. **Sandaran berlapis** — pelayan lokal menyimpan `data/history/`,
+   manakala backend Sheets menyimpan versi sebelumnya dalam tab `backup`
+   dan audit dalam tab `Log`/`User`.
+
+```text
+Peranti (komputer/telefon)
+  -> Frontend SPA (public/)
+       -> localhost/LAN : server.js -> data/content.json
+       -> GitHub Pages  : Google Apps Script -> Drive / Sheets
+                           (fallback: snapshot public/data/)
+  -> push.bat -> push.js -> GitHub (repo) -> GitHub Pages rebuild
+```
+
+Semakan pantas sebelum push: `npm run check` (sintaks semua fail JS).
 
 ## Nota
 
