@@ -2440,14 +2440,31 @@
 
   async function loadContent() {
     if (GAS_MODE) {
+      let gasData = null;
       try {
         const res = await fetch(`${GAS_URL}?action=content&t=${Date.now()}`, { cache: "no-store" });
         if (res.ok) {
           const data = await res.json();
-          if (data && data.meta) return prefixContentUrls(data);
+          if (data && data.meta) gasData = data;
         }
       } catch {
         // Apps Script gagal — guna snapshot statik di bawah
+      }
+      if (gasData) {
+        // Jika snapshot statik (daripada suntingan pelayan lokal) lebih baharu
+        // daripada GAS, gunakan snapshot supaya Pages tidak ketinggalan versi.
+        try {
+          const snapRes = await fetch(`${SITE_PREFIX}/data/content.json`, { cache: "no-store" });
+          if (snapRes.ok) {
+            const snap = await snapRes.json();
+            const gasAt = (gasData.meta && gasData.meta.updatedAt) || "";
+            const snapAt = (snap && snap.meta && snap.meta.updatedAt) || "";
+            if (snap && snap.meta && snapAt > gasAt) return prefixContentUrls(snap);
+          }
+        } catch {
+          // abaikan — gunakan GAS
+        }
+        return prefixContentUrls(gasData);
       }
     } else {
       try {
