@@ -2,6 +2,12 @@
 
 (() => {
   const API = "/api/content";
+  // Backend Google Apps Script (apps-script/Code.gs) untuk GitHub Pages.
+  // Tampal URL Web App (.../exec) di GAS_URL selepas deploy — biarkan kosong
+  // untuk menggunakan snapshot statik sahaja (read-only di Pages).
+  const GAS_URL = "";
+  const IS_PAGES = window.location.hostname.endsWith("github.io");
+  const GAS_MODE = IS_PAGES && Boolean(GAS_URL);
   const EDITOR_KEY = "spm:editorName";
 
   const RAW_PATH = window.location.pathname;
@@ -1423,23 +1429,22 @@
   }
 
   async function saveDiaryContent(content) {
-    const response = await fetch(API, {
-      method: "PUT",
-      headers: { "Content-Type": "application/json", Accept: "application/json" },
-      body: JSON.stringify({
+    try {
+      return await saveContentToServer({
         ...content,
         editor: state.username || state.editorName || "Penyunting tanpa nama",
-      }),
-    });
-    if (response.status === 401) {
-      state.loggedIn = false;
-      state.username = "";
-      updateLoginUI();
-      requireLogin();
-      return null;
+      });
+    } catch (error) {
+      if (error && error.status === 401) {
+        state.loggedIn = false;
+        state.username = "";
+        setGasToken("");
+        updateLoginUI();
+        requireLogin();
+        return null;
+      }
+      throw error;
     }
-    if (!response.ok) throw new Error(`Pelayan membalas ${response.status}.`);
-    return await response.json();
   }
 
   async function submitDiaryEntry(event) {
@@ -2170,37 +2175,10 @@
     }
 
     try {
-      const response = await fetch(API, {
-        method: "PUT",
-        headers: {
-          "Content-Type": "application/json",
-          Accept: "application/json",
-        },
-        body: JSON.stringify({
-          ...state.draft,
-          editor: state.editorName || "Penyunting tanpa nama",
-        }),
+      state.server = await saveContentToServer({
+        ...state.draft,
+        editor: state.editorName || "Penyunting tanpa nama",
       });
-
-      if (!response.ok) {
-        if (response.status === 401) {
-          state.loggedIn = false;
-          state.saving = false;
-          updateLoginUI();
-          requireLogin();
-          return;
-        }
-        let message = `Pelayan membalas ${response.status}.`;
-        try {
-          const data = await response.json();
-          if (data && data.error) message = data.error;
-        } catch {
-          // abaikan
-        }
-        throw new Error(message);
-      }
-
-      state.server = await response.json();
       state.editing = false;
       state.draft = null;
       state.dirty = false;
@@ -2209,6 +2187,13 @@
       toast("Perubahan disimpan. Terima kasih kerana menyumbang!", "success");
     } catch (error) {
       state.saving = false;
+      if (error && error.status === 401) {
+        state.loggedIn = false;
+        setGasToken("");
+        updateLoginUI();
+        requireLogin();
+        return;
+      }
       updateDirtyUI();
       toast(`Gagal menyimpan: ${error.message}`, "error");
     }
@@ -2388,15 +2373,92 @@
     return value;
   }
 
-  async function loadContent() {
+  function gasToken() {
     try {
-      const response = await fetch(`${API}?t=${Date.now()}`, {
-        cache: "no-store",
-        headers: { Accept: "application/json" },
-      });
-      if (response.ok) return prefixContentUrls(await response.json());
+      return localStorage.getItem("spm:gasToken") || "";
     } catch {
-      // API tiada (contohnya GitHub Pages) — guna snapshot statik di bawah
+      return "";
+    }
+  }
+
+  function setGasToken(token) {
+    try {
+      if (token) localStorage.setItem("spm:gasToken", token);
+      else localStorage.removeItem("spm:gasToken");
+    } catch {
+      // abaikan storan tidak tersedia
+    }
+  }
+
+  async function gasPost(payload) {
+    const res = await fetch(GAS_URL, {
+      method: "POST",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify(payload),
+    });
+    if (!res.ok) {
+      const err = new Error(`Pelayan Apps Script membalas ${res.status}.`);
+      err.status = res.status;
+      throw err;
+    }
+    return res.json();
+  }
+
+  async function saveContentToServer(payload) {
+    if (GAS_MODE) {
+      const data = await gasPost({ action: "save", token: gasToken(), content: payload });
+      if (data && data.error === "unauthorized") {
+        const err = new Error("Sila log masuk dahulu untuk menyunting.");
+        err.status = 401;
+        throw err;
+      }
+      if (!data || !data.ok) throw new Error((data && data.error) || "Gagal menyimpan.");
+      return data.content;
+    }
+    const response = await fetch(API, {
+      method: "PUT",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify(payload),
+    });
+    if (response.status === 401) {
+      const err = new Error("Sila log masuk dahulu untuk menyunting.");
+      err.status = 401;
+      throw err;
+    }
+    if (!response.ok) {
+      let message = `Pelayan membalas ${response.status}.`;
+      try {
+        const data = await response.json();
+        if (data && data.error) message = data.error;
+      } catch {
+        // abaikan
+      }
+      throw new Error(message);
+    }
+    return response.json();
+  }
+
+  async function loadContent() {
+    if (GAS_MODE) {
+      try {
+        const res = await fetch(`${GAS_URL}?action=content&t=${Date.now()}`, { cache: "no-store" });
+        if (res.ok) {
+          const data = await res.json();
+          if (data && data.meta) return prefixContentUrls(data);
+        }
+      } catch {
+        // Apps Script gagal — guna snapshot statik di bawah
+      }
+    } else {
+      try {
+        const response = await fetch(`${API}?t=${Date.now()}`, {
+          cache: "no-store",
+          headers: { Accept: "application/json" },
+        });
+        if (response.ok) return prefixContentUrls(await response.json());
+      } catch {
+        // API tiada (contohnya GitHub Pages) — guna snapshot statik di bawah
+      }
     }
     const candidates = [`${SITE_PREFIX}/data/content.json`, "data/content.json"];
     const firstSeg = window.location.pathname.split("/").filter(Boolean)[0];
@@ -2544,18 +2606,27 @@
           }
         };
         try {
-          const res = await fetch("/api/login", {
-            method: "POST",
-            headers: { "Content-Type": "application/json", Accept: "application/json" },
-            body: JSON.stringify({ username, password }),
-          });
-          if (!res.ok) {
-            showError(
-              res.status === 404
-                ? "Log masuk hanya boleh dilakukan pada pelayan lokal/LAN, bukan GitHub Pages. Buka http://localhost:3000/log-in untuk menyunting."
-                : "Username atau kata laluan tidak betul."
-            );
-            return;
+          if (GAS_MODE) {
+            const data = await gasPost({ action: "login", username, password });
+            if (!data || !data.ok) {
+              showError("Username atau kata laluan tidak betul.");
+              return;
+            }
+            setGasToken(data.token || "");
+          } else {
+            const res = await fetch("/api/login", {
+              method: "POST",
+              headers: { "Content-Type": "application/json", Accept: "application/json" },
+              body: JSON.stringify({ username, password }),
+            });
+            if (!res.ok) {
+              showError(
+                res.status === 404
+                  ? "Log masuk hanya boleh dilakukan pada pelayan lokal/LAN, bukan GitHub Pages. Buka http://localhost:3000/log-in untuk menyunting."
+                  : "Username atau kata laluan tidak betul."
+              );
+              return;
+            }
           }
           state.loggedIn = true;
           state.username = username;
@@ -2759,10 +2830,19 @@
 
   async function refreshSession() {
     try {
-      const res = await fetch("/api/session", { headers: { Accept: "application/json" } });
-      const data = await res.json();
-      state.loggedIn = Boolean(data && data.loggedIn);
-      state.username = state.loggedIn && data.username ? data.username : "";
+      if (GAS_MODE) {
+        const token = gasToken();
+        if (!token) throw new Error("no token");
+        const res = await fetch(`${GAS_URL}?action=session&token=${encodeURIComponent(token)}`);
+        const data = await res.json();
+        state.loggedIn = Boolean(data && data.loggedIn);
+        state.username = state.loggedIn && data.username ? data.username : "";
+      } else {
+        const res = await fetch("/api/session", { headers: { Accept: "application/json" } });
+        const data = await res.json();
+        state.loggedIn = Boolean(data && data.loggedIn);
+        state.username = state.loggedIn && data.username ? data.username : "";
+      }
     } catch {
       state.loggedIn = false;
       state.username = "";
@@ -2780,8 +2860,14 @@
   async function doLogout(event) {
     if (event) event.preventDefault();
     try {
-      await fetch("/api/logout", { method: "POST" });
+      if (GAS_MODE) {
+        await gasPost({ action: "logout", token: gasToken() });
+        setGasToken("");
+      } else {
+        await fetch("/api/logout", { method: "POST" });
+      }
     } catch {
+      setGasToken("");
       // abaikan — keadaan tempatan tetap dikemas kini
     }
     state.loggedIn = false;
