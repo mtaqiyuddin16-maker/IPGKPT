@@ -14,6 +14,7 @@ const fs = require("node:fs/promises");
 const path = require("node:path");
 const os = require("node:os");
 const crypto = require("node:crypto");
+const fsSync = require("node:fs");
 
 const PORT = Number(process.env.PORT) || 3000;
 const HOST = process.env.HOST || "0.0.0.0";
@@ -25,9 +26,43 @@ const HISTORY_DIR = path.join(DATA_DIR, "history");
 const MAX_BODY_BYTES = 1024 * 1024; // 1 MB
 const MAX_HISTORY_FILES = 40;
 
-// Akaun tunggal untuk menyunting blog (username/password dikongsi dengan penyunting)
-const AUTH_USERNAME = "IPGKPT";
-const AUTH_PASSWORD = "123567";
+// Baca .env (jika ada) ke process.env — nilai sedia ada dalam persekitaran
+// tidak ditimpa. Fail .env dilindungi .gitignore, jadi token/kata laluan
+// tidak pernah masuk ke GitHub.
+function loadEnvFile() {
+  try {
+    const raw = fsSync.readFileSync(path.join(ROOT, ".env"), "utf8");
+    raw.split(/\r?\n/).forEach((line) => {
+      const trimmed = line.trim();
+      if (!trimmed || trimmed.startsWith("#")) return;
+      const eq = trimmed.indexOf("=");
+      if (eq < 1) return;
+      const key = trimmed.slice(0, eq).trim();
+      let value = trimmed.slice(eq + 1).trim();
+      if (
+        (value.startsWith('"') && value.endsWith('"')) ||
+        (value.startsWith("'") && value.endsWith("'"))
+      ) {
+        value = value.slice(1, -1);
+      }
+      if (!(key in process.env)) process.env[key] = value;
+    });
+  } catch {
+    // .env tiada — bergantung pada persekitaran / kata laluan sementara di bawah
+  }
+}
+loadEnvFile();
+
+// Akaun tunggal untuk menyunting blog. Kata laluan dibaca daripada .env
+// supaya tidak tertanam dalam kod. FALLBACK apabila lupa kata laluan:
+// padamkan baris AUTH_PASSWORD dalam .env kemudian mulakan semula pelayan —
+// kata laluan sementara baharu akan dijana dan dicetak pada konsol pelayan.
+const AUTH_USERNAME = process.env.AUTH_USERNAME || "IPGKPT";
+let AUTH_PASSWORD = process.env.AUTH_PASSWORD || "";
+if (!AUTH_PASSWORD) {
+  AUTH_PASSWORD = crypto.randomBytes(9).toString("base64url");
+  console.warn(`\n*** Kata laluan sementara log masuk blog (simpan sekarang): ${AUTH_PASSWORD}\n`);
+}
 const SESSION_SECRET = crypto.randomBytes(32).toString("hex");
 const SESSION_COOKIE = "tahu_session";
 
@@ -374,6 +409,14 @@ async function writeContent(content) {
   } catch {
     await fs.writeFile(CONTENT_FILE, `${JSON.stringify(content, null, 2)}\n`, "utf8");
     await fs.unlink(tempFile).catch(() => {});
+  }
+  // Cermin snapshot statik untuk GitHub Pages (read-only tanpa pelayan API)
+  try {
+    const mirrorDir = path.join(PUBLIC_DIR, "data");
+    await fs.mkdir(mirrorDir, { recursive: true });
+    await fs.writeFile(path.join(mirrorDir, "content.json"), `${JSON.stringify(content, null, 2)}\n`, "utf8");
+  } catch {
+    // Abaikan — simpanan utama tetap berjaya
   }
 }
 

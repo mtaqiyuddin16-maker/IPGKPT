@@ -1,0 +1,1646 @@
+{
+  "meta": {
+    "kicker": "ARKIB PEMBELAJARAN",
+    "title": "TaHu Arkib USJ 7",
+    "lead": "Pendidikan ialah asas pembentukan generasi berilmu, berakhlak dan berwawasan. Guru bukan sekadar penyampai ilmu, malah pembimbing serta inspirasi yang membentuk sahsiah dan masa depan demi kemajuan bangsa dan negara.",
+    "yearSpan": "1816 — 2035",
+    "updatedAt": "2026-12-12T03:44:38.139Z",
+    "updatedBy": "IPGKPT",
+    "pages": {
+      "courses": {
+        "eyebrow": "KURSUS TERBUKA",
+        "title": "Pilih kursus anda",
+        "lead": "Enam kursus dalam satu arkib komuniti — empat kursus terbuka dan dua kursus baharu yang akan datang. Setiap kursus boleh dibaca secara bebas, dan sesiapa yang mempunyai pautan boleh menambah atau membetulkan kandungan."
+      },
+      "cards": {
+        "sejarahKicker": "KURSUS TERAS",
+        "sejarahTitle": "Sejarah Pendidikan di Malaysia",
+        "sejarahText": "Jejak pendidikan daripada pondok dan surau, sekolah vernakular dan laporan dasar, hingga bilik darjah digital dan Rancangan Pendidikan Malaysia 2026–2035.",
+        "sejarahMinggu": "14",
+        "sejarahKod": "EDUP7013",
+        "sejarahKredit": "3",
+        "pedagogiKicker": "KURSUS PEDAGOGI",
+        "pedagogiTitle": "Pedagogi Sekolah Rendah",
+        "pedagogiText": "Asas mengajar murid sekolah rendah: pembelajaran berpusatkan murid, pengurusan bilik darjah, pentaksiran bilik darjah dan pembelajaran abad ke-21.",
+        "pedagogiMinggu": "14",
+        "pedagogiKod": "PSRP7023",
+        "pedagogiKredit": "3",
+        "inklusifKicker": "KURSUS BAHARU",
+        "inklusifTitle": "Pengajian Pendidikan Inklusif",
+        "inklusifText": "Kursus berkaitan pengajian pendidikan inklusif: memahami murid berkeperluan pendidikan khas, pembelajaran bersama dalam kelas arus perdana, dan sokongan inklusif di sekolah untuk semua murid.",
+        "inklusifMinggu": "14",
+        "inklusifKod": "PKUK7043",
+        "inklusifKredit": "3",
+        "psikologiKicker": "KURSUS BAHARU",
+        "psikologiTitle": "Psikologi Pendidikan",
+        "psikologiText": "Kursus berkaitan psikologi pendidikan: memahami perkembangan murid, proses pembelajaran, motivasi, emosi dan sosial, serta bagaimana guru dapat menyokong pembelajaran yang berkesan.",
+        "psikologiMinggu": "14",
+        "psikologiKod": "EDUP7023",
+        "psikologiKredit": "3",
+        "kurikulumKicker": "KURSUS KURIKULUM",
+        "kurikulumTitle": "Kurikulum Sekolah Rendah",
+        "kurikulumText": "Memahami dan menganalisis kurikulum sekolah rendah: konsep dan reka bentuk kurikulum, kurikulum bahasa, pengurusan dan perancangan kurikulum sekolah, serta isu dan cabaran pendidikan semasa.",
+        "kurikulumMinggu": "14",
+        "kurikulumKod": "PSRK7013",
+        "kurikulumKredit": "3",
+        "kokurikulumKicker": "KURSUS BAHARU",
+        "kokurikulumTitle": "Pengurusan Kokurikulum",
+        "kokurikulumText": "Kursus berkaitan pengurusan kokurikulum: memahami perancangan, pelaksanaan dan pentaksiran aktiviti kokurikulum yang menyokong pembangunan sahsiah, bakat dan kepimpinan murid.",
+        "kokurikulumMinggu": "14",
+        "kokurikulumKod": "MPU7011",
+        "kokurikulumKredit": "3"
+      },
+      "sejarahBanner": {
+        "eyebrow": "Kursus 01 · Sejarah",
+        "title": "Sejarah Pendidikan di Malaysia",
+        "lead": "Daripada pondok dan sekolah vernakular hingga dasar pendidikan negara dan bilik darjah digital. Telusuri garis masa, baca artikel dan uji pengetahuan anda."
+      },
+      "sejarahLecturer": {
+        "name": "DR SANTHI A/P LETCHUMANAN",
+        "role": "Pensyarah Akademik",
+        "department": "Jabatan Sains Sosial",
+        "institute": "IPGM Kampus Pendidikan Teknik"
+      },
+      "timelineHead": {
+        "eyebrow": "Jejak masa",
+        "title": "Garis masa pendidikan",
+        "lead": "Peristiwa-peristiwa penting yang membentuk sekolah, kurikulum dan dasar pendidikan negara."
+      },
+      "articlesHead": {
+        "eyebrow": "Bacaan lanjut",
+        "title": "Artikel & catatan",
+        "lead": "Cerita yang mendalami dokumen, tokoh dan perdebatan dalam sejarah pendidikan Malaysia."
+      },
+      "pedagogiBanner": {
+        "eyebrow": "Kursus 02 · Pedagogi",
+        "title": "Pedagogi Sekolah Rendah",
+        "lead": "Asas mengajar murid sekolah rendah: memahami kanak-kanak, merancang pembelajaran aktif, mengurus bilik darjah dan menilai untuk belajar."
+      },
+      "pedagogiPanel": {
+        "eyebrow": "Kursus 02 · Pedagogi Sekolah Rendah · PSRP7023",
+        "title": "Di bawah Pedagogi: Minggu 1 hingga 14",
+        "lead": "Setiap minggu ialah laman baharu yang berasingan. Pilih minggu untuk membuka laman minggu tersebut — Minggu 1 disertakan dengan PDF borang kursus.",
+        "docEyebrow": "Dokumen kursus",
+        "docTitle": "Borang Maklumat Kursus PSRP7023",
+        "docText": "Pedagogi Sekolah Rendah (Primary School Pedagogy) · Kod PSRP7023 · Klasifikasi Teras · Nilai kredit 3"
+      },
+      "pedagogiTopik": {
+        "eyebrow": "Topik kursus",
+        "title": "Asas pedagogi sekolah rendah",
+        "lead": "Lima topik permulaan. Klik mana-mana kad untuk membaca nota penuh."
+      },
+      "pedagogiRefs": {
+        "eyebrow": "Untuk dipercayai",
+        "title": "Rujukan pedagogi",
+        "lead": "Sumber rujukan asas untuk topik pengajaran dan pembelajaran sekolah rendah.",
+        "card1Title": "Kementerian Pendidikan Malaysia",
+        "card1Desc": "Dasar, kurikulum dan panduan pengajaran",
+        "card2Title": "Bahagian Pembangunan Kurikulum",
+        "card2Desc": "Dokumen kurikulum KSSR dan panduan PdP",
+        "card3Title": "Pentaksiran Bilik Darjah",
+        "card3Desc": "Panduan pentaksiran berterusan sekolah rendah"
+      },
+      "inklusifBanner": {
+        "eyebrow": "Kursus 03 · Inklusif",
+        "title": "Pengajian Pendidikan Inklusif",
+        "lead": "Pengenalan pendidikan inklusif, teori dan dasarnya di Malaysia, model pengajaran dan pembelajaran inklusif, kepelbagaian murid, pengurusan bilik darjah inklusif, sosioemosi dan tingkah laku, serta isu dan cabaran dalam pendidikan inklusif."
+      },
+      "inklusifPanel": {
+        "eyebrow": "Kursus 03 · Pengajian Pendidikan Inklusif · PKUK7043",
+        "title": "Di bawah Inklusif: Minggu 1 hingga 14",
+        "lead": "Setiap minggu ialah laman baharu yang berasingan. Pilih minggu untuk membuka laman minggu tersebut — borang maklumat kursus disertakan di bawah.",
+        "docEyebrow": "Dokumen kursus",
+        "docTitle": "Borang Maklumat Kursus PKUK7043",
+        "docText": "Pengajian Pendidikan Inklusif (Inclusive Education Studies) · Kod PKUK7043 · Klasifikasi Elective (core) · Nilai kredit 3"
+      },
+      "inklusifRefs": {
+        "eyebrow": "Untuk dipercayai",
+        "title": "Rujukan inklusif",
+        "lead": "Sumber rujukan asas untuk pengajian pendidikan inklusif.",
+        "card1Title": "CAST UDL Guidelines",
+        "card1Desc": "Prinsip Universal Design for Learning (versi 3.0)",
+        "card2Title": "Garis Panduan Program Pendidikan Inklusif MBPK",
+        "card2Desc": "Edisi 2018 · Bahagian Pendidikan Khas, KPM",
+        "card3Title": "Tomlinson (2023) — The Differentiated Classroom",
+        "card3Desc": "Pengajaran terbeza untuk semua murid · ASCD"
+      },
+      "takwimBanner": {
+        "eyebrow": "Menu baharu · Takwim",
+        "title": "Takwim 2027",
+        "lead": "Kalender dari Disember 2026 hingga Disember 2027 — Disember 2026 disertakan sebelum Januari 2027. Pilih bulan dalam menu Takwim di bahagian atas laman untuk terus ke bulan berkenaan."
+      },
+      "takwimCal": {
+        "eyebrow": "Kalender tahunan",
+        "title": "Disember 2026 hingga Disember 2027",
+        "lead": "Satu bulan dipaparkan pada satu masa, bermula Disember 2026 dan kemudian Januari 2027. Tekan Bulan seterusnya untuk ke bulan berikutnya hingga Disember 2027, dan tekan mana-mana tarikh untuk melihat maklumat peristiwa pada tarikh itu. Hari Sabtu ditandakan dengan warna emas dan hari Ahad dengan warna merah."
+      },
+      "biodataHead": {
+        "eyebrow": "TENTANG PENYUNTING",
+        "title": "Biodata",
+        "lead": "Profil penyunting arkib ini."
+      },
+      "kuizHead": {
+        "eyebrow": "Uji pengetahuan anda",
+        "title": "Kuiz Sejarah Pendidikan Malaysia",
+        "lead": "10 soalan pilihan berganda, 20 saat setiap soalan. Slide akan ketepi secara automatik apabila masa tamat atau anda memilih jawapan.",
+        "introTitle": "Selamat datang ke Kuiz",
+        "introText": "Sedia uji pengetahuan tentang sejarah pendidikan Malaysia? Anda akan menjawab 10 soalan. Setiap soalan diberi masa 20 saat dan slide akan ketepi secara automatik."
+      },
+      "sejarahRefs": {
+        "eyebrow": "Untuk dipercayai",
+        "title": "Rujukan asas",
+        "lead": "Sumber utama yang menjadi tulang belakang catatan dalam blog ini.",
+        "card1Title": "Laporan Razak",
+        "card1Desc": "1956 · Dokumen asas sistem pendidikan kebangsaan",
+        "card2Title": "Akta Pelajaran 1961 & Akta Pendidikan 1996",
+        "card2Desc": "Kerangka undang-undang pendidikan Malaysia",
+        "card3Title": "PPPM 2013–2025",
+        "card3Desc": "Pelan Pembangunan Pendidikan Malaysia",
+        "card4Title": "Kementerian Pendidikan Malaysia",
+        "card4Desc": "Dasar, statistik dan arkib rasmi",
+        "noteTitle": "Nota komuniti",
+        "noteText": "Blog ini ialah arkib pembelajaran tidak formal, bukan penerbitan rasmi mana-mana agensi. Maklumat dalam blog ini dikemas kini oleh penyunting berlog masuk, jadi sila semak fakta dengan sumber asal sebelum memetiknya."
+      },
+      "footer": {
+        "brandTitle": "TaHu Arkib USJ 7",
+        "brandText": "Blog komuniti untuk belajar Berkaitan Pendidikan.",
+        "bottom": "Penyuntingan memerlukan log masuk · Perubahan disimpan di pelayan ini."
+      },
+      "takwimEventsHead": {
+        "eyebrow": "Peristiwa",
+        "title": "Peristiwa penting 2026–2027",
+        "lead": "Dokumen rasmi Kalendar Akademik PDPP KDC CoS, Ambilan Disember 2026 (Semester Disember 2026 – April 2027) dipaparkan di bawah. Tarikh-tarikh dalam Catatan PDF dilabelkan pada kalender di atas — tekan mana-mana tarikh untuk melihat maklumatnya."
+      },
+      "falsafah": {
+        "eyebrow": "ASAS PENDIDIKAN NEGARA",
+        "title": "Falsafah Pendidikan Kebangsaan",
+        "text": "Pendidikan di Malaysia adalah satu usaha berterusan ke arah memperkembangkan lagi potensi individu secara menyeluruh dan bersepadu untuk melahirkan insan yang seimbang dan harmonis dari segi intelek, rohani, emosi dan jasmani berdasarkan keyakinan dan kepercayaan kepada Tuhan. Usaha ini adalah bertujuan untuk melahirkan rakyat Malaysia yang berilmu pengetahuan, berkemahiran, mempunyai akhlak mulia, bertanggungjawab dan berkeupayaan mencapai kesejahteraan diri serta memberikan sumbangan terhadap keharmonian dan kemakmuran keluarga, masyarakat dan negara."
+      },
+      "kurikulumBanner": {
+        "eyebrow": "Kursus 05 · Kurikulum",
+        "title": "Kurikulum Sekolah Rendah",
+        "lead": "Pemahaman dan analisis kurikulum sekolah rendah: konsep dan reka bentuk kurikulum, kurikulum bahasa, pengurusan dan perancangan kurikulum sekolah, serta isu dan cabaran pendidikan semasa."
+      },
+      "kurikulumPanel": {
+        "eyebrow": "Kursus 05 · Kurikulum Sekolah Rendah · PSRK7013",
+        "title": "Di bawah Kurikulum: Minggu 1 hingga 14",
+        "lead": "Setiap minggu ialah laman baharu yang berasingan. Pilih minggu untuk membuka laman minggu tersebut — Minggu 1 disertakan dengan PDF borang maklumat kursus (MK).",
+        "docEyebrow": "Dokumen kursus (MK)",
+        "docTitle": "Borang Maklumat Kursus PSRK7013",
+        "docText": "Kurikulum Sekolah Rendah (Primary School Curriculum) · Kod PSRK7013 · Klasifikasi Teras · Nilai kredit 3 · Berkuat kuasa November 2026"
+      },
+      "kurikulumTopik": {
+        "eyebrow": "Topik kursus",
+        "title": "Terokai kurikulum sekolah rendah",
+        "lead": "Lima topik mengikut kerangka kandungan kursus. Klik mana-mana kad untuk membaca nota penuh."
+      },
+      "kurikulumRefs": {
+        "eyebrow": "Untuk dipercayai",
+        "title": "Rujukan kurikulum",
+        "lead": "Sumber rujukan asas untuk kurikulum sekolah rendah dan Kurikulum Persekolahan 2027.",
+        "card1Title": "Kurikulum Persekolahan 2027",
+        "card1Desc": "Dokumen kurikulum baharu · Bahagian Pembangunan Kurikulum",
+        "card2Title": "Bahagian Pembangunan Kurikulum",
+        "card2Desc": "Sumber khusus kursus ini · Dokumen kurikulum KSSR",
+        "card3Title": "Kementerian Pendidikan Malaysia",
+        "card3Desc": "Dasar dan hala tuju pendidikan negara"
+      }
+    }
+  },
+  "biodata": [
+    {
+      "name": "MUHAMMAD TAQIYUDDIN BIN AMINUDDIN",
+      "role": "PENYUNTING BLOG",
+      "location": "Malaysia",
+      "email": "nama@contoh.com",
+      "phone": "+60 12-345 6789",
+      "education": "IJAZAH SARJANA MUDA KAUNSELING DENGAN KEPUJIAN",
+      "interests": "Sejarah pendidikan, dasar bahasa, teknologi pembelajaran",
+      "bio": "Tulis biodata ringkas tentang diri anda di sini.",
+      "quote": "Pendidikan ialah warisan yang paling berharga.",
+      "image": "",
+      "imageAlt": "",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "name": "Nama Rakan",
+      "role": "PENYUMBANG BLOG",
+      "location": "Malaysia",
+      "email": "rakan@contoh.com",
+      "phone": "+60 12-345 6789",
+      "education": "Tulis latar belakang pendidikan",
+      "interests": "Sejarah, penulisan, pendidikan",
+      "bio": "Tulis biodata ringkas rakan anda di sini. Ceritakan pengalaman dan sumbangannya terhadap blog ini.",
+      "quote": "Berkongsi ilmu, melestarikan sejarah.",
+      "image": "",
+      "imageAlt": "",
+      "imageCredit": "",
+      "imageSource": ""
+    }
+  ],
+  "eras": [
+    {
+      "id": "era-pondok",
+      "course": "sejarah",
+      "year": "SEBELUM 1800",
+      "title": "Pondok, surau dan istana",
+      "text": "Pendidikan di Alam Melayu sudah wujud lama sebelum sekolah moden. Kanak-kanak belajar mengaji al-Quran dan asas fardu ain di rumah, surau dan masjid, manakala pondok di Patani, Kelantan dan Terengganu menjadi pusat ilmu yang menarik pelajar dari seluruh rantau. Di istana, anak-anak pembesar dididik dalam adat, sastera, sejarah dan seni pemerintahan.",
+      "image": "/images/era-01-pondok-surau.webp",
+      "imageAlt": "Surau lama di Telok Bakong dengan penduduk berkumpul di hadapannya",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": "era-penang-free-school",
+      "course": "sejarah",
+      "year": "1816",
+      "title": "Penang Free School: sekolah Inggeris pertama",
+      "text": "Ditubuhkan di Pulau Pinang pada 21 Oktober 1816, Penang Free School ialah sekolah Inggeris tertua di Asia Tenggara. Ia membuka pintu kepada pendidikan gaya Barat untuk sebahagian kecil penduduk tempatan dan menjadi model kepada sekolah Inggeris lain di Tanah Melayu.",
+      "image": "/images/era-02-penang-free-school.jpg",
+      "imageAlt": "Pintu masuk Penang Free School",
+      "imageCredit": "Foto: Cmglee · CC BY-SA 4.0 · Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cmglee_Penang_Free_School_main_gate.jpg"
+    },
+    {
+      "id": "era-vernakular",
+      "course": "sejarah",
+      "year": "1850-AN – 1900-AN",
+      "title": "Sekolah vernakular yang berasingan",
+      "text": "Pihak British membina sekolah vernakular mengikut kaum: sekolah Melayu di kawasan luar bandar, sekolah Cina dan sekolah Tamil di kawasan perlombongan serta ladang, dan sekolah Inggeris di bandar. Sistem berasingan ini meninggalkan kesan mendalam terhadap perpaduan kaum pada dekad-dekad berikutnya.",
+      "image": "/images/era-03-sekolah-vernakular.jpg",
+      "imageAlt": "Kelas sekolah Tamil di Malaya",
+      "imageCredit": "Foto: The National Archives UK · tiada sekatan · Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Primary_education_is_available_throughout_Malaya_in_Tamil_(7888161008).jpg"
+    },
+    {
+      "id": "era-mckk",
+      "course": "sejarah",
+      "year": "1905",
+      "title": "Malay College Kuala Kangsar",
+      "text": "MCKK ditubuhkan sebagai Malay Residential School untuk mendidik anak-anak pembesar Melayu. Dikenali sebagai 'Eton of the East', ia melahirkan ramai pentadbir, guru dan pemimpin yang memainkan peranan penting dalam pentadbiran dan kemerdekaan.",
+      "image": "/images/era-04-mckk.jpg",
+      "imageAlt": "Bangunan Big School Malay College Kuala Kangsar",
+      "imageCredit": "Foto: The Malay College Cyber Brigade · CC BY-SA 4.0 · Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:MCKK_Big_School.jpg"
+    },
+    {
+      "id": "era-sitc",
+      "course": "sejarah",
+      "year": "1922",
+      "title": "Maktab Perguruan Sultan Idris",
+      "text": "Sultan Idris Training College (SITC) di Tanjong Malim, Perak, ditubuhkan untuk melahirkan guru-guru Melayu. Selain mendidik guru, maktab ini menjadi ibu kepada perkembangan bahasa dan sastera Melayu moden, termasuk melalui tokoh seperti Pendeta Za'ba.",
+      "image": "/images/era-05-sitc.jpg",
+      "imageAlt": "Guru-guru lulusan Sultan Idris Training College",
+      "imageCredit": "Foto: Government of Brunei · domain awam · Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Some_of_the_Brunei_Malay_teachers_(former_students_of_Sultan_Idris_Training_College,_Tanjong_Malim,_Perak,_from_1932_to_1948).jpg"
+    },
+    {
+      "id": "era-barnes-fenn-wu",
+      "course": "sejarah",
+      "year": "1951",
+      "title": "Laporan Barnes dan Fenn-Wu",
+      "text": "Laporan Barnes mencadangkan satu sistem pendidikan kebangsaan dengan bahasa Melayu dan Inggeris sebagai bahasa pengantar, manakala Laporan Fenn-Wu membela pendidikan Cina. Ketegangan antara kedua-dua laporan membuka jalan kepada penyelesaian kompromi dalam Laporan Razak.",
+      "image": "/images/era-06-barnes-fenn-wu.jpg",
+      "imageAlt": "Ahli persatuan guru sekolah Cina Malaya pada 1951",
+      "imageCredit": "Foto: UCSTAM · domain awam · Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:The_establishment_of_United_Chinese_School_Teachers_Association_of_Malaya_(UCSTAM)_in_1951.jpg"
+    },
+    {
+      "id": "era-razak",
+      "course": "sejarah",
+      "year": "1956 – 1957",
+      "title": "Laporan Razak dan lahirnya sistem kebangsaan",
+      "text": "Laporan Razak 1956 diterima sebagai asas Dasar Pelajaran Kebangsaan. Ia menetapkan bahasa Melayu sebagai bahasa kebangsaan dan bahasa pengantar utama, sambil mengekalkan sekolah jenis kebangsaan Cina dan Tamil. Selepas merdeka pada 1957, pendidikan rendah percuma diperluas.",
+      "image": "/images/era-07-laporan-razak.jpg",
+      "imageAlt": "Mesyuarat pertama Jawatankuasa Razak pada 1955",
+      "imageCredit": "Foto: Arkib Negara Malaysia · domain awam · Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:First_meeting_of_the_Razak_Committee,_30_September_1955.png"
+    },
+    {
+      "id": "era-akta-1961",
+      "course": "sejarah",
+      "year": "1961",
+      "title": "Akta Pelajaran 1961",
+      "text": "Akta Pelajaran 1961 menterjemah Laporan Razak menjadi undang-undang. Peperiksaan awam seperti LCE, MCE dan HSC diperkenalkan, sekolah menengah Melayu bertambah, dan latihan guru dipergiat untuk menyokong sistem pendidikan kebangsaan yang baharu.",
+      "image": "/images/era-08-akta-1961.jpg",
+      "imageAlt": "Bangunan Parlimen Malaysia",
+      "imageCredit": "Foto: CEphoto, Uwe Aranas · CC BY-SA 3.0 · Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_Malaysia_Bangunan_Parlimen_Malaysia-01.jpg"
+    },
+    {
+      "id": "era-deb",
+      "course": "sejarah",
+      "year": "1970-AN",
+      "title": "Pendidikan untuk perpaduan dan mobiliti sosial",
+      "text": "Dasar Ekonomi Baru menjadikan pendidikan alat utama untuk mengurangkan jurang ekonomi dan mengukuhkan perpaduan. Bilangan pelajar Melayu di sekolah menengah dan institusi pengajian tinggi meningkat, manakala mata pelajaran vokasional dan teknikal diberi penekanan.",
+      "image": "/images/era-09-deb.jpg",
+      "imageAlt": "Pelajar dalam bengkel kemahiran di sekolah lama",
+      "imageCredit": "Foto: Kalsom cheman · CC BY-SA 4.0 · Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bengkelsekolahlama.jpg"
+    },
+    {
+      "id": "era-kbsr-kbsm",
+      "course": "sejarah",
+      "year": "1983 – 1989",
+      "title": "KBSR dan KBSM",
+      "text": "Kurikulum Baru Sekolah Rendah (1983) dan Kurikulum Bersepadu Sekolah Menengah (1989) menekankan kemahiran 3M, pembelajaran bersepadu dan pembangunan sahsiah. Kedua-duanya kemudian dikenali sebagai KBSR dan KBSM dan menjadi teras kurikulum kebangsaan selama lebih dua dekad.",
+      "image": "/images/era-10-kbsr-kbsm.jpg",
+      "imageAlt": "Perhimpunan pelajar sekolah pada era 1990-an",
+      "imageCredit": "Foto: Kalsom cheman · CC BY-SA 4.0 · Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jumlahpelajar90an.jpg"
+    },
+    {
+      "id": "era-akta-1996",
+      "course": "sejarah",
+      "year": "1996",
+      "title": "Akta Pendidikan 1996",
+      "text": "Akta Pendidikan 1996 menggantikan Akta 1961 dan memperluas ruang pendidikan swasta serta pendidikan tinggi. Universiti awam dikorporatkan, kolej swasta berkembang pesat, dan sasaran menjadikan Malaysia pusat kecemerlangan pendidikan serantau mula digerakkan.",
+      "image": "/images/era-11-akta-1996.jpg",
+      "imageAlt": "Muka depan Akta Pendidikan 1996",
+      "imageCredit": "Dokumen: Parliament of Malaysia · domain awam · Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Education_Act_1996_(Malaysia_Act_550).pdf"
+    },
+    {
+      "id": "era-ppsmi",
+      "course": "sejarah",
+      "year": "2003 – 2012",
+      "title": "PPSMI dan perdebatan bahasa",
+      "text": "Pengajaran dan Pembelajaran Sains dan Matematik dalam Bahasa Inggeris (PPSMI) bermula pada 2003. Selepas perdebatan panjang mengenai kesannya terhadap murid luar bandar, dasar itu dimansuhkan secara berperingkat mulai 2012 dan digantikan dengan MBMMBI.",
+      "image": "/images/era-12-ppsmi.jpg",
+      "imageAlt": "Bilik darjah sekolah menengah Malaysia",
+      "imageCredit": "Foto: Athirahhanis · CC BY-SA 4.0 · Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Keceriaan_kelas_pelajar_tingkatan_1.jpg"
+    },
+    {
+      "id": "era-pppm",
+      "course": "sejarah",
+      "year": "2013 – 2025",
+      "title": "Pelan Pembangunan Pendidikan Malaysia",
+      "text": "PPPM 2013–2025 memperkenalkan lima aspirasi murid dan anjakan besar dalam kurikulum, pentaksiran, kualiti guru dan penggunaan teknologi. KSSR dan KSSM diperkenalkan, PT3 menggantikan PMR, dan usaha memperkasa pendidikan STEM, TVET serta sekolah transformasi diteruskan.",
+      "image": "/images/era-13-pppm.jpg",
+      "imageAlt": "Pandangan udara Sekolah Menengah Kebangsaan Seksyen 3 Bandar Kinrara",
+      "imageCredit": "Foto: Benlol98 · CC BY-SA 4.0 · Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sekolah_Menengah_Kebangsaan_Seksyen_3_Bandar_Kinrara_Aerial_View.jpg"
+    },
+    {
+      "id": "era-digital",
+      "course": "sejarah",
+      "year": "2020 – 2025",
+      "title": "Pandemik dan bilik darjah digital",
+      "text": "Penutupan sekolah semasa pandemik COVID-19 melonjakkan pembelajaran dalam talian melalui DELIMa, Google Classroom dan pelbagai platform lain. Isu jurang digital, kesihatan mental murid dan kualiti pembelajaran hibrid menjadi agenda penting pendidikan negara hingga hari ini.",
+      "image": "/images/era-14-digital.webp",
+      "imageAlt": "Murid memeriksa suhu badan sebelum masuk ke sekolah ketika pandemik COVID-19",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": "era-rpm-2026-2035",
+      "course": "sejarah",
+      "year": "2026 – 2035",
+      "title": "Rancangan Pendidikan Malaysia 2026–2035",
+      "text": "Rancangan Pendidikan Malaysia (RPM) 2026–2035 adalah pelan induk baharu yang menargetkan transformasi sistem pendidikan negara terhadap tahun 2035. Antara fokus utamanya ialah peningkatan kualiti guru, literasi dan numerasi murid, integrasi teknologi dan kecerdasan buatan dalam pengajaran, serta persekitaran pembelajaran yang lebih inklusif dan berkelanjutan. Pelan ini dilancarkan untuk membawa Malaysia ke arah sistem pendidikan yang selaras dengan keperluan ekonomi dan masyarakat masa depan.",
+      "image": "/images/era-rpm-2026.jpg",
+      "imageAlt": "Guru mengajar murid menggunakan skrin digital dalam bilik darjah",
+      "imageCredit": "",
+      "imageSource": ""
+    }
+  ],
+  "articles": [
+    {
+      "id": "art-razak-1956",
+      "course": "sejarah",
+      "category": "DOKUMEN & DASAR",
+      "year": "1956",
+      "title": "Laporan Razak 1956: akar sistem pendidikan kebangsaan",
+      "excerpt": "Dibentang setahun sebelum merdeka, Laporan Razak menjadi kompromi yang membentuk sekolah, bahasa dan peperiksaan kita hari ini.",
+      "body": "Laporan Razak dihasilkan oleh Jawatankuasa Pelajaran yang dipengerusikan oleh Tun Abdul Razak Hussein. Ia dibentangkan pada 1956, setahun sebelum Tanah Melayu mencapai kemerdekaan, dan diterima sebagai asas sistem pendidikan kebangsaan yang kita kenal hari ini.\n\nInti laporan ini ialah hasrat menjadikan bahasa Melayu sebagai bahasa kebangsaan dan bahasa pengantar utama, sambil membenarkan sekolah jenis kebangsaan Cina dan Tamil terus beroperasi. Ia juga mencadangkan satu sukatan pelajaran yang sama, peperiksaan awam yang seragam dan latihan guru yang lebih terancang.\n\nLaporan ini merupakan kompromi antara Laporan Barnes yang mahu satu sistem sekolah sahaja dan Laporan Fenn-Wu yang mempertahankan pendidikan Cina. Penyelesaian itu tidak menyelesaikan semua ketegangan, tetapi ia memberikan kerangka yang boleh diguna pakai oleh negara baharu.\n\nWarisan Laporan Razak dapat dilihat dalam Akta Pelajaran 1961, pembinaan sekolah menengah kebangsaan dan kedudukan bahasa Melayu dalam pendidikan. Hingga hari ini, perdebatan tentang bahasa, identiti dan perpaduan masih bergema dalam dasar pendidikan Malaysia.",
+      "image": "/images/art-01-razak-1956.jpg",
+      "imageAlt": "Pengisytiharan Kemerdekaan Tanah Melayu pada 1957",
+      "imageCredit": "Foto: Kerajaan Tanah Melayu · domain awam · Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pengisytiharan_Kemerdekaan_Tanah_Melayu_1957.jpg"
+    },
+    {
+      "id": "art-mckk",
+      "course": "sejarah",
+      "category": "ERA KOLONIAL",
+      "year": "1905",
+      "title": "Malay College Kuala Kangsar: 'Eton of the East'",
+      "excerpt": "Sebuah sekolah kecil untuk anak pembesar Melayu menjadi institusi yang melahirkan sebahagian besar pentadbir awal negara.",
+      "body": "Pada 1905, pihak British menubuhkan Malay Residential School di Kuala Kangsar, Perak. Tujuannya jelas: mendidik anak-anak raja dan pembesar Melayu supaya boleh berkhidmat dalam pentadbiran kolonial. Sekolah ini kemudian dikenali sebagai Malay College Kuala Kangsar (MCKK).\n\nKurikulumnya menggabungkan bahasa Inggeris, bahasa Melayu, matematik, geografi dan latihan kepimpinan. Suasana asrama, disiplin dan jaringan sosial di MCKK membentuk satu generasi pentadbir yang kemudiannya memainkan peranan besar dalam perkhidmatan awam dan politik.\n\nAntara bekas pelajarnya ialah Tun Abdul Razak Hussein dan Tun Dr. Ismail Abdul Rahman. Kedua-duanya menjadi tonggak pentadbiran selepas merdeka. Gelaran 'Eton of the East' mencerminkan kedudukan elit sekolah ini dalam imaginasi kolonial.\n\nNamun, sejarah MCKK juga mengingatkan kita tentang ketidaksamaan akses pendidikan pada zaman kolonial. Hanya sebilangan kecil kanak-kanak Melayu yang berpeluang belajar di sana, manakala majoriti penduduk luar bandar bergantung pada sekolah Melayu yang kekurangan sumber.",
+      "image": "/images/art-02-mckk.jpg",
+      "imageAlt": "Prefect Malay College Kuala Kangsar pada 1938",
+      "imageCredit": "Foto: tidak diketahui · domain awam · Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:MCKK_prefects_of_1938.jpg"
+    },
+    {
+      "id": "art-pendidikan-islam",
+      "course": "sejarah",
+      "category": "PENDIDIKAN ISLAM",
+      "year": "Abad ke-19 – kini",
+      "title": "Daripada pondok ke universiti: evolusi pendidikan Islam",
+      "excerpt": "Pondok, madrasah, sekolah agama dan universiti Islam membentuk satu rantaian ilmu yang berterusan selama berabad-abad.",
+      "body": "Pendidikan Islam ialah antara tradisi pembelajaran paling tua di Alam Melayu. Di pondok, pelajar tinggal bersama guru, mempelajari kitab jawi dalam bidang fikah, tauhid, tafsir dan tasawuf. Hubungan guru-murid yang rapat menjadi ciri utama sistem ini.\n\nPada zaman kolonial, pendidikan Islam tidak diberi tempat yang setara dalam sistem sekolah Inggeris. Namun ia terus hidup melalui madrasah, sekolah agama negeri dan kelas mengaji di surau. Selepas merdeka, hal ehwal agama Islam berada di bawah kuasa negeri, manakala kerajaan persekutuan menyokong pendidikan Islam melalui sekolah menengah kebangsaan dan kolej Islam.\n\nInstitusi seperti Kolej Islam Klang, Fakulti Pengajian Islam di universiti awam dan Universiti Islam Antarabangsa Malaysia (ditubuhkan 1983) membawa pengajian Islam ke peringkat tinggi. Pada masa yang sama, sekolah tahfiz dan sekolah agama rakyat terus berkembang dengan identiti masing-masing.\n\nHari ini, pendidikan Islam diajar sebagai mata pelajaran teras bagi murid Muslim di sekolah kebangsaan, dengan penekanan pada pemahaman, adab dan kemahiran abad ke-21. Cabarannya ialah memastikan tradisi ilmu yang kaya ini relevan, inklusif dan tidak terpisah daripada dunia moden.",
+      "image": "/images/art-03-pendidikan-islam.jpg",
+      "imageAlt": "Bangunan Madrasah Sirajul Islam",
+      "imageCredit": "Foto: Chongkian · CC BY-SA 4.0 · Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sirajul_Islam_Madrasa.jpg"
+    },
+    {
+      "id": "art-ppsmi",
+      "course": "sejarah",
+      "category": "BAHASA & DASAR",
+      "year": "2003",
+      "title": "PPSMI: apabila sains diajar dalam bahasa Inggeris",
+      "excerpt": "Satu dasar yang berani, satu perdebatan yang panjang. PPSMI mengubah cara Matematik dan Sains diajar selama hampir sedekad.",
+      "body": "Pada 2003, kerajaan memperkenalkan Pengajaran dan Pembelajaran Sains dan Matematik dalam Bahasa Inggeris (PPSMI). Rasionalnya ialah penguasaan bahasa Inggeris dalam bidang sains dan teknologi, terutamanya untuk bersaing dalam ekonomi global.\n\nDasar ini mendapat tentangan daripada pelbagai pihak. Penentang berhujah bahawa murid luar bandar, yang kurang pendedahan kepada bahasa Inggeris, akan lebih terjejas. Guru pula perlu menyesuaikan kaedah pengajaran dalam masa yang singkat, manakala kebimbangan terhadap kedudukan bahasa Melayu terus meningkat.\n\nSelepas kajian dan perdebatan, kerajaan mengumumkan pemansuhan berperingkat mulai 2012. Ia digantikan dengan dasar Memartabatkan Bahasa Malaysia dan Memperkukuh Bahasa Inggeris (MBMMBI). Namun begitu, program Dwibahasa (DLP) yang diperkenalkan kemudian membenarkan sesetengah sekolah mengajar Sains dan Matematik dalam bahasa Inggeris.\n\nPPSMI menunjukkan betapa isu bahasa dalam pendidikan bukan sekadar soal pedagogi. Ia berkait rapat dengan identiti negara, keadilan sosial dan peluang ekonomi — sebab itu perdebatan itu tidak pernah benar-benar tamat.",
+      "image": "/images/art-04-ppsmi-sains.jpg",
+      "imageAlt": "Murid-murid menjalankan eksperimen sains di dalam bilik darjah",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": "art-kbsr-kbsm",
+      "course": "sejarah",
+      "category": "KURIKULUM",
+      "year": "1983",
+      "title": "KBSR dan KBSM: kurikulum untuk negara membangun",
+      "excerpt": "Kemahiran 3M, pembelajaran bersepadu dan pembangunan sahsiah menjadi teras kurikulum selama lebih dua dekad.",
+      "body": "Kurikulum Baru Sekolah Rendah (KBSR) mula dilaksanakan pada 1983, diikuti Kurikulum Bersepadu Sekolah Menengah (KBSM) pada 1989. Kedua-duanya bertujuan menyatukan pengetahuan, kemahiran dan nilai dalam satu pengalaman pembelajaran yang lebih bermakna.\n\nKBSR memberi penekanan pada kemahiran asas 3M — membaca, menulis dan mengira — serta perkembangan sahsiah murid. KBSM pula memperluas pembelajaran kepada bidang kemanusiaan, sains, teknik dan vokasional, dengan penekanan pada nilai murni dan kemahiran berfikir.\n\nPada 2011, KBSR digantikan dengan Kurikulum Standard Sekolah Rendah (KSSR), dan KBSM pula digantikan dengan KSSM mulai 2017. Perubahan ini membawa pendekatan berasaskan standard, kemahiran berfikir aras tinggi (KBAT) dan pentaksiran bilik darjah yang lebih holistik.\n\nWalaupun nama dan bentuknya berubah, persoalan asas KBSR dan KBSM masih relevan: bagaimana kurikulum boleh membentuk murid yang berilmu, berakhlak dan bersedia menghadapi dunia yang berubah?",
+      "image": "/images/art-05-kbsr-kbsm.jpg",
+      "imageAlt": "Perhimpunan pelajar sekolah pada era 1990-an",
+      "imageCredit": "Foto: Kalsom cheman · CC BY-SA 4.0 · Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jumlahpelajar90an.jpg"
+    },
+    {
+      "id": "art-digital",
+      "course": "sejarah",
+      "category": "ERA DIGITAL",
+      "year": "2020",
+      "title": "DELIMa dan masa depan pembelajaran digital",
+      "excerpt": "Pandemik memaksa sekolah berpindah ke dalam talian dalam masa beberapa minggu. Apa yang kekal selepas itu?",
+      "body": "Apabila sekolah ditutup semasa pandemik COVID-19 pada 2020, pembelajaran berpindah ke rumah secara mendadak. Kementerian Pendidikan memperkenalkan DELIMa sebagai platform pembelajaran digital utama, disamping penggunaan Google Classroom, Microsoft Teams dan aplikasi pesanan ringkas oleh guru dan murid.\n\nPeralihan ini mendedahkan jurang digital yang serius. Bukan semua murid mempunyai peranti, data Internet atau ruang belajar yang sesuai. Guru pula terpaksa mempelajari kemahiran baharu dalam masa yang sangat singkat. Laporan demi laporan menunjukkan bahawa pembelajaran hilang (learning loss) berlaku, terutamanya dalam kalangan murid daripada keluarga berpendapatan rendah.\n\nSelepas pandemik, sekolah tidak kembali sepenuhnya kepada cara lama. Pembelajaran hibrid, pentaksiran dalam talian dan penggunaan bahan digital terus digunakan. Program seperti TS25 dan inisiatif literasi digital guru memperkuatkan usaha ini, manakala isu keselamatan siber dan privasi data murid semakin diberi perhatian.\n\nMenjelang 2026, kemunculan alat kecerdasan buatan generatif membuka babak baharu. Persoalannya bukan lagi sama ada teknologi patut digunakan, tetapi bagaimana ia digunakan secara adil, selamat dan bermakna untuk setiap murid — bukan hanya mereka yang mempunyai akses.",
+      "image": "/images/art-06-digital.jpg",
+      "imageAlt": "Pelajar menggunakan komputer di makmal komputer sekolah",
+      "imageCredit": "Foto: Al Ibrahim · CC BY-SA 2.0 · Wikimedia Commons",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:365.203_-_Concave_At_Computer_Lab_(4475786680).jpg"
+    },
+    {
+      "id": "art-penang-free-school",
+      "course": "sejarah",
+      "category": "ERA KOLONIAL",
+      "year": "1816",
+      "title": "Penang Free School: sekolah Inggeris pertama di Asia Tenggara",
+      "excerpt": "Dibuka pada 21 Oktober 1816 di George Town, Penang Free School menjadi sekolah Inggeris tertua di Asia Tenggara dan model bagi pendidikan aliran Inggeris di Tanah Melayu.",
+      "body": "Penang Free School (PFS) dibuka pada 21 Oktober 1816 di George Town, Pulau Pinang, hasil usaha Rev. Robert Sparke Hutchings. Namanya \"Free School\" kerana pintunya terbuka kepada semua kanak-kanak tanpa mengira kaum atau agama — sesuatu yang luar biasa pada zaman itu. Ia diiktiraf sebagai sekolah Inggeris tertua di Asia Tenggara.\n\nKurikulum awalnya menekankan membaca, menulis, mengira dan pendidikan agama, dengan bahasa Inggeris sebagai medium utama. Sekolah ini melahirkan golongan kerani, guru, jurutera dan pentadbir yang diperlukan oleh ekonomi kolonial. Pada 1928, PFS berpindah ke kampusnya di Green Lane yang masih digunakan hingga hari ini.\n\nAntara bekas pelajarnya ialah Dr. Wu Lien-teh, doktor yang memainkan peranan penting dalam menangani wabak pneumonik di Manchuria, serta Tunku Abdul Rahman Putra Al-Haj, Perdana Menteri pertama Malaysia. Kejayaan mereka melambangkan peranan sekolah aliran Inggeris sebagai tangga mobiliti sosial.\n\nNamun aksesnya terhad. Kebanyakan murid datang dari bandar dan keluarga yang mampu, manakala kanak-kanak Melayu di luar bandar kekal di sekolah Melayu yang kekurangan kemudahan. Jurang ini menjadi salah satu isu yang mendorong usaha penyatuan sistem pendidikan selepas Perang Dunia Kedua.\n\nHari ini PFS ialah Sekolah Menengah Kebangsaan Penang Free School. Warisannya kekal sebagai peringatan bahawa pendidikan boleh membuka pintu merentasi kelas dan kaum — tetapi hanya jika aksesnya benar-benar adil.",
+      "image": "/images/era-02-penang-free-school.jpg",
+      "imageAlt": "Pintu masuk Penang Free School",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": "art-vernakular",
+      "course": "sejarah",
+      "category": "SEKOLAH VERNAKULAR",
+      "year": "1850-an – 1900-an",
+      "title": "Empat aliran, satu tanah: sekolah vernakular zaman kolonial",
+      "excerpt": "Sekolah Melayu, Inggeris, Cina dan Tamil tumbuh berasingan dengan bahasa, kurikulum dan sumber kewangan yang berbeza. Warisan aliran ini masih membentuk perdebatan pendidikan hari ini.",
+      "body": "Pada abad ke-19 dan awal abad ke-20, sistem pendidikan di Tanah Melayu terbahagi kepada empat aliran utama: sekolah Melayu, sekolah Inggeris, sekolah Cina dan sekolah Tamil. Setiap aliran mempunyai bahasa pengantar, kurikulum dan sumber kewangan yang berbeza.\n\nSekolah Melayu biasanya bertahan empat tahun dan menekankan kemahiran asas membaca, menulis dan mengira, serta pertanian dan pertukangan. Ia dibiayai kerajaan tetapi sering kekurangan guru terlatih dan kemudahan. Sekolah Inggeris pula mendapat dana dan guru yang lebih baik, terletak di bandar, dan menjadi laluan kepada jawatan dalam pentadbiran kolonial.\n\nSekolah Cina dibangunkan oleh komuniti Cina dengan bahasa Mandarin dan hubungan rapat dengan perkembangan pendidikan di China. Sekolah Tamil pula lahir di ladang getah untuk anak-anak pekerja India, selalunya dengan bangunan, guru dan peralatan yang paling daif. Perbezaan ini mencerminkan kedudukan ekonomi dan sosial setiap komuniti.\n\nPemisahan aliran bukan sekadar soal bahasa. Ia menghasilkan kurikulum, buku teks dan budaya sekolah yang berbeza, sekali gus menyukarkan perpaduan. Kritik terhadap dasar \"pecah dan perintah\" kolonial menjadi asas kepada Laporan Barnes, Laporan Fenn-Wu dan akhirnya Laporan Razak.\n\nHari ini sekolah vernakular masih wujud dalam sistem pendidikan negara. Perdebatan tentang bahasa, identiti dan perpaduan yang bermula lebih seabad lalu belum selesai sepenuhnya.",
+      "image": "/images/era-03-sekolah-vernakular.jpg",
+      "imageAlt": "Kelas sekolah Tamil di Malaya",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": "art-sitc",
+      "course": "sejarah",
+      "category": "PENDIDIKAN GURU",
+      "year": "1922",
+      "title": "Sultan Idris Training College: kilang guru Melayu",
+      "excerpt": "Ditubuhkan pada 1922 di Tanjong Malim, SITC menjadi pusat latihan guru Melayu yang bukan sahaja mengajar membaca dan menulis, tetapi juga menyemai kesedaran bangsa.",
+      "body": "Sultan Idris Training College (SITC) ditubuhkan pada 29 November 1922 di Tanjong Malim, Perak, dan dinamakan sempena Sultan Idris Murshidul Adzam Shah I. Penubuhannya didorong oleh keperluan melatih guru tempatan untuk sekolah Melayu yang semakin banyak.\n\nKurikulum SITC menggabungkan ilmu pendidikan dengan bahasa Melayu, kesusasteraan, sejarah, geografi, pendidikan Islam, pertanian dan kemahiran teknikal. Guru-guru dilatih supaya bukan sahaja boleh mengajar, tetapi juga menjadi pemimpin di kampung dan komuniti.\n\nAntara tokoh yang berkhidmat di SITC ialah Zainal Abidin Ahmad, atau lebih dikenali sebagai Za'ba, yang banyak menulis buku tatabahasa dan panduan bahasa Melayu. Karya beliau membantu memodenkan bahasa Melayu dan menjadikannya bahasa ilmu yang setara dengan keperluan sekolah.\n\nSITC menjadi pusat kegiatan intelektual dan nasionalisme Melayu. Pelajarnya terlibat dalam persatuan, majalah dan perbincangan politik, manakala graduannya tersebar ke seluruh Tanah Melayu dan Borneo. Ramai yang kemudian menjadi penulis, pentadbir dan pemimpin masyarakat.\n\nInstitusi ini berkembang menjadi Institut Perguruan Sultan Idris dan akhirnya Universiti Pendidikan Sultan Idris (UPSI) pada 1997. Warisannya kekal dalam tradisi latihan guru dan pemartabatan bahasa Melayu.",
+      "image": "/images/era-05-sitc.jpg",
+      "imageAlt": "Guru-guru lulusan Sultan Idris Training College",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": "art-barnes-fenn-wu",
+      "course": "sejarah",
+      "category": "DOKUMEN & DASAR",
+      "year": "1951",
+      "title": "Laporan Barnes dan Fenn-Wu: dua visi untuk sekolah Malaya",
+      "excerpt": "Laporan Barnes mahu satu sistem sekolah kebangsaan, manakala Laporan Fenn-Wu mempertahankan sekolah Cina. Pertembungan dua visi ini membuka jalan kepada Laporan Razak 1956.",
+      "body": "Pada 1950, kerajaan kolonial menubuhkan Jawatankuasa Barnes yang dipengerusikan oleh L.J. Barnes, seorang pendidik dari Britain. Laporannya pada 1951 mencadangkan satu sistem sekolah kebangsaan dengan bahasa Melayu dan Inggeris sebagai medium, serta penghapusan beransur-ansur sekolah vernakular.\n\nCadangan itu menimbulkan kebimbangan dalam kalangan komuniti Cina. Dua ahli akademik, William P. Fenn dan Wu Teh Yao, diminta mengkaji semula isu tersebut. Laporan Fenn-Wu 1951 menegaskan bahawa sekolah Cina mempunyai nilai budaya dan pendidikan yang tersendiri, dan memperingatkan bahawa paksaan boleh merosakkan perpaduan.\n\nKerajaan kolonial menerima sebahagian besar Laporan Barnes tetapi melunakkannya. Perdebatan awam menjadi panas, dengan demonstrasi dan memorandum daripada pelbagai pertubuhan. Isu bahasa bukan lagi soal pedagogi semata-mata, tetapi soal identiti dan hak komuniti.\n\nJalan tengah muncul melalui Laporan Razak 1956. Ia menerima bahasa Melayu sebagai bahasa kebangsaan dan bahasa pengantar utama, bahasa Inggeris sebagai bahasa kedua wajib, dan membenarkan bahasa ibunda di peringkat rendah. Satu sukatan pelajaran dan peperiksaan kebangsaan diperkenalkan.\n\nPertembungan Barnes dan Fenn-Wu menunjukkan bahawa reformasi pendidikan tidak boleh dilakukan secara paksaan. Perubahan yang bertahan memerlukan rundingan, kepercayaan dan kompromi antara pelbagai pihak.",
+      "image": "/images/era-06-barnes-fenn-wu.jpg",
+      "imageAlt": "Ahli persatuan guru sekolah Cina Malaya pada 1951",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": "art-akta-1961",
+      "course": "sejarah",
+      "category": "UNDANG-UNDANG",
+      "year": "1961",
+      "title": "Akta Pelajaran 1961: asas undang-undang pendidikan kebangsaan",
+      "excerpt": "Berdasarkan Laporan Rahman Talib, Akta Pelajaran 1961 menyeragamkan kurikulum, bahasa dan pentadbiran sekolah — dan meninggalkan kesan mendalam kepada sekolah Cina dan Tamil.",
+      "body": "Akta Pelajaran 1961 digubal berdasarkan Laporan Rahman Talib 1960 dan dikuatkuasakan pada 1961. Ia menggantikan ordinan pendidikan sebelumnya dan menjadi asas undang-undang sistem pendidikan kebangsaan sehingga Akta Pendidikan 1996.\n\nAntara perubahan utamanya ialah pendidikan rendah percuma, kemajuan automatik ke peringkat seterusnya, bahasa Melayu sebagai bahasa pengantar utama, bahasa Inggeris sebagai bahasa kedua wajib, serta sukatan pelajaran dan peperiksaan kebangsaan yang seragam. Sekolah menengah perlu memilih sama ada menjadi sekolah menengah kebangsaan atau kekal sebagai sekolah bantuan kerajaan dengan bahasa pengantar sendiri.\n\nAkta ini membolehkan kerajaan memperluas akses pendidikan dan mengurangkan buta huruf. Namun ia juga menimbulkan ketegangan. Ramai sekolah menengah Cina memilih menjadi sekolah menengah jenis kebangsaan, manakala sebahagian lain menjadi sekolah persendirian yang dikenali sebagai sekolah menengah persendirian Cina (独中).\n\nSekolah misi dan sekolah Tamil turut mengalami proses penyesuaian. Guru, buku teks dan peperiksaan diselaraskan, manakala kuasa kerajaan pusat ke atas pendidikan diperkukuh. Bagi sesetengah pihak, ini tanda kemajuan; bagi yang lain, ia ancaman kepada bahasa dan budaya.\n\nAkta 1961 membentuk wajah pendidikan negara selama lebih tiga dekad. Perdebatan tentang bahasa pengantar, jenis sekolah dan perpaduan yang lahir daripadanya masih bergema dalam dasar pendidikan hari ini.",
+      "image": "/images/era-08-akta-1961.jpg",
+      "imageAlt": "Bangunan Parlimen Malaysia",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": "art-deb",
+      "course": "sejarah",
+      "category": "DASAR PEMBANGUNAN",
+      "year": "1970-an",
+      "title": "DEB dan pendidikan: merapatkan jurang, membuka peluang",
+      "excerpt": "Dasar Ekonomi Baru menjadikan pendidikan alat utama untuk membasmi kemiskinan dan menyusun semula masyarakat. Kesan dan kritiknya masih relevan sehingga kini.",
+      "body": "Selepas peristiwa 13 Mei 1969, kerajaan memperkenalkan Dasar Ekonomi Baru (DEB) pada 1971 dengan dua matlamat utama: membasmi kemiskinan dan menyusun semula masyarakat supaya pengenalan ekonomi tidak lagi terikat kepada kaum.\n\nPendidikan menjadi instrumen utama DEB. Kerajaan membina lebih banyak sekolah luar bandar, asrama, maktab dan universiti. Kuota kemasukan ke universiti, biasiswa dan program matrikulasi diperluas untuk meningkatkan penyertaan Bumiputera dalam pendidikan tinggi. MARA dan UiTM memainkan peranan penting dalam latihan kemahiran dan profesional.\n\nBahasa Melayu juga diperluas sebagai bahasa pengantar di sekolah dan universiti. Peralihan ini bertujuan menyatukan murid daripada pelbagai latar belakang dan mengurangkan kebergantungan kepada bahasa kolonial. Pada masa yang sama, bahasa Inggeris kekal penting dalam sains, teknologi dan perniagaan.\n\nHasilnya bercampur. Penyertaan Bumiputera dalam pendidikan tinggi meningkat, kadar kemiskinan menurun, dan lebih ramai kanak-kanak luar bandar menamatkan persekolahan. Namun kritik menyatakan dasar kuota boleh menjejaskan meritokrasi, manakala jurang kualiti antara sekolah bandar dan luar bandar masih wujud.\n\nDEB tamat secara rasmi pada 1990 dan digantikan oleh Dasar Pembangunan Nasional, tetapi banyak dasar pendidikan yang lahir daripadanya kekal. Perdebatan tentang ekuiti, merit dan keadilan sosial masih menjadi teras perbincangan pendidikan Malaysia.",
+      "image": "/images/era-09-deb.jpg",
+      "imageAlt": "Pelajar dalam bengkel kemahiran di sekolah lama",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": "art-akta-1996",
+      "course": "sejarah",
+      "category": "UNDANG-UNDANG",
+      "year": "1996",
+      "title": "Akta Pendidikan 1996: pendidikan sebagai hak dan industri",
+      "excerpt": "Akta Pendidikan 1996 (Akta 550) memperluas skop pendidikan daripada prasekolah hingga pengajian tinggi, termasuk pendidikan swasta dan jaminan kualiti.",
+      "body": "Akta Pendidikan 1996, atau Akta 550, diluluskan untuk menggantikan Akta Pelajaran 1961. Ia menjadi rangka undang-undang utama pendidikan Malaysia hingga hari ini dan memperluas skop kepada prasekolah, pendidikan rendah, menengah, lepasan menengah, pendidikan khas, pendidikan guru dan pengajian tinggi.\n\nAkta ini memberi penekanan kepada kurikulum kebangsaan, bahasa Melayu sebagai bahasa pengantar utama, dan pembangunan rohani, jasmani dan emosi murid. Ia juga mengiktiraf pendidikan swasta sebagai sebahagian daripada sistem pendidikan negara, selaras dengan usaha menjadikan Malaysia pusat kecemerlangan pendidikan.\n\nAntara perubahan penting ialah pengawalan kualiti pendidikan tinggi swasta, penubuhan Lembaga Akreditasi Negara, dan peruntukan pendidikan wajib di peringkat rendah yang mula dikuatkuasakan pada 2003. Pendidikan khas dan pendidikan teknik serta vokasional turut diberi tempat yang lebih jelas.\n\nNamun akta ini juga dikritik kerana memberi kuasa besar kepada menteri dan kerajaan pusat. Isu bahasa, pendidikan agama, kebebasan akademik dan autonomi institusi menjadi bahan perdebatan. Pindaan demi pindaan dilakukan untuk menyesuaikan dengan keperluan semasa.\n\nAkta Pendidikan 1996 mencerminkan peralihan Malaysia daripada negara membangun kepada ekonomi berpendapatan sederhana yang bergantung kepada ilmu. Ia bukan dokumen statik, tetapi kerangka yang terus berubah bersama masyarakat.",
+      "image": "/images/era-11-akta-1996.jpg",
+      "imageAlt": "Muka depan Akta Pendidikan 1996",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": "art-pppm",
+      "course": "sejarah",
+      "category": "PELAN PEMBANGUNAN",
+      "year": "2013 – 2025",
+      "title": "Pelan Pembangunan Pendidikan Malaysia: 11 lonjakan untuk masa depan",
+      "excerpt": "PPPM 2013–2025 menetapkan 11 lonjakan reformasi, daripada akses prasekolah dan kualiti guru hingga penggunaan teknologi dan penglibatan ibu bapa.",
+      "body": "Pelan Pembangunan Pendidikan Malaysia (PPPM) 2013–2025 dilancarkan pada 2013 sebagai pelan induk reformasi pendidikan negara. Ia dibina atas lima aspirasi sistem — akses, kualiti, ekuiti, perpaduan dan kecekapan — serta enam aspirasi murid yang merangkumi pengetahuan, kemahiran berfikir, kepimpinan, dwibahasa, etika dan identiti negara.\n\nPPPM mengandungi 11 lonjakan. Antaranya memastikan akses sejagat kepada pendidikan berkualiti, meningkatkan penguasaan bahasa Melayu dan bahasa Inggeris, membangunkan nilai dan identiti, menjadikan perguruan profesion pilihan, memperkukuh kepimpinan sekolah, memberi autonomi kepada pejabat pendidikan daerah, mentransformasikan pengajaran dan pembelajaran, memaksimumkan hasil murid, memanfaatkan ICT, serta meningkatkan penglibatan ibu bapa dan komuniti.\n\nPelan ini menetapkan sasaran yang boleh diukur, seperti peningkatan penyertaan prasekolah, pengurangan jurang bandar-luar bandar, peningkatan prestasi dalam pentaksiran antarabangsa, dan penyediaan akses internet di sekolah. Pelbagai inisiatif seperti sekolah transformasi, KSSM, pembelajaran abad ke-21 dan program literasi serta numerasi diperkenalkan.\n\nPandemik COVID-19 pada 2020 mengubah landskap. Penutupan sekolah mempercepatkan pembelajaran dalam talian, tetapi juga mendedahkan jurang digital dan kehilangan pembelajaran. Kajian semula pertengahan penggal pada 2018 dan penyesuaian selepas pandemik menunjukkan bahawa pelan yang baik perlu fleksibel.\n\nMenjelang 2025, PPPM meninggalkan warisan penting: budaya perancangan berasaskan data, penekanan kepada kualiti guru, dan kesedaran bahawa pendidikan adalah tanggungjawab bersama kerajaan, sekolah, keluarga dan komuniti. Cabaran seterusnya ialah memastikan setiap murid benar-benar mendapat manfaat daripada reformasi ini.",
+      "image": "/images/era-13-pppm.jpg",
+      "imageAlt": "Pandangan udara sekolah menengah moden",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": "art-rpm-2026-2035",
+      "course": "sejarah",
+      "category": "PELAN PEMBANGUNAN",
+      "year": "2026 – 2035",
+      "title": "Rancangan Pendidikan Malaysia 2026–2035: pelan transformasi pendidikan negara",
+      "excerpt": "RPM 2026–2035 adalah pelan induk baharu yang menargetkan transformasi sistem pendidikan negara terhadap tahun 2035, dengan penumpu pada kualiti guru, literasi murid, teknologi dan pembelajaran inklusif.",
+      "body": "Rancangan Pendidikan Malaysia (RPM) 2026–2035 adalah pelan induk baharu yang menargetkan transformasi sistem pendidikan negara terhadap tahun 2035.\n\nAntara fokus utamanya ialah:\n\n1. Peningkatan kualiti guru — latihan profesional berterusan dan pengiktirafan profesional guru.\n2. Literasi dan numerasi murid — memastikan setiap murid menguasai asas membaca, menulis dan mengira.\n3. Integrasi teknologi dan kecerdasan buatan (AI) dalam pengajaran dan pembelajaran.\n4. Persekitaran pembelajaran yang lebih inklusif dan berkelanjutan.\n5. Penyejajaran sistem pendidikan dengan keperluan ekonomi dan masyarakat masa depan.\n\nPelan ini dilancarkan untuk membawa Malaysia ke arah sistem pendidikan yang selaras dengan keperluan dunia kerja dan keperluan masyarakat pada era seterusnya. Ia membina upon warisan PPPM 2013–2025 dan menjawab cabaran pasca-pandemik, jurang digital, dan keperluan kemahiran abad ke-21.\n\nAntara sasaran yang ditetapkan ialah peningkatan prestasi murid dalam pentaksiran antarabangsa, peningkatan akses internet di semua sekolah, dan peningkatan kualiti perkhidmatan prasekolah kepada semua kanak-kanak Malaysia.",
+      "image": "/images/era-rpm-2026.jpg",
+      "imageAlt": "Guru mengajar murid menggunakan skrin digital dalam bilik darjah",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": "art-ped-01",
+      "course": "pedagogi",
+      "category": "ASAS PEDAGOGI",
+      "year": "2026",
+      "title": "Apakah pedagogi sekolah rendah?",
+      "excerpt": "Pedagogi ialah seni dan sains mengajar. Di sekolah rendah, ia bermula daripada memahami kanak-kanak — bukan sekadar menyampaikan kandungan.",
+      "body": "Pedagogi ialah seni dan sains mengajar. Ia merangkumi cara guru merancang pembelajaran, memilih pendekatan, mengurus bilik darjah dan menilai kemajuan murid. Pedagogi bukan sekadar teknik menyampaikan fakta; ia juga soal hubungan, empati dan kepercayaan antara guru dengan murid.\n\nDi sekolah rendah, pedagogi perlu bermula daripada memahami dunia kanak-kanak. Murid berumur tujuh hingga dua belas tahun belajar melalui pengalaman konkrit, permainan, cerita dan interaksi sosial. Guru yang berkesan menukar konsep abstrak kepada aktiviti yang boleh dilihat, disentuh dan dialami.\n\nTiga prinsip asas pedagogi sekolah rendah:\n\n1. Bermula daripada yang dekat — diri, keluarga, sekolah dan komuniti murid.\n2. Belajar melalui membuat — manipulatif, projek kecil dan penyelesaian masalah harian.\n3. Memberi maklum balas — pujian yang spesifik dan pembetulan yang mesra membina keyakinan murid.\n\nPedagogi yang baik juga mengiktiraf kepelbagaian. Dalam satu kelas, ada murid yang membaca dengan lancar, ada yang masih mengeja, ada yang memerlukan sokongan bahasa dan ada yang belajar paling baik secara visual. Tugas guru bukan menyamakan semua murid, tetapi memastikan setiap murid bergerak ke hadapan.",
+      "image": "/images/era-12-ppsmi.jpg",
+      "imageAlt": "Bilik darjah dengan murid dan guru",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": "art-ped-02",
+      "course": "pedagogi",
+      "category": "PENDEKATAN PENGAJARAN",
+      "year": "2026",
+      "title": "Pembelajaran berpusatkan murid di sekolah rendah",
+      "excerpt": "Apabila murid menjadi pelaku utama dalam bilik darjah, pembelajaran menjadi lebih bermakna. Guru beralih daripada pensyarah kepada fasilitator.",
+      "body": "Pembelajaran berpusatkan murid (student-centred learning) meletakkan murid sebagai pelaku utama dalam proses pembelajaran. Guru bukan lagi satu-satunya sumber ilmu; guru menjadi pereka pengalaman belajar, fasilitator perbincangan dan pemudah cara penerokaan.\n\nPendekatan ini tidak bermakna guru kurang berperanan. Sebaliknya, perancangan guru menjadi lebih teliti: memilih soalan yang membuka pemikiran, menyediakan bahan yang mencukupi, dan menjangka salah faham murid sebelum ia berlaku.\n\nContohnya, dalam topik tumbuhan, guru boleh memulakan dengan soalan: “Apa yang berlaku kepada daun yang disimpan dalam gelap selama seminggu?” Murid meramal, menjalankan pemerhatian, merekod hasil dan membentangkan dapatan dalam kumpulan kecil. Guru membimbing perbincangan dan menyambungkan dapatan itu dengan konsep fotosintesis.\n\nAntara ciri bilik darjah berpusatkan murid:\n\n1. Murid bercakap dan bekerjasama lebih banyak daripada guru berceramah.\n2. Tugasan terbuka yang membenarkan pelbagai jawapan munasabah.\n3. Penilaian kendiri dan penilaian rakan sebaya yang ringkas.\n4. Ruang untuk murid memilih cara menunjukkan pemahaman mereka — lukisan, lakonan, penulisan atau pembentangan.\n\nCabaran utamanya ialah pengurusan masa dan bunyi bising. Namun, dengan rutin kelas yang jelas dan tugasan yang tersusun, pembelajaran aktif boleh berjalan dengan tenang dan teratur.",
+      "image": "/images/art-04-ppsmi-sains.jpg",
+      "imageAlt": "Murid menjalankan eksperimen sains di dalam bilik darjah",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": "art-ped-03",
+      "course": "pedagogi",
+      "category": "PENGURUSAN BILIK DARJAH",
+      "year": "2026",
+      "title": "Pengurusan bilik darjah yang mesra murid",
+      "excerpt": "Bilik darjah yang teratur bukan lahir daripada hukuman, tetapi daripada rutin, jangkaan yang jelas dan hubungan yang dibina sejak hari pertama.",
+      "body": "Pengurusan bilik darjah ialah kemahiran mencipta persekitaran yang selamat, teratur dan mesra pembelajaran. Ia bukan tentang mengawal murid dengan kuat, tetapi tentang membina rutin yang boleh dijangka supaya murid tahu apa yang perlu dilakukan tanpa perlu diarahkan berulang kali.\n\nHari pertama persekolahan amat penting. Guru yang meluangkan masa menetapkan jangkaan — cara masuk kelas, cara meminta bantuan, cara menyimpan bahan dan cara bercakap dengan rakan — akan menuai hasil sepanjang tahun. Rutin yang diajar secara eksplisit lebih berkesan daripada peraturan yang ditampal di dinding.\n\nStrategi yang praktikal:\n\n1. Mulakan dengan rutin kecil: masuk kelas, susun meja, sediakan buku dan senyap apabila loceng berbunyi.\n2. Gunakan isyarat yang konsisten, contohnya kiraan tiga atau tangan diangkat, untuk meminta perhatian.\n3. Beri pilihan terhad: “Adakah kamu mahu siapkan latihan ini secara individu atau berpasangan?”\n4. Tegur tingkah laku, bukan peribadi murid: “Tolong hentikan perbualan dan sambung tugasan,” bukan “Kamu memang nakal.”\n5. Raikan usaha dan kemajuan kecil supaya murid melihat bahawa tingkah laku baik memberi kesan.\n\nPengurusan bilik darjah juga berkait rapat dengan kesejahteraan. Murid yang rasa dihargai lebih mudah menerima bimbingan. Guru yang tenang, adil dan konsisten menjadi contoh terbaik tentang cara berinteraksi dengan hormat.",
+      "image": "/images/era-10-kbsr-kbsm.jpg",
+      "imageAlt": "Perhimpunan pelajar sekolah pada era 1990-an",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": "art-ped-04",
+      "course": "pedagogi",
+      "category": "PENTAKSIRAN",
+      "year": "2026",
+      "title": "Pentaksiran Bilik Darjah (PBD): menilai untuk belajar",
+      "excerpt": "Pentaksiran bukan penghakiman akhir. Dalam PBD, guru mengumpul bukti pembelajaran setiap hari untuk membantu murid terus maju.",
+      "body": "Pentaksiran Bilik Darjah (PBD) ialah proses berterusan mengumpul bukti tentang apa yang murid tahu dan boleh lakukan. Tujuannya bukan semata-mata memberi gred, tetapi membantu guru menyesuaikan pengajaran dan membantu murid mengenal pasti langkah seterusnya.\n\nDalam PBD, guru menggunakan pelbagai kaedah: pemerhatian, soalan lisan, kuiz pendek, tugasan bertulis, projek dan persembahan. Bukti ini direkodkan mengikut tahap penguasaan murid, bukan dibandingkan secara terbuka antara rakan sekelas.\n\nPrinsip penting PBD:\n\n1. Berterusan — pentaksiran berlaku sepanjang proses pembelajaran, bukan hanya pada akhir topik.\n2. Autentik — tugasan menyerupai situasi sebenar dan menguji pemahaman, bukan hafalan semata-mata.\n3. Membina — maklum balas menerangkan apa yang sudah baik dan apa yang perlu diperbaiki.\n4. Adil — peluang diberikan kepada murid untuk menunjukkan kemajuan melalui pelbagai cara.\n\nContohnya, selepas topik pecahan, guru boleh memberikan tiga soalan pendek, memerhati cara murid menggunakan bahan konkrit, dan berbual dengan beberapa murid tentang strategi mereka. Daripada bukti ini, guru tahu siapa yang perlu bimbingan tambahan dan siapa yang sedia untuk cabaran lebih tinggi.\n\nPBD yang dilaksanakan dengan baik mengurangkan tekanan berlebihan terhadap peperiksaan dan mengembalikan fokus kepada pembelajaran yang bermakna.",
+      "image": "/images/era-13-pppm.jpg",
+      "imageAlt": "Pandangan udara sekolah menengah moden",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": "art-ped-05",
+      "course": "pedagogi",
+      "category": "TEKNOLOGI PENDIDIKAN",
+      "year": "2026",
+      "title": "Teknologi dan pembelajaran abad ke-21",
+      "excerpt": "Teknologi hanya bermakna apabila ia membantu murid berfikir, bekerjasama dan mencipta. Alat bukan pengganti pedagogi yang baik.",
+      "body": "Teknologi telah mengubah cara murid mencari maklumat, berkomunikasi dan mencipta. Namun, teknologi bukan penyelesaian ajaib. Ia hanya berkesan apabila digunakan dengan tujuan pembelajaran yang jelas dan disokong oleh pedagogi yang kukuh.\n\nDi sekolah rendah, teknologi boleh memperluas pengalaman murid: video pendek untuk menerangkan proses sains, peta interaktif untuk topik geografi, dan platform kuiz untuk latihan segera. Ia juga membuka peluang kepada murid di kawasan luar bandar untuk mengakses bahan bacaan dan makmal maya.\n\nEmpat kemahiran abad ke-21 yang sering dikaitkan dengan pembelajaran digital:\n\n1. Pemikiran kritis — menilai maklumat, bukan menerima semua yang dibaca.\n2. Kreativiti — menghasilkan sesuatu yang baharu daripada idea dan sumber yang ada.\n3. Komunikasi — menyampaikan idea dengan jelas kepada khalayak yang berbeza.\n4. Kolaborasi — bekerjasama dalam kumpulan dan menghormati pandangan berbeza.\n\nGuru perlu menjadi model dalam penggunaan teknologi yang beretika: menyemak sumber, menghormati hak cipta, menjaga data peribadi dan mengelakkan penyebaran maklumat palsu.\n\nCabaran seperti jurang akses internet, kekurangan peranti dan masa persediaan tidak boleh diabaikan. Penyelesaiannya bukan menolak teknologi, tetapi merancang aktiviti yang boleh berjalan dengan sumber terhad — contohnya pembelajaran berpasangan, bahan bercetak dan tugasan luar talian yang kemudiannya dibincangkan di kelas.",
+      "image": "/images/art-06-digital.jpg",
+      "imageAlt": "Pelajar menggunakan komputer di makmal komputer sekolah",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": "art-kur-01",
+      "course": "kurikulum",
+      "category": "ASAS KURIKULUM",
+      "year": "2026",
+      "title": "Apakah kurikulum sekolah rendah?",
+      "excerpt": "Kurikulum ialah perancangan pembelajaran yang membimbing apa yang diajar, bagaimana ia diajar dan bagaimana pencapaiannya dinilai — dari dokumen bertulis hingga pengalaman sebenar murid.",
+      "body": "Kurikulum sekolah rendah ialah keseluruhan perancangan pembelajaran yang menjadi panduan guru dan murid sepanjang persekolahan rendah. Ia merangkumi kandungan yang diajar, pengalaman yang dilalui murid dan cara pencapaian mereka dinilai.\n\nTerdapat beberapa dimensi kurikulum yang perlu difahami: kurikulum bertulis ialah dokumen rasmi seperti Dokumen Kurikulum KSSR; kurikulum yang diajar ialah apa yang benar-benar berlaku di dalam bilik darjah; dan kurikulum yang ditaksir ialah kandungan yang diuji. Kurikulum juga boleh dilihat sebagai dokumen, sebagai proses dan sebagai pengalaman murid.\n\nDari segi jenis pula, ada kurikulum rasmi dan formal yang diisytiharkan, kurikulum tidak formal di luar struktur rasmi, kurikulum tersirat yang membentuk nilai secara tidak langsung, dan kurikulum null — topik penting yang tidak diajar. Guru yang memahami kelima-lima jenis ini dapat merancang pengajaran yang lebih sedar dan menyeluruh.",
+      "image": "",
+      "imageAlt": "",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": "art-kur-02",
+      "course": "kurikulum",
+      "category": "REKA BENTUK",
+      "year": "2026",
+      "title": "Reka bentuk kurikulum: dari Tyler ke KSSR 2027",
+      "excerpt": "Prinsip kerelevanan, kesinambungan, integrasi dan keseimbangan menjadi asas reka bentuk, manakala model Tyler, Taba dan Stenhouse menawarkan cara berbeza menyusunnya.",
+      "body": "Reka bentuk kurikulum ialah cara kandungan, pengalaman pembelajaran dan pentaksiran disusun supaya konsisten dengan matlamat. Empat prinsip utamanya ialah kerelevanan dengan keperluan murid dan masyarakat, kesinambungan antara tahun persekolahan, integrasi antara bidang pembelajaran, dan keseimbangan dari segi masa serta penekanan.\n\nModel objektif Tyler bermula dengan matlamat yang jelas sebelum memilih pengalaman pembelajaran dan pentaksiran. Model Taba pula dibangunkan secara berperingkat dari bilik darjah ke atas. Model proses Stenhouse menekankan kualiti proses dan refleksi guru.\n\nDi Malaysia, prinsip dan model ini diterjemahkan melalui Model Kurikulum Kebangsaan serta kerangka KSSR dan Kurikulum Persekolahan 2027, yang menjadi rujukan utama guru sekolah rendah hari ini.",
+      "image": "",
+      "imageAlt": "",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": "art-kur-03",
+      "course": "kurikulum",
+      "category": "PENGURUSAN KURIKULUM",
+      "year": "2026",
+      "title": "Perancangan dan pengurusan kurikulum di sekolah",
+      "excerpt": "Panitia, perancangan tahunan dan bahan sokongan memastikan dokumen kurikulum benar-benar terlaksana di bilik darjah — disokong PAK21, KBAT dan Elemen Merentas Kurikulum.",
+      "body": "Di peringkat sekolah, kurikulum diurus melalui struktur pengurusan sekolah dengan panitia mata pelajaran sebagai tulang belakang pelaksanaannya. Panitia berperanan dalam perancangan tahunan dan aktiviti, penyelarasan skema kerja serta Rancangan Pengajaran Harian, dan pengurusan bahan sokongan kurikulum.\n\nPelaksanaan kurikulum sekolah rendah turut menekankan Pembelajaran Abad Ke-21 (PAK21) yang berpusatkan murid, Kemahiran Berfikir Aras Tinggi (KBAT), kompetensi murid dan pembentukan karakter. Persekitaran pembelajaran yang kondusif membantu murid terlibat secara aktif.\n\nElemen Merentas Kurikulum (EMK) seperti nilai murni, literasi digital dan kelestarian disepadukan ke dalam semua mata pelajaran, menjadikan kurikulum hidup dalam situasi sebenar dan bukan sekadar dokumen di atas kertas.",
+      "image": "",
+      "imageAlt": "",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": "art-kur-04",
+      "course": "kurikulum",
+      "category": "BIDANG KURIKULUM",
+      "year": "2026",
+      "title": "STEM, kemanusiaan dan psikomotor dalam KSSR",
+      "excerpt": "Tiga bidang utama kurikulum sekolah rendah — STEM, kemanusiaan dan psikomotor — disokong kurikulum bahasa berasaskan standard yang berorientasikan kompetensi.",
+      "body": "Kurikulum sekolah rendah disusun mengikut bidang. Bidang STEM merangkumi Kurikulum Teknologi dan Digital, Kurikulum Sains dan Kurikulum Matematik, dengan fokus kepada penerokaan dan penyelesaian masalah. Bidang kemanusiaan merangkumi Sejarah, Pendidikan Moral dan Pendidikan Seni Visual. Bidang psikomotor pula merangkumi Pendidikan Muzik serta Pendidikan Jasmani dan Kesihatan.\n\nSetiap bidang mempunyai objektif dan kerangka tersendiri dalam Kurikulum Persekolahan, dan guru menganalisis dokumen kurikulumnya melalui Kandungan Pembelajaran, Kompetensi dan Standard Pembelajaran.\n\nBidang bahasa pula dilaksanakan melalui kurikulum berasaskan standard dan berorientasikan kompetensi, dengan kemahiran mendengar, bertutur, membaca dan menulis disokong aspek seni bahasa serta tatabahasa — seperti yang diperincikan dalam Dokumen Kurikulum KSSR dan Kurikulum Persekolahan 2027.",
+      "image": "",
+      "imageAlt": "",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": "art-kur-05",
+      "course": "kurikulum",
+      "category": "ISU & CABARAN",
+      "year": "2026",
+      "title": "Isu, cabaran dan elemen bersepadu kurikulum",
+      "excerpt": "Hala tuju RPM 2026–2035, perbandingan kurikulum dan cabaran pelaksanaan membentuk semula kurikulum — dinilai melalui ulasan kritis, penghasilan produk dan peperiksaan akhir.",
+      "body": "Rancangan Pendidikan Malaysia (2026–2035) menggariskan hala tuju baharu pendidikan negara, termasuk literasi digital, aplikasi AI secara beretika, inklusiviti dan kelestarian. Perkembangan dan perbandingan kurikulum dalam negara dengan luar negara turut mempengaruhi bagaimana kurikulum sekolah rendah disemak.\n\nCabaran baharu seperti teknologi dan pelaksanaan di sekolah rendah memerlukan guru yang berupaya menganalisis elemen kurikulum bersepadu secara kritis. Elemen kemanusiaan dibina melalui Sejarah, Moral dan Seni Visual; elemen psikomotor melalui Muzik serta Pendidikan Jasmani dan Kesihatan.\n\nDalam kursus Kurikulum Sekolah Rendah, kefahaman ini dinilai secara berterusan melalui Ulasan Kritis (800 patah perkataan) sebanyak 20% dan Penghasilan Produk sebanyak 40%, diikuti Peperiksaan Akhir sebanyak 40%.",
+      "image": "",
+      "imageAlt": "",
+      "imageCredit": "",
+      "imageSource": ""
+    }
+  ],
+  "pedagogiWeeks": [
+    {
+      "week": 1,
+      "title": "Konsep Pedagogi Pendidikan",
+      "details": "Pengenalan konsep dan model pedagogi. Kluster pedagogi: pedagogi antik, pedagogi klasik dan pedagogi kontemporari.",
+      "file": "/docs/psrp7023-pedagogi-sekolah-rendah.pdf",
+      "fileLabel": "Borang Maklumat Kursus PSRP7023",
+      "explain": [
+        {
+          "heading": "Apa itu pedagogi?",
+          "body": "Perkataan pedagogi berasal daripada perkataan Yunani paedagogia yang berkaitan dengan membimbing dan mendidik kanak-kanak. Dalam konteks pendidikan moden, pedagogi ialah ilmu, teori dan amalan tentang cara guru membantu murid belajar. Ia merangkumi hubungan guru dengan murid, cara pengetahuan disampaikan dan dibina, serta bagaimana pembelajaran dirancang, dilaksanakan dan dinilai.\n\nOleh itu, pedagogi bukan sekadar “teknik mengajar” atau cara menyampaikan isi kandungan di hadapan kelas. Pedagogi juga mempersoalkan untuk apa murid belajar, bagaimana murid belajar mengikut peringkat umur dan keperluan mereka, dan apakah peranan guru sama ada sebagai penyampai maklumat, pembimbing atau pemudah cara. Di sekolah rendah, persoalan ini penting kerana murid berada pada tahap perkembangan yang berbeza dan memerlukan sokongan pembelajaran yang sesuai."
+        },
+        {
+          "heading": "Model pedagogi",
+          "body": "Model pedagogi ialah kerangka atau gambaran menyeluruh tentang bagaimana pembelajaran sepatutnya berlaku. Sesuatu model menerangkan peranan guru, peranan murid, jenis aktiviti pembelajaran serta cara hasil pembelajaran dicapai dan dinilai.\n\nSebagai contoh, sesuatu model mungkin menekankan penguasaan pengetahuan melalui penerangan dan latihan oleh guru, manakala model lain menekankan penerokaan, perbincangan dan pembinaan pengetahuan oleh murid sendiri. Tiada satu model yang paling sesuai untuk semua keadaan. Guru perlu memilih dan menyesuaikan model mengikut tujuan pembelajaran, tahap murid, bahan yang tersedia dan konteks sekolah atau kelas. Perincian pelbagai model pengajaran ini akan diterokai pada Minggu 2."
+        },
+        {
+          "heading": "Kluster pedagogi: pedagogi antik",
+          "body": "Pedagogi antik (antiquated pedagogy) berkait dengan pendidikan zaman silam, khususnya tradisi lama Yunani dan Romawi. Guru dilihat sebagai sumber utama ilmu dan autoriti dalam kelas, manakala murid berperanan sebagai penerima yang perlu menurut, mendengar dan menghafal. Pembelajaran lebih banyak bergantung kepada ingatan, disiplin dan latihan berulang."
+        },
+        {
+          "heading": "Kluster pedagogi: pedagogi klasik",
+          "body": "Pedagogi klasik (classical pedagogy) berkembang dalam tradisi persekolahan formal yang lebih tersusun. Kurikulum, jadual waktu dan pentaksiran menjadi lebih sistematik dan guru memainkan peranan sebagai pendidik terlatih. Walaupun pembelajaran masih banyak berpusatkan guru, tumpuan mula diberikan kepada penguasaan pengetahuan dan kemahiran asas secara berperingkat."
+        },
+        {
+          "heading": "Kluster pedagogi: pedagogi kontemporari",
+          "body": "Pedagogi kontemporari (contemporary pedagogy) ialah pedagogi abad kini yang berpusatkan murid dan pembelajaran aktif. Murid digalakkan meneroka, berbincang, bekerjasama dan menyelesaikan masalah, manakala guru bertindak sebagai fasilitator dan pembimbing. Teknologi digital, pembelajaran bersepadu, pembelajaran bermakna dan pentaksiran berterusan menjadi komponen penting seiring dengan perkembangan pendidikan global."
+        },
+        {
+          "heading": "Implikasi kepada guru sekolah rendah",
+          "body": "- Kenal pasti tahap perkembangan dan keperluan murid sebelum memilih cara mengajar.\n- Seimbangkan peranan guru sebagai penyampai, pembimbing dan pemudah cara mengikut situasi pembelajaran.\n- Utamakan penglibatan aktif murid, bukan sekadar mendengar penerangan guru.\n- Gunakan pentaksiran untuk memahami kemajuan murid dan memperbaiki pengajaran.\n\nSecara ringkas, minggu ini meletakkan asasnya: guru sekolah rendah hari ini tidak seharusnya hanya menyampaikan isi kandungan, tetapi perlu memahami bagaimana murid belajar supaya pembelajaran menjadi bermakna, bersepadu dan menyeronokkan."
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "title": "Model Pengajaran",
+      "details": "Pengenalan model pengajaran: model kognitif, behavioral, sosial dan humanistik; Model Pembelajaran Bersepadu (Pembelajaran Bersama), Model Kapasiti Pembelajaran Bermakna (KPPB) dan Model Pembelajaran Abad ke-21.",
+      "file": "",
+      "fileLabel": "",
+      "explain": []
+    },
+    {
+      "week": 3,
+      "title": "Pendekatan, Strategi, Kaedah & Teknik Pengajaran",
+      "details": "Pendekatan bersepadu, tematik, induktif, deduktif dan eklektik; strategi berpusatkan guru, murid, bahan dan tugasan; kaedah pembelajaran berasaskan projek, inkuiri dan pembelajaran terbeza; teknik sumbangsaran, perbincangan, bercerita, bermain, demonstrasi, simulasi dan main peranan.",
+      "file": "",
+      "fileLabel": "",
+      "explain": []
+    },
+    {
+      "week": 4,
+      "title": "Kaedah & Teknik Pengajaran Bahasa: Mendengar, Bertutur & Membaca",
+      "details": "Kaedah komunikatif dan fonetik; teknik soal jawab, lakonan, permainan bahasa, hafazan, latih tubi dan temu bual; prabacaan, bacaan mekanis dan bacaan mentalis; teknik DRTA, SQ3R dan KWLH.",
+      "file": "",
+      "fileLabel": "",
+      "explain": []
+    },
+    {
+      "week": 5,
+      "title": "Kaedah & Teknik Pengajaran Bahasa: Menulis",
+      "details": "Peringkat kemahiran menulis: pramenulis, menulis mekanis dan menulis mentalis. Pendekatan terkawal, berpandu, proses, komunikatif dan pengalaman bahasa.",
+      "file": "",
+      "fileLabel": "",
+      "explain": []
+    },
+    {
+      "week": 6,
+      "title": "Kaedah & Teknik Pengajaran STEM",
+      "details": "Teknik penggunaan dan demonstrasi alatan sains dan matematik; guru sebagai pemudah cara; lawatan sambil belajar ke agensi berkaitan STEM; projek mini STEM; amali dalam makmal sains.",
+      "file": "",
+      "fileLabel": "",
+      "explain": []
+    },
+    {
+      "week": 7,
+      "title": "Kaedah & Teknik Pengajaran Kemanusiaan",
+      "details": "Pengajaran dan Pembelajaran Pendidikan Moral di luar bilik darjah: khidmat masyarakat dan projek mini penerapan nilai murni; pembentukan karakter dan refleksi kendiri tentang buruh emosi; Kemahiran Pemikiran Sejarah (memahami kronologi, meneroka bukti, membuat interpretasi, imaginasi dan rasionalisasi); kajian lapangan tempat bersejarah.",
+      "file": "",
+      "fileLabel": "",
+      "explain": []
+    },
+    {
+      "week": 8,
+      "title": "Kaedah & Teknik Pengajaran Psikomotor: Muzik",
+      "details": "Pedagogi berasaskan muzik dalam pembelajaran dan peranannya; pendekatan Kodaly, Orff dan Dalcroze dalam aktiviti muzik: nyanyian, pergerakan kreatif, perkusi badan dan permainan alat muzik mudah; pengintegrasian muzik dalam pembelajaran merentas kurikulum.",
+      "file": "",
+      "fileLabel": "",
+      "explain": []
+    },
+    {
+      "week": 9,
+      "title": "Kaedah & Teknik Pengajaran Psikomotor: Permainan & Pendidikan Jasmani",
+      "details": "Pendekatan permainan dalam pendidikan jasmani dan kesihatan; pendekatan Model Teaching Games for Understanding (TGfU); aplikasi pendekatan permainan dalam pengajaran dan pembelajaran; pengurusan sekolah selamat.",
+      "file": "",
+      "fileLabel": "",
+      "explain": []
+    },
+    {
+      "week": 10,
+      "title": "Persediaan Pengajaran & Pembelajaran Kurikulum Bersepadu",
+      "details": "Rancangan pengajaran tahunan, mingguan dan harian; Rancangan Pengajaran 5E secara berperingkat: Penglibatan (Engage), Penerokaan (Explore), Penerangan (Explain), Pengembangan (Elaborate) dan Penilaian (Evaluate); penulisan refleksi.",
+      "file": "",
+      "fileLabel": "",
+      "explain": []
+    },
+    {
+      "week": 11,
+      "title": "Bahan Bantu Mengajar Kurikulum Bersepadu",
+      "details": "Jenis bahan bantu mengajar; persediaan bahan bantu mengajar dan alat/bahan PdP; pemilihan sumber: sumber semula jadi, internet, digital dan bahan bercetak; penggunaan alat/bahan digital dan media sosial.",
+      "file": "",
+      "fileLabel": "",
+      "explain": []
+    },
+    {
+      "week": 12,
+      "title": "Kemahiran Pengajaran Guru Kurikulum Bersepadu",
+      "details": "Komponen kemahiran asas pengajaran mikro: kemahiran set induksi, penggunaan papan tulis, penyoalan, pemulihan/pengukuhan/pengayaan, penerangan/ilustrasi/contoh, penggunaan bahan sumber, variasi rangsangan dan penutup.",
+      "file": "",
+      "fileLabel": "",
+      "explain": []
+    },
+    {
+      "week": 13,
+      "title": "Pengajaran Mikro Kurikulum Bersepadu",
+      "details": "Perancangan pengajaran mikro: rancangan pengajaran harian dan bahan bantu mengajar; pelaksanaan pengajaran mikro; pentaksiran; refleksi.",
+      "file": "",
+      "fileLabel": "",
+      "explain": []
+    },
+    {
+      "week": 14,
+      "title": "Pengajaran Makro Kurikulum Bersepadu",
+      "details": "Perancangan pengajaran makro: rancangan pengajaran harian dan bahan bantu mengajar; pelaksanaan pengajaran makro; pentaksiran; refleksi.",
+      "file": "",
+      "fileLabel": "",
+      "explain": []
+    }
+  ],
+  "inklusifWeeks": [
+    {
+      "week": 1,
+      "title": "Pengenalan Pendidikan Inklusif",
+      "details": "Definisi dan konsep pendidikan inklusif; jenis pendidikan inklusif — inklusif penuh dan inklusif separa; pelaksanaan pendidikan inklusif merangkumi proses pemilihan murid, kriteria murid dan prosedur penempatan; ciri-ciri dan kepentingan pendidikan inklusif; peranan dan tanggungjawab pelaksana pendidikan inklusif; pengesanan awal ciri murid inklusif dari aspek kognitif, bahasa dan komunikasi, tingkah laku dan emosi, sosial, serta fizikal dan psikomotor.",
+      "file": "/docs/pkuk7043-pengajian-pendidikan-inklusif.pdf",
+      "fileLabel": "Borang Maklumat Kursus PKUK7043",
+      "explain": [
+        {
+          "heading": "Definisi dan konsep pendidikan inklusif",
+          "body": "Pendidikan inklusif bermaksud semua murid belajar bersama dalam kelas arus perdana, termasuk murid berkeperluan pendidikan khas (MBPK). Ia bukan sekadar meletakkan murid MBPK secara fizikal dalam kelas biasa, tetapi melibatkan pengubahsuaian persekitaran pembelajaran, kurikulum, kaedah pengajaran dan sokongan supaya setiap murid dapat menyertai pembelajaran secara bermakna. Konsep ini berpaksikan hak setiap kanak-kanak untuk mendapat pendidikan yang berkualiti tanpa diskriminasi."
+        },
+        {
+          "heading": "Jenis dan pelaksanaan pendidikan inklusif",
+          "body": "Terdapat dua jenis utama. Inklusif penuh bermaksud murid MBPK belajar sepenuh masa dalam kelas arus perdana dengan sokongan yang sewajarnya. Inklusif separa pula bermaksud murid mengikuti pembelajaran dalam kelas arus perdana sebahagiannya dan dalam program khas sebahagiannya lagi. Pelaksanaannya melibatkan proses pemilihan murid, kriteria murid yang layak, dan prosedur penempatan yang berperingkat supaya penempatan yang dipilih sesuai dengan keupayaan murid dan sokongan yang tersedia di sekolah."
+        },
+        {
+          "heading": "Ciri-ciri, kepentingan dan pengesanan awal",
+          "body": "Pendidikan inklusif bercirikan penyertaan semua murid, menghormati kepelbagaian, dan guru menyesuaikan pengajaran mengikut keperluan murid. Kepentingannya ialah murid MBPK mendapat peluang sosial dan akademik bersama rakan sebaya, manakala murid lain belajar menghormati kepelbagaian. Pengesanan awal membantu guru mengenal pasti ciri murid dari aspek kognitif, bahasa dan komunikasi, tingkah laku dan emosi, sosial, serta fizikal dan psikomotor supaya sokongan dan intervensi dapat diberikan dengan segera."
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "title": "Dasar Pendidikan Inklusif di Malaysia",
+      "details": "Dasar pendidikan kebangsaan: Akta Pendidikan 1996; Akta OKU 2008 (hak MBPK dalam pendidikan); Rancangan Pendidikan Malaysia (RPM 2026–2035); Peraturan Pendidikan Khas 2013; dan Rancangan Pendidikan Individu (RPI/IEP). Dasar antarabangsa: Perisytiharan Salamanca; Konvensyen Pertubuhan Bangsa-Bangsa Bersatu mengenai Hak Orang Kurang Upaya (CRPD); dan Matlamat Pembangunan Mampan (SDG 4).",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Dasar pendidikan kebangsaan",
+          "body": "Akta Pendidikan 1996 menjadi asas sistem pendidikan kebangsaan termasuk pendidikan khas. Akta Orang Kurang Upaya (OKU) 2008 mengiktiraf hak orang kurang upaya, termasuk hak MBPK untuk mendapat pendidikan tanpa diskriminasi. Peraturan Pendidikan Khas 2013 menggariskan pelaksanaan pendidikan khas dan inklusif di sekolah, manakala Rancangan Pendidikan Malaysia 2026–2035 memperkukuh agenda pendidikan untuk semua. Rancangan Pendidikan Individu (RPI/IEP) ialah dokumen perancangan yang menyusun matlamat, sokongan dan intervensi bagi setiap murid yang memerlukannya."
+        },
+        {
+          "heading": "Dasar antarabangsa",
+          "body": "Di peringkat antarabangsa, Perisytiharan Salamanca menekankan bahawa sekolah arus perdana harus menerima semua kanak-kanak tanpa mengira perbezaan mereka. Konvensyen Pertubuhan Bangsa-Bangsa Bersatu mengenai Hak Orang Kurang Upaya melindungi hak OKU dalam semua aspek kehidupan termasuk pendidikan. Matlamat Pembangunan Mampan (SDG 4) pula menyasarkan pendidikan berkualiti yang inklusif dan saksama untuk semua. Ketiga-tiga dasar ini menjadi rujukan penting kepada dasar pendidikan inklusif di Malaysia."
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "title": "Teori dalam Pendidikan Inklusif",
+      "details": "Teori konstruktivisme sosial: pengetahuan sedia ada, pembelajaran aktif, interaksi sosial, sokongan berperingkat (scaffolding) dan pembelajaran kontekstual. Teori Positive Behavioral Interventions and Supports (PBIS): pencegahan, pengajaran, peneguhan, sokongan dan intervensi. Teori Ekologi Bronfenbrenner: mikrosistem, mesosistem, eksosistem dan makrosistem.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Teori konstruktivisme sosial",
+          "body": "Teori ini melihat pembelajaran sebagai proses murid membina pengetahuan melalui pengalaman dan interaksi. Murid bermula dengan pengetahuan sedia ada, belajar secara aktif, dan menggunakan interaksi sosial dengan guru serta rakan untuk memahami sesuatu yang baharu. Guru memberikan sokongan berperingkat mengikut tahap murid (scaffolding) dan mengurangkan sokongan secara beransur-ansur apabila murid semakin berkebolehan. Pembelajaran kontekstual yang mengaitkan isi pelajaran dengan kehidupan sebenar murid juga penting dalam teori ini."
+        },
+        {
+          "heading": "Teori PBIS dan Teori Ekologi Bronfenbrenner",
+          "body": "Positive Behavioral Interventions and Supports (PBIS) ialah pendekatan sistematik untuk menyokong tingkah laku positif melalui pencegahan, pengajaran tingkah laku yang dijangkakan, peneguhan, sokongan dan intervensi berperingkat — bukan semata-mata hukuman. Teori Ekologi Bronfenbrenner pula menjelaskan perkembangan murid dipengaruhi oleh lapisan persekitaran: mikrosistem (keluarga dan kelas), mesosistem (hubungan antara keluarga dan sekolah), eksosistem (persekitaran yang mempengaruhi murid secara tidak langsung), dan makrosistem (budaya dan dasar negara). Guru perlu melihat murid dalam keseluruhan konteks hidupnya."
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "title": "Aplikasi Model Pengajaran dan Pembelajaran: Pengajaran Terbeza (DI)",
+      "details": "Pengajaran Terbeza dalam pendidikan inklusif — Differentiated Instruction (DI). Konsep pedagogi terbeza serta komponennya: kandungan, proses, produk dan persekitaran pembelajaran. Ciri-ciri pedagogi terbeza berpandukan keperluan murid, penyesuaian pembelajaran, produk dan persekitaran pembelajaran.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Konsep Pengajaran Terbeza (DI)",
+          "body": "Pengajaran Terbeza atau Differentiated Instruction (DI) ialah pendekatan di mana guru menyesuaikan pengajaran mengikut kesediaan, minat dan profil pembelajaran murid. Matlamat pembelajaran dikekalkan sama untuk semua murid, tetapi laluan untuk mencapainya berbeza. Dengan cara ini, murid yang cepat dan murid yang memerlukan lebih banyak sokongan sama-sama dapat belajar pada tahap yang sesuai dengan mereka."
+        },
+        {
+          "heading": "Komponen dan ciri pedagogi terbeza",
+          "body": "Komponen pedagogi terbeza merangkumi kandungan (apa yang diajar — pelbagai bahan dan teks), proses (bagaimana murid belajar — aktiviti secara individu, berpasangan atau berkumpulan), produk (bagaimana murid menunjukkan pembelajaran mereka — bertulis, lisan atau projek), dan persekitaran pembelajaran (susun atur ruang dan suasana kelas). Ciri-cirinya ialah berpandukan keperluan murid, penyesuaian pembelajaran secara berterusan, dan penggunaan produk serta persekitaran yang berbeza-beza mengikut keperluan setiap murid."
+        }
+      ]
+    },
+    {
+      "week": 5,
+      "title": "UDL dan Model Pembelajaran Bersama",
+      "details": "Konsep Universal Design for Learning (UDL) oleh CAST dan prinsipnya: Prinsip 1 – Representation; Prinsip 2 – Engagement; Prinsip 3 – Expression. Perbandingan UDL dan DI: UDL untuk reka bentuk awal, DI untuk penyesuaian berterusan. Konsep Model Pembelajaran Bersama untuk Pendidikan Inklusif: seorang mengajar–seorang memerhati, seorang mengajar–seorang membantu, pengajaran stesen, pengajaran selari, pengajaran alternatif dan pengajaran berkumpulan.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Konsep dan prinsip UDL",
+          "body": "Universal Design for Learning (UDL) oleh CAST ialah pendekatan mereka bentuk pembelajaran sejak awal supaya ia dapat diakses oleh pelbagai murid. Tiga prinsip UDL ialah Representation (pelbagai cara maklumat dipersembahkan), Engagement (pelbagai cara murid melibatkan diri dan bermotivasi) dan Expression (pelbagai cara murid menunjukkan pembelajaran mereka). Apabila reka bentuk awal sudah fleksibel, keperluan penyesuaian kemudian dapat dikurangkan."
+        },
+        {
+          "heading": "Perbandingan UDL dengan DI dan Model Pembelajaran Bersama",
+          "body": "UDL digunakan untuk reka bentuk pembelajaran sejak awal, manakala DI digunakan untuk penyesuaian berterusan mengikut respons murid. Berbeza dengan itu, Model Pembelajaran Bersama melibatkan dua guru — guru arus perdana dan guru pendidikan khas — merancang dan mengajar bersama. Bentuknya termasuk seorang mengajar dan seorang memerhati; seorang mengajar dan seorang membantu; pengajaran stesen; pengajaran selari; pengajaran alternatif dalam kumpulan kecil; dan pengajaran berkumpulan. Model ini memastikan murid mendapat sokongan tanpa dikeluarkan daripada kelas."
+        }
+      ]
+    },
+    {
+      "week": 6,
+      "title": "Kepelbagaian Murid: MBPK dan Murid Berbakat (G&T)",
+      "details": "Kategori MBPK dalam bilik darjah arus perdana: masalah ketidakupayaan fizikal; masalah pembelajaran (Learning Disabilities); masalah penglihatan (Visual Impairment); masalah pendengaran (Hearing Impairment). Murid berbakat dan pintar cerdas (Gifted & Talented — G&T): ciri-ciri, keperluan dan strategi enrichment.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Kategori MBPK dalam bilik darjah arus perdana",
+          "body": "Murid berkeperluan pendidikan khas dalam kelas arus perdana merangkumi pelbagai kategori, antaranya masalah ketidakupayaan fizikal, masalah pembelajaran (Learning Disabilities), masalah penglihatan (Visual Impairment) dan masalah pendengaran (Hearing Impairment). Setiap kategori mempunyai keperluan sokongan yang berbeza. Penting diingat: topik MBPK dalam kursus ini berada pada peringkat kesedaran asas — guru arus perdana bukan dilatih untuk membuat diagnosis atau terapi, tetapi untuk mengenali keperluan murid dan bekerjasama dengan guru pendidikan khas."
+        },
+        {
+          "heading": "Murid berbakat dan pintar cerdas (G&T)",
+          "body": "Murid berbakat dan pintar cerdas juga merupakan sebahagian daripada kepelbagaian murid. Mereka biasanya cepat memahami pelajaran dan mungkin bosan jika tugasan yang terlalu mudah berulang kali diberikan. Guru perlu menyediakan strategi enrichment atau pengayaan — tugasan yang lebih mencabar, soalan terbuka, dan peluang pendalaman — supaya murid ini terus berkembang dan tidak tersekat dalam kelas arus perdana."
+        }
+      ]
+    },
+    {
+      "week": 7,
+      "title": "Kepelbagaian Murid: Sosio-Budaya, Sosio-Ekonomi dan Latar Murid",
+      "details": "Kepelbagaian sosio-budaya dalam bilik darjah Malaysia: etnik, agama dan bahasa ibunda; bilik darjah responsif budaya (Culturally Responsive Teaching — CRT). Kepelbagaian sosio-ekonomi: murid miskin bandar, murid luar bandar dan murid Orang Asli; murid pedalaman Sabah dan Sarawak. Murid asing, pelarian dan tanpa kewarganegaraan — isu akses, ekuiti dan tanggungjawab sosial guru.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Kepelbagaian sosio-budaya dan bilik darjah responsif budaya",
+          "body": "Bilik darjah di Malaysia kaya dengan kepelbagaian etnik, agama dan bahasa ibunda. Bilik darjah responsif budaya (Culturally Responsive Teaching — CRT) bermaksud guru menghormati latar budaya setiap murid, mengaitkan kandungan pelajaran dengan kehidupan murid, dan mengelakkan stereotaip. Apabila murid berasa budaya mereka dihargai, penglibatan dan pencapaian mereka meningkat."
+        },
+        {
+          "heading": "Kepelbagaian sosio-ekonomi dan latar murid",
+          "body": "Murid datang daripada latar sosio-ekonomi yang pelbagai: murid miskin bandar, murid luar bandar, murid Orang Asli, murid pedalaman Sabah dan Sarawak, serta murid asing, pelarian dan tanpa kewarganegaraan. Perbezaan ini boleh menjejaskan akses kepada bahan pembelajaran, bahasa pengantar dan sokongan di rumah. Guru mempunyai tanggungjawab sosial untuk memastikan ekuiti — semua murid mendapat peluang belajar yang adil tanpa mengira latar mereka."
+        }
+      ]
+    },
+    {
+      "week": 8,
+      "title": "Pengurusan Bilik Darjah Inklusif",
+      "details": "Bahasa inklusif yang menghormati individu, tiada diskriminasi, berfokus kepada individu dan menyokong penyertaan murid. Susun atur ruang: akses fizikal dalam bilik darjah, fleksibiliti, ruang belajar dan sudut tenang. Persekitaran sensori: pencahayaan, bunyi, rangsangan visual (visual clutter) dan ventilasi. Rutin dan struktur: paparan maklumat visual, jadual visual, serta rutin permulaan dan penutup.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Bahasa inklusif dan susun atur ruang",
+          "body": "Bahasa inklusif ialah bahasa yang menghormati individu, tidak membezakan atau melabelkan murid secara negatif, berfokus kepada individu dan menyokong penyertaan murid. Susun atur ruang pula perlu memberikan akses fizikal yang mudah dalam bilik darjah, bersifat fleksibel untuk pelbagai aktiviti, menyediakan ruang belajar yang sesuai, dan sudut tenang bagi murid yang memerlukan masa bertenang."
+        },
+        {
+          "heading": "Persekitaran sensori dan rutin berstruktur",
+          "body": "Persekitaran sensori yang baik mengambil kira pencahayaan yang mencukupi, tahap bunyi yang tidak mengganggu, rangsangan visual yang terkawal (mengelakkan visual clutter berlebihan), dan ventilasi yang selesa. Rutin dan struktur yang jelas — seperti paparan maklumat visual, jadual visual, serta rutin permulaan dan penutup yang konsisten — membantu murid, terutamanya yang memerlukan kebolehramalan, berasa lebih selamat dan bersedia untuk belajar."
+        }
+      ]
+    },
+    {
+      "week": 9,
+      "title": "Sosioemosi dan Tingkah Laku dalam Bilik Darjah Inklusif",
+      "details": "Memahami tingkah laku mencabar: sukar mematuhi arahan, mengelak untuk melakukan tugasan, tingkah laku impulsif dan hiperaktif, serta sukar menyesuaikan diri dengan perubahan drastik. Strategi menangani tingkah laku mencabar: membina peraturan kelas inklusif, mengenal pasti punca tingkah laku, mewujudkan rutin dan struktur yang jelas, menggunakan bahasa yang positif dan arahan yang spesifik, peneguhan positif secara konsisten, serta hubungan positif antara murid dan guru.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Memahami tingkah laku mencabar",
+          "body": "Tingkah laku mencabar ialah cara murid berkomunikasi tentang keperluan mereka. Antaranya sukar mematuhi arahan, mengelak daripada melakukan tugasan, tingkah laku impulsif dan hiperaktif, serta sukar menyesuaikan diri dengan perubahan drastik. Sebelum bertindak balas, guru perlu memahami punca tingkah laku ini — adakah murid tidak faham arahan, bosan, cemas, atau tidak mampu mengurus emosi?"
+        },
+        {
+          "heading": "Strategi menangani tingkah laku mencabar",
+          "body": "Strategi yang berkesan termasuk membina peraturan kelas inklusif bersama murid, mengenal pasti punca tingkah laku, mewujudkan rutin dan struktur yang jelas, menggunakan bahasa yang positif dan arahan yang spesifik, peneguhan positif secara konsisten, serta membina hubungan positif antara murid dan guru. Pendekatan ini menekankan pencegahan dan sokongan berbanding hukuman, supaya murid belajar tingkah laku yang sesuai dalam suasana yang menyokong."
+        }
+      ]
+    },
+    {
+      "week": 10,
+      "title": "Isu, Cabaran dan Persepsi Guru Arus Perdana dalam Pendidikan Inklusif",
+      "details": "Isu latihan guru dan kesediaan guru; kurikulum dan pentaksiran semasa; kemudahan, aksesibiliti dan sumber sokongan. Cabaran bilik darjah: perbezaan aras pembelajaran dan pengurusan masa. Cabaran kolaborasi melibatkan guru arus perdana, guru pendidikan khas, guru resos/pendamping, pembantu pengurusan murid (PPM) dan pentadbiran.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Isu dalam pendidikan inklusif",
+          "body": "Antara isu utama ialah latihan dan kesediaan guru yang masih berbeza-beza, kurikulum dan pentaksiran semasa yang seragam, serta kemudahan, aksesibiliti dan sumber sokongan yang terhad. Guru arus perdana mungkin tidak yakin untuk mengendalikan murid MBPK jika latihan dan sokongan tidak mencukupi, manakala kemudahan sekolah yang tidak mesra akses menyukarkan penyertaan semua murid."
+        },
+        {
+          "heading": "Cabaran bilik darjah dan kolaborasi",
+          "body": "Dalam bilik darjah, cabaran termasuk perbezaan aras pembelajaran antara murid dan pengurusan masa yang terhad. Cabaran kolaborasi pula melibatkan guru arus perdana, guru pendidikan khas, guru resos/pendamping, pembantu pengurusan murid (PPM) dan pihak pentadbiran. Kolaborasi yang berjaya memerlukan masa untuk perancangan bersama, peranan yang jelas bagi setiap pihak, dan komunikasi yang berterusan."
+        }
+      ]
+    },
+    {
+      "week": 11,
+      "title": "Etika Profesional, Persepsi dan Strategi Menangani Isu Inklusif",
+      "details": "Etika profesional guru inklusif: kerahsiaan, keadilan dan diskriminasi terhadap murid. Persepsi: tanggapan komuniti terhadap MBPK, sikap guru dan menghormati perbezaan murid. Strategi menangani isu, cabaran dan persepsi terhadap pendidikan inklusif.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Etika profesional guru inklusif",
+          "body": "Guru inklusif terikat dengan etika profesional: kerahsiaan maklumat dan rekod murid mesti dijaga, keadilan mesti ditegakkan dalam layanan kepada semua murid, dan sebarang bentuk diskriminasi terhadap murid — termasuk pelabelan negatif — mesti dielakkan. Etika ini memastikan murid MBPK dilayan dengan maruah dan hak mereka dipelihara."
+        },
+        {
+          "heading": "Persepsi dan strategi menanganinya",
+          "body": "Persepsi masyarakat terhadap MBPK, sikap guru yang mempunyai jangkaan rendah, dan kegagalan menghormati perbezaan murid boleh menghalang pendidikan inklusif. Strategi menanganinya termasuk penerangan dan advokasi kepada komuniti, melibatkan ibu bapa dalam perancangan pembelajaran, memperkasa guru melalui latihan berterusan, serta menonjolkan kekuatan setiap murid. Perubahan persepsi memerlukan masa, tetapi ia bermula dengan sikap guru itu sendiri."
+        }
+      ]
+    },
+    {
+      "week": 12,
+      "title": "Adaptasi, Bahan Bantu Mengajar dan Arahan PdP",
+      "details": "Konsep adaptasi dan modifikasi serta elemen adaptasi: adaptasi bahan, adaptasi arahan dan adaptasi pentaksiran. Bahan bantu mengajar (BBM) dalam inklusif: kad isyarat, papan komunikasi, manipulatif dan fidget tools. Penggunaan teknologi: tablet, aplikasi dan video bersari kata. Teknologi bantu (AT): text-to-speech, Augmentative and Alternative Communication (AAC) dan keyboard alternatif. Prinsip arahan dalam PdP: Short, Simple, Show and Stress (4S).",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Konsep adaptasi dan modifikasi",
+          "body": "Adaptasi bermaksud menyesuaikan cara pembelajaran supaya murid dapat mengakses kurikulum yang sama — contohnya bahan yang dicetak besar, arahan yang dipermudahkan, atau masa tambahan. Modifikasi pula bermaksud mengubah tahap atau kandungan pembelajaran mengikut keperluan individu murid. Elemen adaptasi meliputi adaptasi bahan, adaptasi arahan dan adaptasi pentaksiran, dan ketiga-tiganya ditentukan berdasarkan keperluan murid serta panduan dalam RPI."
+        },
+        {
+          "heading": "BBM, teknologi bantu dan prinsip arahan PdP",
+          "body": "Bahan bantu mengajar (BBM) dalam inklusif termasuk kad isyarat, papan komunikasi, manipulatif dan fidget tools yang menyokong kefahaman, komunikasi dan tumpuan murid. Penggunaan teknologi seperti tablet, aplikasi dan video bersari kata membuka lebih banyak cara belajar. Teknologi bantu (AT) merangkumi text-to-speech, Augmentative and Alternative Communication (AAC) dan keyboard alternatif. Prinsip arahan dalam PdP ialah 4S — Short, Simple, Show and Stress: arahan yang pendek, mudah, ditunjukkan contohnya, dan perkara penting ditegaskan."
+        }
+      ]
+    },
+    {
+      "week": 13,
+      "title": "Perancangan PdP Pendidikan Inklusif dan Pentaksiran",
+      "details": "Merancang Rancangan Pengajaran Harian (RPH) Pendidikan Inklusif: objektif menggunakan konsep SMART, set induksi, langkah pengajaran inklusif, soalan berbeza aras murid, serta penutup kognitif dan sosial. Pentaksiran dalam Pendidikan Inklusif: pentaksiran formatif dan sumatif, pentaksiran alternatif, penilaian berbeza aras, pentaksiran berasaskan kekuatan, serta rekod dan dokumentasi.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Merancang RPH Pendidikan Inklusif",
+          "body": "Rancangan Pengajaran Harian (RPH) inklusif dirancang dengan objektif menggunakan konsep SMART — spesifik, boleh diukur, boleh dicapai, relevan dan ada batas masa. Set induksi mengaitkan pengalaman sedia ada murid dengan pembelajaran baharu. Langkah pengajaran inklusif menggunakan strategi Pengajaran Terbeza dan UDL, soalan-soalan disusun pada berbeza aras murid, dan penutup merangkumi penutup kognitif (merumuskan pembelajaran) serta penutup sosial (menghargai penyertaan dan perasaan murid)."
+        },
+        {
+          "heading": "Pentaksiran dalam Pendidikan Inklusif",
+          "body": "Pentaksiran merangkumi pentaksiran formatif semasa pembelajaran dan pentaksiran sumatif pada akhir pembelajaran. Pentaksiran alternatif disediakan bagi murid yang tidak dapat menunjukkan pembelajaran melalui cara bertulis biasa — contohnya secara lisan, praktikal atau portfolio. Penilaian dibuat pada berbeza aras mengikut keupayaan murid, berpandukan kekuatan murid, dan didokumentasikan melalui rekod dan dokumentasi yang sistematik bagi menyokong perancangan seterusnya."
+        }
+      ]
+    },
+    {
+      "week": 14,
+      "title": "Simulasi Pengajaran dan Kesedaran Inklusif",
+      "details": "Simulasi pengajaran berdasarkan pelaksanaan standard kualiti kurikulum semasa, dengan fokus pemerhatian pada aplikasi Pengajaran Terbeza (DI) dan Universal Design for Learning (UDL). Kesedaran inklusif semasa mengajar: pendekatan yang sesuai, penglibatan murid, kemahiran komunikasi yang sesuai dan refleksi.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Simulasi pengajaran",
+          "body": "Simulasi pengajaran ialah pelaksanaan RPH Pendidikan Inklusif dalam suasana simulasi, berdasarkan pelaksanaan standard kualiti kurikulum semasa. Fokus pemerhatian ialah aplikasi Pengajaran Terbeza (DI) — bagaimana guru menyesuaikan kandungan, proses, produk dan persekitaran — dan aplikasi UDL — bagaimana guru menyediakan pelbagai cara untuk murid mengakses maklumat, melibatkan diri dan menunjukkan pembelajaran mereka. Simulasi ini menjadi jambatan antara perancangan dan amalan kelas sebenar."
+        },
+        {
+          "heading": "Kesedaran inklusif semasa mengajar dan refleksi",
+          "body": "Semasa mengajar, guru perlu sentiasa sedar untuk memilih pendekatan yang sesuai dengan situasi dan keperluan murid, memastikan penglibatan semua murid bukan sahaja yang paling cepat, dan menggunakan kemahiran komunikasi yang sesuai serta menghormati. Selepas pengajaran, refleksi dibuat tentang apa yang berkesan dan apa yang perlu diperbaiki. Kesedaran inklusif inilah yang menjadikan pengajaran di bilik darjah lebih saksama untuk semua murid."
+        }
+      ]
+    }
+  ],
+  "takwimEvents": [
+    {
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "title": "Mgu Pengurusan Pelajar Baharu",
+      "code": "HEP",
+      "note": "HEP",
+      "kind": "penting"
+    },
+    {
+      "start": "2026-12-08",
+      "end": "2026-12-12",
+      "title": "K/T/A/L",
+      "code": "Minggu 1",
+      "note": "- Entrance Survey : 7 – 21 Dis. 2026\n- Kuliah Bersemuka Fizikal di Kampus 08 hingga 23 Dis 2026\n- Verifikasi Pelaksanaan PB (Fasa Perancangan) : 7 – 18 Dis. 2026\n- Penataran Ekosistem Sekolah siri 1 (Online) : 12 Dis. 2026 (8.00 pg -5.00 ptg)",
+      "kind": "kuliah"
+    },
+    {
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "title": "K/T/A/L",
+      "code": "Minggu 2",
+      "note": "- Kuliah Bersemuka Fizikal\n- Penataran Ekosistem Sekolah siri 2 (Online) : 19 Dis. 2026 (8.00 pg -5.00 ptg)\n- Kuliah Bersemuka Fizikal di Kampus 08 hingga 23 Dis 2026",
+      "kind": "kuliah"
+    },
+    {
+      "start": "2026-12-21",
+      "end": "2026-12-26",
+      "title": "K/T/A/L",
+      "code": "Minggu 3",
+      "note": "- Hari Krismas : 25 Dis. 2026\n- Kuliah Bersemuka Fizikal di Kampus 08 hingga 23 Dis 2026",
+      "kind": "kuliah"
+    },
+    {
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "title": "K/T/A/L",
+      "code": "Minggu 4",
+      "note": "Kuliah online Sabtu (Segerak)",
+      "kind": "kuliah"
+    },
+    {
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "title": "K/T/A/L",
+      "code": "Minggu 5",
+      "note": "Kuliah online Sabtu (Segerak)",
+      "kind": "kuliah"
+    },
+    {
+      "start": "2027-01-11",
+      "end": "2027-01-16",
+      "title": "K/T/A/L",
+      "code": "Minggu 6",
+      "note": "Kuliah online Sabtu (Segerak)",
+      "kind": "kuliah"
+    },
+    {
+      "start": "2027-01-18",
+      "end": "2027-01-23",
+      "title": "K/T/A/L",
+      "code": "Minggu 7",
+      "note": "Kuliah online Sabtu (Segerak)",
+      "kind": "kuliah"
+    },
+    {
+      "start": "2027-01-25",
+      "end": "2027-01-30",
+      "title": "PBS",
+      "code": "Minggu 8",
+      "note": "Di Sekolah Penempatan\nKuliah online Sabtu (Segerak)",
+      "kind": "pbs"
+    },
+    {
+      "start": "2027-02-01",
+      "end": "2027-02-04",
+      "title": "PBS",
+      "code": "Minggu 9",
+      "note": "Di Sekolah Penempatan\nKuliah online Sabtu (Segerak)",
+      "kind": "pbs"
+    },
+    {
+      "start": "2027-02-08",
+      "end": "2027-02-13",
+      "title": "CPS — Cuti Pertengahan Semester",
+      "code": "Minggu 10 · CPS",
+      "note": "Tahun Baru Cina : 6 – 7 Feb. 2027",
+      "kind": "cuti"
+    },
+    {
+      "start": "2027-02-15",
+      "end": "2027-02-20",
+      "title": "K/T/A/L",
+      "code": "Minggu 11",
+      "note": "Kuliah online Sabtu (Segerak)",
+      "kind": "kuliah"
+    },
+    {
+      "start": "2027-02-22",
+      "end": "2027-02-27",
+      "title": "K/T/A/L",
+      "code": "Minggu 12",
+      "note": "Kuliah online Sabtu (Segerak)",
+      "kind": "kuliah"
+    },
+    {
+      "start": "2027-03-01",
+      "end": "2027-03-05",
+      "title": "K/T/A/L",
+      "code": "Minggu 13",
+      "note": "Kuliah online Sabtu (Segerak)",
+      "kind": "kuliah"
+    },
+    {
+      "start": "2027-03-08",
+      "end": "2027-03-13",
+      "title": "Cuti Khas Perayaan",
+      "code": "Minggu 14 · Cuti Khas",
+      "note": "Cuti Khas Hari Raya Aidil Fitri : 6 – 14 Mac 2027",
+      "kind": "cuti"
+    },
+    {
+      "start": "2027-03-15",
+      "end": "2027-03-20",
+      "title": "K/T/A/L",
+      "code": "Minggu 15",
+      "note": "- Verifikasi Penyemakan Moderasi PB dan Ujian Amali (Fasa Selepas Moderasi) : 15 – 26 Mac 2027\n- Kuliah Bersemuka Fizikal di Kampus (15 – 19 Mac 2027)",
+      "kind": "kuliah"
+    },
+    {
+      "start": "2027-03-22",
+      "end": "2027-03-26",
+      "title": "K/T/A/L",
+      "code": "Minggu 16",
+      "note": "Kuliah online Sabtu (Segerak)",
+      "kind": "kuliah"
+    },
+    {
+      "start": "2027-03-27",
+      "end": "2027-04-04",
+      "title": "MU — Minggu Ulang Kaji",
+      "code": "Minggu 17 · MU",
+      "note": "Exit Survey & IPPK : 26 Mac – 11 Apr 2027",
+      "kind": "penting"
+    },
+    {
+      "start": "2027-04-05",
+      "end": "2027-04-10",
+      "title": "PEP AKHIR APR. 2027",
+      "code": "Minggu 18 · PEP Akhir",
+      "note": "Verifikasi Penyemakan Fasa Selepas Moderasi PB 100% : 5 – 9 Apr 2027",
+      "kind": "peperiksaan"
+    },
+    {
+      "start": "2027-04-12",
+      "end": "2027-04-15",
+      "title": "PEP AKHIR APR. 2027",
+      "code": "Minggu 19 · PEP Akhir",
+      "note": "",
+      "kind": "peperiksaan"
+    },
+    {
+      "start": "2027-04-16",
+      "end": "2027-05-02",
+      "title": "CAS IPG — Cuti Akhir Semester",
+      "code": "Minggu 20 · CAS",
+      "note": "",
+      "kind": "cuti"
+    },
+    {
+      "start": "2027-05-03",
+      "end": "2027-05-03",
+      "title": "Keputusan Peperiksaan Diumumkan",
+      "code": "",
+      "note": "",
+      "kind": "penting"
+    }
+  ],
+  "takwimSubEvents": [
+    {
+      "start": "2026-12-07",
+      "end": "2026-12-21",
+      "title": "Entrance Survey",
+      "code": "7–21 Dis 2026",
+      "note": "Entrance Survey : 7 – 21 Dis. 2026",
+      "kind": "penting"
+    },
+    {
+      "start": "2026-12-08",
+      "end": "2026-12-23",
+      "title": "Kuliah Bersemuka Fizikal di Kampus",
+      "code": "8–23 Dis 2026",
+      "note": "Kuliah Bersemuka Fizikal di Kampus 08 hingga 23 Dis 2026",
+      "kind": "fizikal"
+    },
+    {
+      "start": "2026-12-07",
+      "end": "2026-12-18",
+      "title": "Verifikasi Pelaksanaan PB (Fasa Perancangan)",
+      "code": "7–18 Dis 2026",
+      "note": "Verifikasi Pelaksanaan PB (Fasa Perancangan) : 7 – 18 Dis. 2026",
+      "kind": "penting"
+    },
+    {
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "title": "Penataran Ekosistem Sekolah siri 1 (Online)",
+      "code": "12 Dis 2026",
+      "note": "Penataran Ekosistem Sekolah siri 1 (Online) : 12 Dis. 2026 (8.00 pg -5.00 ptg)",
+      "kind": "penting"
+    },
+    {
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "title": "Penataran Ekosistem Sekolah siri 2 (Online)",
+      "code": "19 Dis 2026",
+      "note": "Penataran Ekosistem Sekolah siri 2 (Online) : 19 Dis. 2026 (8.00 pg -5.00 ptg)",
+      "kind": "penting"
+    },
+    {
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "title": "Hari Krismas",
+      "code": "25 Dis 2026",
+      "note": "Hari Krismas : 25 Dis. 2026",
+      "kind": "cuti"
+    },
+    {
+      "start": "2027-02-06",
+      "end": "2027-02-07",
+      "title": "Tahun Baru Cina",
+      "code": "6–7 Feb 2027",
+      "note": "Tahun Baru Cina : 6 – 7 Feb. 2027",
+      "kind": "cuti"
+    },
+    {
+      "start": "2027-03-06",
+      "end": "2027-03-14",
+      "title": "Cuti Khas Hari Raya Aidil Fitri",
+      "code": "6–14 Mac 2027",
+      "note": "Cuti Khas Hari Raya Aidil Fitri : 6 – 14 Mac 2027",
+      "kind": "cuti"
+    },
+    {
+      "start": "2027-03-15",
+      "end": "2027-03-26",
+      "title": "Verifikasi Penyemakan Moderasi PB dan Ujian Amali (Fasa Selepas Moderasi)",
+      "code": "15–26 Mac 2027",
+      "note": "Verifikasi Penyemakan Moderasi PB dan Ujian Amali (Fasa Selepas Moderasi) : 15 – 26 Mac 2027",
+      "kind": "penting"
+    },
+    {
+      "start": "2027-03-15",
+      "end": "2027-03-19",
+      "title": "Kuliah Bersemuka Fizikal di Kampus",
+      "code": "15–19 Mac 2027",
+      "note": "Kuliah Bersemuka Fizikal di Kampus (15 – 19 Mac 2027)",
+      "kind": "fizikal"
+    },
+    {
+      "start": "2027-03-26",
+      "end": "2027-04-11",
+      "title": "Exit Survey & IPPK",
+      "code": "26 Mac – 11 Apr 2027",
+      "note": "Exit Survey & IPPK : 26 Mac – 11 Apr 2027",
+      "kind": "penting"
+    },
+    {
+      "start": "2027-04-05",
+      "end": "2027-04-09",
+      "title": "Verifikasi Penyemakan Fasa Selepas Moderasi PB 100%",
+      "code": "5–9 Apr 2027",
+      "note": "Verifikasi Penyemakan Fasa Selepas Moderasi PB 100% : 5 – 9 Apr 2027",
+      "kind": "penting"
+    }
+  ],
+  "diaries": {
+    "taqi": [],
+    "huzaifa": []
+  },
+  "groups": [
+    {
+      "slug": "kumpulan-1",
+      "name": "Kumpulan TaHu",
+      "entries": []
+    }
+  ],
+  "kurikulumWeeks": [
+    {
+      "week": 1,
+      "title": "Pengenalan Kepada Kurikulum",
+      "details": "Konsep dan definisi kurikulum — klasik dan kontemporari; dimensi kurikulum (bertulis, diajar, ditaksir, sebagai dokumen, proses dan pengalaman); jenis kurikulum — rasmi, formal, tidak formal, tersirat (hidden curriculum) dan null (apa yang tidak diajar). HPK1.",
+      "file": "/docs/mk-psrk7013-kurikulum-sekolah-rendah.pdf",
+      "fileLabel": "Borang Maklumat Kursus PSRK7013",
+      "explain": [
+        {
+          "heading": "Apa itu kurikulum?",
+          "body": "Kurikulum ialah keseluruhan perancangan pembelajaran yang membimbing apa yang diajar, bagaimana ia diajar dan bagaimana pencapaiannya dinilai. Definisi klasik melihat kurikulum sebagai kandungan atau mata pelajaran yang perlu disampaikan murid, manakala definisi kontemporari melihatnya sebagai pengalaman pembelajaran yang direka untuk mencapai matlamat pendidikan. Perbezaan ini penting kerana ia menentukan sama ada guru hanya menyampaikan isi kandungan, atau turut mereka bentuk pengalaman yang bermakna untuk murid."
+        },
+        {
+          "heading": "Dimensi dan jenis kurikulum",
+          "body": "Kurikulum mempunyai beberapa dimensi: kurikulum bertulis ialah dokumen rasmi; kurikulum yang diajar ialah apa yang benar-benar berlaku di dalam bilik darjah; kurikulum yang ditaksir ialah kandungan yang diuji. Kurikulum juga boleh dilihat sebagai dokumen, sebagai proses dan sebagai pengalaman murid. Dari segi jenis, kurikulum rasmi dan formal ialah perancangan yang diisytiharkan, kurikulum tidak formal berlaku di luar struktur formal, kurikulum tersirat ialah nilai dan norma yang dipelajari tanpa diajar secara langsung, manakala kurikulum null ialah topik penting yang tidak diajar langsung. Guru yang baik menyedari kelima-lima jenis ini semasa merancang pengajaran."
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "title": "Reka Bentuk Kurikulum",
+      "details": "Konsep reka bentuk kurikulum; prinsip reka bentuk — kerelevanan, kesinambungan, integrasi dan keseimbangan; model objektif (Tyler, Taba) dan model proses (Stenhouse); Model Kurikulum Kebangsaan serta kerangka KSSR dan Kurikulum Persekolahan 2027. HPK1.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Prinsip reka bentuk kurikulum",
+          "body": "Reka bentuk kurikulum ialah cara kandungan, pengalaman pembelajaran dan pentaksiran disusun supaya konsisten dengan matlamat. Empat prinsip utamanya ialah kerelevanan — kandungan sesuai dengan keperluan murid dan masyarakat; kesinambungan — pembelajaran bersambung dari tahun ke tahun tanpa jurang yang besar; integrasi — bidang pembelajaran saling berkait dan tidak terasing antara satu sama lain; serta keseimbangan — masa dan penekanan diagihkan dengan adil antara bidang pembelajaran. Prinsip ini menjadi asas kepada Model Kurikulum Kebangsaan serta kerangka KSSR dan Kurikulum Persekolahan 2027."
+        },
+        {
+          "heading": "Model Tyler, Taba dan Stenhouse",
+          "body": "Model objektif yang diasaskan Tyler bermula dengan matlamat yang jelas, kemudian memilih pengalaman pembelajaran dan pentaksiran untuk mencapai matlamat itu. Model Taba pula dibangunkan secara berperingkat dari peringkat bilik darjah ke atas (grassroots), bermula dengan keperluan murid. Manakala model proses Stenhouse menekankan kualiti proses pembelajaran dan refleksi guru, bukan semata-mata hasil yang ditetapkan terlebih dahulu. Ketiga-tiga model ini mempengaruhi cara kurikulum kebangsaan digubal dan dilaksanakan di sekolah rendah hari ini."
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "title": "Perancangan dan Pengurusan Kurikulum Sekolah Rendah",
+      "details": "Organisasi pengurusan kurikulum di sekolah; perancangan dan pengurusan panitia — peranan panitia, perancangan tahunan, perancangan aktiviti dan pengurusan bahan sokongan kurikulum; Pembelajaran Abad Ke-21, Kemahiran Berfikir Aras Tinggi, kompetensi, pembentukan karakter, persekitaran pembelajaran dan Elemen Merentas Kurikulum. HPK2.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Pengurusan kurikulum dan peranan panitia",
+          "body": "Di peringkat sekolah, kurikulum diurus melalui struktur pengurusan yang diterajui oleh pemimpin sekolah dengan sokongan panitia mata pelajaran. Panitia berperanan merancang tahunan dan aktiviti mengikut dokumen kurikulum, menyelaraskan skema kerja dan Rancangan Pengajaran Harian (RPH), mengurus bahan sokongan kurikulum, serta memantau pelaksanaan pengajaran. Perancangan yang rapi memastikan dokumen kurikulum bertulis benar-benar terjelma sebagai kurikulum yang diajar di dalam kelas."
+        },
+        {
+          "heading": "PAK21, KBAT dan Elemen Merentas Kurikulum",
+          "body": "Pelaksanaan kurikulum sekolah rendah turut menekankan Pembelajaran Abad Ke-21 (PAK21) yang berpusatkan murid, Kemahiran Berfikir Aras Tinggi (KBAT), kompetensi murid dan pembentukan karakter. Persekitaran pembelajaran yang kondusif serta Elemen Merentas Kurikulum (EMK) seperti nilai murni, literasi digital dan kelestarian disepadukan ke dalam semua mata pelajaran. Portfolio pembelajaran yang dihasilkan dalam kursus ini menilai sejauh mana elemen ini dianalisis daripada dokumen kurikulum sebenar."
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "title": "Kurikulum Bidang Bahasa Sekolah Rendah",
+      "details": "Matlamat dan objektif kurikulum bahasa; kerangka dan fokus kurikulum bahasa; Kurikulum Berasaskan Standard dan Berorientasikan Kompetensi; Dokumen Kurikulum KSSR dan Dokumen Kurikulum Persekolahan 2027. HPK2.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Matlamat dan kerangka kurikulum bahasa",
+          "body": "Kurikulum bidang bahasa bertujuan membangunkan keupayaan murid berkomunikasi secara berkesan dalam bahasa Melayu dan bahasa-bahasa lain yang diajar di sekolah rendah. Kerangkanya digubal berdasarkan standard pembelajaran yang jelas supaya murid menguasai kemahiran bahasa secara berperingkat mengikut tahap tahun persekolahan. Fokusnya bukan sekadar menghafal tatabahasa, tetapi menggunakan bahasa untuk pelbagai tujuan, termasuk tujuan akademik dan kehidupan harian."
+        },
+        {
+          "heading": "Berasaskan standard, berorientasikan kompetensi",
+          "body": "Pendekatan berasaskan standard menetapkan apa yang perlu murid tahu dan boleh lakukan pada akhir setiap tahap, manakala orientasi kompetensi menekankan pengaplikasian pengetahuan dan kemahiran dalam situasi sebenar. Dokumen Kurikulum KSSR dan Kurikulum Persekolahan 2027 menjadi rujukan utama guru untuk merancang pengajaran bahasa yang seimbang antara kandungan, kemahiran dan pentaksiran."
+        }
+      ]
+    },
+    {
+      "week": 5,
+      "title": "Organisasi Kandungan Dokumen Kurikulum Bahasa",
+      "details": "Organisasi kandungan dokumen kurikulum — Kandungan Pembelajaran, Kompetensi, Standard Pembelajaran, Standard Prestasi, Nota dan Glosari; merungkai kemahiran berdasarkan dokumen kurikulum semasa: mendengar, bertutur, membaca, menulis, Aspek Seni Bahasa/Didik Hibur dan Aspek Tatabahasa. HPK2.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Anatomi dokumen kurikulum bahasa",
+          "body": "Dokumen kurikulum disusun secara sistematik: Kandungan Pembelajaran menyenaraikan topik dan kemahiran yang diajar; Kompetensi menerangkan keupayaan yang perlu dikuasai murid; Standard Pembelajaran menetapkan tahap pencapaian; Standard Prestasi menggambarkan kualiti penguasaan; Nota memberi panduan pengajaran; dan Glosari menjelaskan istilah. Guru perlu membaca keenam-enam komponen ini sebagai satu keseluruhan sebelum merancang RPH, bukan hanya melihat tajuk topik semata-mata."
+        },
+        {
+          "heading": "Merungkai kemahiran bahasa",
+          "body": "Kemahiran bahasa meliputi mendengar, bertutur, membaca dan menulis, disokong oleh aspek seni bahasa atau didik hibur serta aspek tatabahasa. Setiap kemahiran mempunyai standard pembelajarannya tersendiri yang berurutan dari tahun ke tahun. Menganalisis dokumen kurikulum semasa membolehkan guru melihat kesinambungan kemahiran ini dan memastikan murid tidak tercicir daripada asas yang diperlukan untuk tahun berikutnya."
+        }
+      ]
+    },
+    {
+      "week": 6,
+      "title": "Pelaksanaan Kurikulum Sekolah Rendah: Bidang STEM",
+      "details": "Objektif dan kerangka Kurikulum Persekolahan bidang STEM — Kurikulum Teknologi dan Digital, Kurikulum Sains dan Kurikulum Matematik; fokus kurikulum STEM; analisis dokumen kurikulum STEM (Kandungan Pembelajaran, Kompetensi, Standard Pembelajaran). HPK2.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Kerangka bidang STEM di sekolah rendah",
+          "body": "Bidang STEM di sekolah rendah merangkumi Kurikulum Teknologi dan Digital, Kurikulum Sains dan Kurikulum Matematik. Objektifnya ialah memupuk minat dan literasi murid terhadap sains, teknologi, kejuruteraan dan matematik sejak awal, sejajar dengan keperluan negara masa depan. Fokus STEM menekankan pembelajaran melalui penerokaan, inkuiri dan penyelesaian masalah secara praktikal, bukan sekadar menghafal fakta."
+        },
+        {
+          "heading": "Menganalisis dokumen kurikulum STEM",
+          "body": "Apabila menganalisis dokumen kurikulum STEM, guru meneliti Kandungan Pembelajaran yang perlu dikuasai, Kompetensi yang menjadi teras pembelajaran, dan Standard Pembelajaran sebagai penanda aras. Analisis ini penting untuk menghasilkan portfolio pembelajaran bermakna berdasarkan dokumen kurikulum persekolahan sebenar, sebagaimana dikehendaki dalam Hasil Pembelajaran Kursus kedua kursus ini."
+        }
+      ]
+    },
+    {
+      "week": 7,
+      "title": "Pelaksanaan Kurikulum Sekolah Rendah: Bidang Kemanusiaan",
+      "details": "Objektif dan kerangka Kurikulum Persekolahan bidang kemanusiaan; fokus kurikulum bidang kemanusiaan; Dokumen Kurikulum KSSR Persekolahan — Kurikulum Sejarah Sekolah Rendah, Kurikulum Pendidikan Moral Sekolah Rendah dan Kurikulum Pendidikan Seni Visual Sekolah Rendah. HPK2.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Fokus bidang kemanusiaan",
+          "body": "Bidang kemanusiaan membangunkan murid sebagai insan yang berakhlak, berketerampilan sosial dan menghargai warisan budaya. Ia merangkumi Kurikulum Sejarah yang memupuk jati diri dan patriotisme, Pendidikan Moral yang membentuk nilai dan akhlak mulia, serta Pendidikan Seni Visual yang mengembangkan ekspresi kreatif. Ketiga-tiganya menyokong matlamat pendidikan yang seimbang dari segi intelek, rohani, emosi dan jasmani."
+        },
+        {
+          "heading": "Dokumen kurikulum KSSR kemanusiaan",
+          "body": "Guru perlu memahami Dokumen Kurikulum KSSR bagi setiap mata pelajaran kemanusiaan untuk merancang pengajaran yang berkesan. Dokumen ini menetapkan kandungan pembelajaran, standard dan panduan pentaksiran yang menjadi asas kepada perancangan panitia dan bilik darjah. Pemahaman ini juga menjadi asas kepada penilaian kritis elemen kurikulum bersepadu dalam minggu-minggu akhir kursus."
+        }
+      ]
+    },
+    {
+      "week": 8,
+      "title": "Pelaksanaan Kurikulum Sekolah Rendah: Bidang Psikomotor",
+      "details": "Objektif dan kerangka Kurikulum Psikomotor; fokus kurikulum bidang psikomotor; Dokumen Kurikulum KSSR Persekolahan — Kurikulum Pendidikan Muzik Sekolah Rendah dan Kurikulum Pendidikan Jasmani dan Kesihatan Sekolah Rendah. HPK2.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Kerangka bidang psikomotor",
+          "body": "Bidang psikomotor menekankan perkembangan fizikal, kemahiran motor dan kecergasan murid. Di sekolah rendah ia dilaksanakan melalui Pendidikan Muzik yang melibatkan kemahiran motor halus dan pendengaran, serta Pendidikan Jasmani dan Kesihatan yang melibatkan pergerakan seluruh badan. Kedua-duanya penting untuk kesihatan jangka panjang dan kesejahteraan murid."
+        },
+        {
+          "heading": "Dokumen kurikulum psikomotor",
+          "body": "Dokumen Kurikulum KSSR bagi Pendidikan Muzik dan Pendidikan Jasmani dan Kesihatan menetapkan kandungan pembelajaran, kompetensi dan standard prestasi yang perlu dicapai murid. Guru merancang aktiviti berpandukan dokumen ini supaya murid bukan sahaja aktif bersukan atau bermain muzik, tetapi berkembang secara terancang mengikut tahap perkembangan mereka."
+        }
+      ]
+    },
+    {
+      "week": 9,
+      "title": "Isu dan Cabaran dalam Kurikulum Sekolah Rendah",
+      "details": "Hala tuju pendidikan semasa — Rancangan Pendidikan Malaysia (2026–2035); isu perkembangan dan perbandingan kurikulum dalam negara dan luar negara; cabaran baharu dalam kurikulum dan pelaksanaan kurikulum di Sekolah Rendah. HPK2.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Hala tuju RPM 2026–2035",
+          "body": "Rancangan Pendidikan Malaysia (2026–2035) menggariskan hala tuju baharu pendidikan negara, termasuk memperkukuh kurikulum, literasi digital dan aplikasi AI secara beretika, inklusiviti serta kelestarian. Kurikulum sekolah rendah perlu bergerak seiring dengan hala tuju ini supaya murid bersedia menghadapi cabaran masa depan tanpa mengabaikan asas ilmu dan nilai."
+        },
+        {
+          "heading": "Isu dan cabaran pelaksanaan",
+          "body": "Antara isu yang dibincangkan ialah perkembangan dan perbandingan kurikulum dalam negara dengan luar negara, cabaran baharu seperti teknologi dan perubahan sosioekonomi, serta masalah pelaksanaan di sekolah rendah seperti beban kandungan dan keseragaman guru. Menganalisis isu ini secara kritis membantu bakal guru memahami mengapa kurikulum sentiasa disemak dan diperbaharui."
+        }
+      ]
+    },
+    {
+      "week": 10,
+      "title": "Elemen Kemanusiaan Dalam Kurikulum Bersepadu: Sejarah Sekolah Rendah",
+      "details": "Perkongsian sejarah — nilai, perasaan kekitaan, perkongsian masa depan, kesetiaan, tanggungjawab warganegara dan keterikatan emosi kepada negara; ciri-ciri dimensi kewarganegaraan dan Pembinaan Karakter (warganegara yang baik). HPK3.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Perkongsian sejarah dan jati diri",
+          "body": "Sejarah sekolah rendah berkongsi nilai, perasaan kekitaan dan perkongsian masa depan kepada murid. Melalui kisah dan peristiwa lampau, murid belajar kesetiaan kepada negara, tanggungjawab sebagai warganegara dan keterikatan emosi kepada tanah air. Perkongsian ini menjadikan sejarah bukan sekadar hafalan tarikh, tetapi wahana pembentukan identiti kebangsaan sejak bangku sekolah rendah."
+        },
+        {
+          "heading": "Dimensi kewarganegaraan dan karakter",
+          "body": "Dimensi kewarganegaraan dalam Sejarah Sekolah Rendah merangkumi mengetahui dan memahami sejarah, membentuk sikap sepunya dan kebersamaan, bertanggungjawab dalam pembinaan negara, memupuk ketaatan dan kesetiaan, serta perasaan cinta akan negara. Kesemuanya menyumbang kepada Pembinaan Karakter untuk melahirkan warganegara yang baik, selaras dengan penilaian kritis elemen kemanusiaan dalam kursus ini."
+        }
+      ]
+    },
+    {
+      "week": 11,
+      "title": "Elemen Kemanusiaan Dalam Kurikulum Bersepadu: Pendidikan Moral Sekolah Rendah",
+      "details": "Domain moral — penaakulan moral, emosi moral (sensitiviti dan motivasi moral) dan perlakuan moral; prinsip-prinsip kemoralan — autonomi, keadilan, altruisme, kepedulian, kelestarian dan kemanusiaan; nilai-nilai moral (tanggungjawab, kasih sayang, toleransi, kerjasama, hormat, kerajinan, berdaya tahan, kerohanian). HPK3.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Domain moral",
+          "body": "Domain moral merangkumi penaakulan moral iaitu keupayaan berfikir tentang baik dan buruk, emosi moral seperti sensitiviti dan motivasi untuk berbuat baik, serta perlakuan moral iaitu tindakan sebenar murid. Pendidikan Moral sekolah rendah membangunkan ketiga-tiga domain ini secara seimbang agar murid bukan sahaja tahu nilai, tetapi juga memahami dan mengamalkannya."
+        },
+        {
+          "heading": "Prinsip dan nilai moral",
+          "body": "Prinsip-prinsip kemoralan seperti autonomi, keadilan, altruisme, kepedulian, kelestarian dan kemanusiaan menjadi asas kepada nilai moral yang diajar, antaranya tanggungjawab, kasih sayang, toleransi, kerjasama, hormat, kerajinan, berdaya tahan dan kerohanian. Nilai ini disepadukan ke dalam kehidupan seharian murid di sekolah dan di rumah."
+        }
+      ]
+    },
+    {
+      "week": 12,
+      "title": "Elemen Kemanusiaan Dalam Kurikulum Bersepadu: Pendidikan Seni Visual Sekolah Rendah",
+      "details": "Pengurusan aktiviti seni — individu, kumpulan dan kelas; dalam dan luar bilik darjah; Murid Berkeperluan Pendidikan Khas (MBPK); peranan guru PSV berdasarkan SKPM Kualiti@Sekolah (SK@S) — guru sebagai pengurus, fasilitator, pemudah cara, motivator dan inisiator, serta fasilitator penggunaan teknologi dan AI. HPK3.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Pengurusan aktiviti seni",
+          "body": "Aktiviti Pendidikan Seni Visual diurus dalam pelbagai bentuk: secara individu, kumpulan dan kelas, sama ada di dalam atau di luar bilik darjah. Pengurusan ini juga perlu mengambil kira Murid Berkeperluan Pendidikan Khas (MBPK) supaya semua murid berpeluang berkarya mengikut keupayaan masing-masing. Guru PSV yang baik merancang aktiviti yang fleksibel, selamat dan menyeronokkan."
+        },
+        {
+          "heading": "Peranan guru PSV dalam SK@S",
+          "body": "Berdasarkan SKPM Kualiti@Sekolah (SK@S), guru PSV berperanan sebagai pengurus, fasilitator, pemudah cara, motivator dan inisiator pembelajaran. Guru juga menjadi fasilitator penggunaan teknologi dan AI dalam pengajaran seni, misalnya melalui sumber digital dan alat kreatif baharu, selaras dengan integrasi literasi digital dalam kursus ini."
+        }
+      ]
+    },
+    {
+      "week": 13,
+      "title": "Elemen Psikomotor Dalam Kurikulum Bersepadu: Pendidikan Muzik Sekolah Rendah",
+      "details": "Elemen muzik — Irama (Rhythm), Melodi (Melody), Pic (Pitch), Dinamik (Dynamics), Warna ton (Timbre), Tekstur (Texture) dan Bentuk muzik (Form). HPK3.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Elemen asas muzik",
+          "body": "Pendidikan Muzik sekolah rendah memperkenalkan tujuh elemen muzik: irama yang mengatur rentak lagu, melodi iaitu susunan pic yang kedengaran indah, pic iaitu tinggi rendah bunyi, dinamik iaitu kuat lembut bunyi, warna ton atau timbre yang membezakan bunyi instrumen, tekstur iaitu lapisan bunyi, dan bentuk muzik iaitu struktur lagu. Murid belajar elemen ini melalui nyanyian, permainan instrumen dan pendengaran aktif sesuai dengan tahap umur mereka."
+        },
+        {
+          "heading": "Pembelajaran muzik dan psikomotor",
+          "body": "Pengalaman muzik melibatkan kemahiran psikomotor seperti menepuk irama, memainkan perkusi dan bergerak mengikut muzik. Aktiviti ini menguatkan koordinasi, tumpuan dan ekspresi diri murid. Elemen-elemen ini menjadi asas kepada kurikulum Pendidikan Muzik di sekolah rendah di bawah bidang psikomotor."
+        }
+      ]
+    },
+    {
+      "week": 14,
+      "title": "Elemen Psikomotor Dalam Kurikulum Bersepadu: Pendidikan Jasmani dan Kesihatan",
+      "details": "Keselamatan dalam Pendidikan Jasmani — pakaian, peralatan dan tempat aktiviti; kemahiran lokomotor, bukan lokomotor dan manipulatif; kecergasan; kesihatan serta Gaya Hidup Sihat — jasmani, emosi, rohani, intelek, sahsiah dan sosial. HPK3.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Keselamatan dan kemahiran pergerakan",
+          "body": "Pendidikan Jasmani menekankan keselamatan melalui pakaian yang sesuai, penggunaan peralatan yang betul dan tempat aktiviti yang selamat. Murid diajar kemahiran lokomotor seperti berlari dan melompat, kemahiran bukan lokomotor seperti membengkok dan memusing, serta kemahiran manipulatif seperti menendang, menangkap dan membaling. Ketiga-tiga kemahiran ini dibina secara berperingkat mengikut perkembangan murid."
+        },
+        {
+          "heading": "Kecergasan, kesihatan dan gaya hidup sihat",
+          "body": "Kecergasan fizikal dan kesihatan yang baik menyokong pembelajaran keseluruhan murid. Gaya hidup sihat merangkumi dimensi jasmani, emosi, rohani, intelek, sahsiah dan sosial — selaras dengan falsafah pendidikan yang seimbang dan harmonis. Peperiksaan akhir kursus ini menilai penguasaan keseluruhan elemen kemanusiaan dan psikomotor ini."
+        }
+      ]
+    }
+  ]
+}

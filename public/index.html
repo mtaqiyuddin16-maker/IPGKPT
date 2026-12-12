@@ -3,6 +3,22 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <base id="app-base" href="" />
+    <script>
+      (function () {
+        try {
+          var p = window.location.pathname;
+          var i = p.indexOf("/public/");
+          var b = i >= 0 ? p.slice(0, i + 8) : "/";
+          if (i >= 0) document.getElementById("app-base").href = b;
+          var r = sessionStorage.getItem("spa-r");
+          if (r) {
+            sessionStorage.removeItem("spa-r");
+            history.replaceState(null, "", b + r);
+          }
+        } catch (e) {}
+      })();
+    </script>
     <title>TaHu Arkib USJ 7 — Kursus Sejarah &amp; Pedagogi</title>
     <meta
       name="description"
@@ -15,16 +31,18 @@
       href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="/style.css" />
-    <link rel="icon" type="image/webp" href="/images/logo-arkib.webp" />
-    <link rel="apple-touch-icon" href="/images/logo-arkib.webp" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/webp" href="images/logo-arkib.webp" />
+    <link rel="apple-touch-icon" href="images/logo-arkib.webp" />
   </head>
   <body>
     <script>
       (function () {
-        var path = window.location.pathname.replace(/\/+$/, "") || "/";
+        var rawPath = window.location.pathname;
+        var pIdx = rawPath.indexOf("/public/");
+        var path = ((pIdx >= 0 ? rawPath.slice(pIdx + 7) : rawPath).replace(/\/+$/, "") || "/");
         var weekMatch = path.match(
-          /^\/kursus\/(pedagogi-sekolah-rendah|pengajian-pendidikan-inklusif)\/minggu-\d{1,2}$/
+          /^\/kursus\/(pedagogi-sekolah-rendah|pengajian-pendidikan-inklusif|kurikulum-sekolah-rendah)\/minggu-\d{1,2}$/
         );
         document.body.dataset.view = weekMatch
           ? "minggu"
@@ -34,22 +52,28 @@
               ? "pedagogi"
               : path.indexOf("/kursus/pengajian-pendidikan-inklusif") === 0
                 ? "inklusif"
-                : path.indexOf("/kursus/sejarah-pendidikan-malaysia") === 0
-                  ? "sejarah"
-                  : path.indexOf("/takwim") === 0
-                    ? "takwim"
-                    : path.indexOf("/log-in") === 0
-                      ? "login"
-                      : "home";
+                : path.indexOf("/kursus/kurikulum-sekolah-rendah") === 0
+                  ? "kurikulum"
+                  : path.indexOf("/kursus/sejarah-pendidikan-malaysia") === 0
+                    ? "sejarah"
+                    : path.indexOf("/takwim") === 0
+                      ? "takwim"
+                      : path.indexOf("/game") === 0
+                        ? "game"
+                        : /^\/(individu|kumpulan)\//.test(path)
+                          ? "diary"
+                          : path.indexOf("/log-in") === 0
+                            ? "login"
+                            : "home";
       })();
     </script>
     <a class="skip-link" href="#utama">Langkau ke kandungan</a>
 
     <header class="site-header" id="site-header">
       <div class="shell header-inner">
-        <a class="brand" href="/" aria-label="TaHu Arkib USJ 7 — kembali ke laman utama">
+        <a class="brand" href="" aria-label="TaHu Arkib USJ 7 — kembali ke laman utama">
           <span class="brand-mark" aria-hidden="true">
-            <img src="/images/logo-arkib.webp" alt="" width="512" height="512" decoding="async" />
+            <img src="images/logo-arkib.webp" alt="" width="512" height="512" decoding="async" />
           </span>
           <span class="brand-text">
             <strong>TaHu Arkib</strong>
@@ -58,7 +82,7 @@
         </a>
 
         <nav class="site-nav" aria-label="Navigasi utama">
-          <a href="/#biodata" data-nav="home">Utama</a>
+          <a href="#biodata" data-nav="home">Utama</a>
           <div class="nav-drop" id="nav-drop">
             <button
               class="nav-drop-toggle"
@@ -73,31 +97,31 @@
               </svg>
             </button>
             <div class="nav-drop-menu" id="nav-drop-menu" role="menu">
-              <a href="/kursus" role="menuitem" data-nav="courses">
+              <a href="kursus" role="menuitem" data-nav="courses">
                 <strong>Semua kursus</strong>
                 <span>Pilih kursus untuk diterokai</span>
               </a>
-              <a href="/kursus/sejarah-pendidikan-malaysia" role="menuitem" data-nav="sejarah">
+              <a href="kursus/sejarah-pendidikan-malaysia" role="menuitem" data-nav="sejarah">
                 <strong>Sejarah Pendidikan di Malaysia</strong>
                 <span>14 minggu · EDUP7013</span>
               </a>
-              <a href="/kursus/pedagogi-sekolah-rendah" role="menuitem" data-nav="pedagogi">
+              <a href="kursus/pedagogi-sekolah-rendah" role="menuitem" data-nav="pedagogi">
                 <strong>Pedagogi Sekolah Rendah</strong>
                 <span>14 minggu · PSRP7023</span>
               </a>
-              <a href="/kursus/pengajian-pendidikan-inklusif" role="menuitem" data-nav="inklusif">
+              <a href="kursus/pengajian-pendidikan-inklusif" role="menuitem" data-nav="inklusif">
                 <strong>Pengajian Pendidikan Inklusif</strong>
                 <span>14 minggu · PKUK7043</span>
               </a>
-              <a href="/kursus#kursus-psikologi" role="menuitem">
+              <a href="kursus#kursus-psikologi" role="menuitem">
                 <strong>Psikologi Pendidikan</strong>
                 <span>14 minggu · EDUP7023</span>
               </a>
-              <a href="/kursus/kurikulum-sekolah-rendah" role="menuitem" data-nav="kurikulum">
+              <a href="kursus/kurikulum-sekolah-rendah" role="menuitem" data-nav="kurikulum">
                 <strong>Kurikulum Sekolah Rendah</strong>
                 <span>14 minggu · PSRK7013</span>
               </a>
-              <a href="/kursus#kursus-kokurikulum" role="menuitem">
+              <a href="kursus#kursus-kokurikulum" role="menuitem">
                 <strong>Pengurusan Kokurikulum</strong>
                 <span>14 minggu · MPU7011</span>
               </a>
@@ -117,23 +141,23 @@
               </svg>
             </button>
             <div class="nav-drop-menu takwim-drop-menu" id="takwim-drop-menu" role="menu">
-              <a href="/takwim" role="menuitem" data-nav="takwim">
+              <a href="takwim" role="menuitem" data-nav="takwim">
                 <strong>Kalender 2027 penuh</strong>
                 <span>Januari hingga Disember 2027</span>
               </a>
-              <a href="/takwim#bulan-2026-12" role="menuitem"><strong>Disember 2026</strong><span>31 hari · sebelum Januari 2027</span></a>
-              <a href="/takwim#bulan-1" role="menuitem"><strong>Januari 2027</strong><span>31 hari</span></a>
-              <a href="/takwim#bulan-2" role="menuitem"><strong>Februari 2027</strong><span>28 hari</span></a>
-              <a href="/takwim#bulan-3" role="menuitem"><strong>Mac 2027</strong><span>31 hari</span></a>
-              <a href="/takwim#bulan-4" role="menuitem"><strong>April 2027</strong><span>30 hari</span></a>
-              <a href="/takwim#bulan-5" role="menuitem"><strong>Mei 2027</strong><span>31 hari</span></a>
-              <a href="/takwim#bulan-6" role="menuitem"><strong>Jun 2027</strong><span>30 hari</span></a>
-              <a href="/takwim#bulan-7" role="menuitem"><strong>Julai 2027</strong><span>31 hari</span></a>
-              <a href="/takwim#bulan-8" role="menuitem"><strong>Ogos 2027</strong><span>31 hari</span></a>
-              <a href="/takwim#bulan-9" role="menuitem"><strong>September 2027</strong><span>30 hari</span></a>
-              <a href="/takwim#bulan-10" role="menuitem"><strong>Oktober 2027</strong><span>31 hari</span></a>
-              <a href="/takwim#bulan-11" role="menuitem"><strong>November 2027</strong><span>30 hari</span></a>
-              <a href="/takwim#bulan-12" role="menuitem"><strong>Disember 2027</strong><span>31 hari</span></a>
+              <a href="takwim#bulan-2026-12" role="menuitem"><strong>Disember 2026</strong><span>31 hari · sebelum Januari 2027</span></a>
+              <a href="takwim#bulan-1" role="menuitem"><strong>Januari 2027</strong><span>31 hari</span></a>
+              <a href="takwim#bulan-2" role="menuitem"><strong>Februari 2027</strong><span>28 hari</span></a>
+              <a href="takwim#bulan-3" role="menuitem"><strong>Mac 2027</strong><span>31 hari</span></a>
+              <a href="takwim#bulan-4" role="menuitem"><strong>April 2027</strong><span>30 hari</span></a>
+              <a href="takwim#bulan-5" role="menuitem"><strong>Mei 2027</strong><span>31 hari</span></a>
+              <a href="takwim#bulan-6" role="menuitem"><strong>Jun 2027</strong><span>30 hari</span></a>
+              <a href="takwim#bulan-7" role="menuitem"><strong>Julai 2027</strong><span>31 hari</span></a>
+              <a href="takwim#bulan-8" role="menuitem"><strong>Ogos 2027</strong><span>31 hari</span></a>
+              <a href="takwim#bulan-9" role="menuitem"><strong>September 2027</strong><span>30 hari</span></a>
+              <a href="takwim#bulan-10" role="menuitem"><strong>Oktober 2027</strong><span>31 hari</span></a>
+              <a href="takwim#bulan-11" role="menuitem"><strong>November 2027</strong><span>30 hari</span></a>
+              <a href="takwim#bulan-12" role="menuitem"><strong>Disember 2027</strong><span>31 hari</span></a>
             </div>
           </div>
           <div class="nav-drop" id="individu-drop">
@@ -150,8 +174,8 @@
               </svg>
             </button>
             <div class="nav-drop-menu" id="individu-drop-menu" role="menu">
-              <a href="/individu/taqi" role="menuitem"><strong>Taqi</strong><span>Diari peribadi Taqi</span></a>
-              <a href="/individu/huzaifa" role="menuitem"><strong>Huzaifa</strong><span>Diari peribadi Huzaifa</span></a>
+              <a href="individu/taqi" role="menuitem"><strong>Taqi</strong><span>Diari peribadi Taqi</span></a>
+              <a href="individu/huzaifa" role="menuitem"><strong>Huzaifa</strong><span>Diari peribadi Huzaifa</span></a>
             </div>
           </div>
           <div class="nav-drop" id="kumpulan-drop">
@@ -168,10 +192,10 @@
               </svg>
             </button>
             <div class="nav-drop-menu" id="kumpulan-drop-menu" role="menu">
-              <a href="/kumpulan/kumpulan-1" role="menuitem"><strong>Kumpulan TaHu</strong><span>Diari Kumpulan TaHu</span></a>
+              <a href="kumpulan/kumpulan-1" role="menuitem"><strong>Kumpulan TaHu</strong><span>Diari Kumpulan TaHu</span></a>
             </div>
           </div>
-          <a href="/game" data-nav="game">Game</a>
+          <a href="game" data-nav="game">Game</a>
         </nav>
 
         <div class="header-actions">
@@ -192,7 +216,7 @@
               </svg>
             </span>
           </button>
-          <a class="btn btn-ghost" href="/log-in" id="login-link">Log In</a>
+          <a class="btn btn-ghost" href="log-in" id="login-link">Log In</a>
           <button class="btn btn-solid" type="button" id="edit-btn" aria-pressed="false">
             <span class="icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -206,59 +230,59 @@
 
       <div class="mobile-nav" id="mobile-nav" hidden>
         <nav aria-label="Navigasi mudah alih">
-          <a href="/#biodata" data-nav="home">
+          <a href="#biodata" data-nav="home">
             <span>Utama</span>
             <small>Profil penyunting arkib</small>
           </a>
-          <a href="/kursus" data-nav="courses">
+          <a href="kursus" data-nav="courses">
             <span>Semua kursus</span>
             <small>Pilih kursus untuk diterokai</small>
           </a>
-          <a href="/kursus/sejarah-pendidikan-malaysia" data-nav="sejarah">
+          <a href="kursus/sejarah-pendidikan-malaysia" data-nav="sejarah">
             <span>Sejarah Pendidikan di Malaysia</span>
             <small>14 minggu · EDUP7013</small>
           </a>
-          <a href="/kursus/pedagogi-sekolah-rendah" data-nav="pedagogi">
+          <a href="kursus/pedagogi-sekolah-rendah" data-nav="pedagogi">
             <span>Pedagogi Sekolah Rendah</span>
             <small>14 minggu · PSRP7023</small>
           </a>
-          <a href="/kursus/pengajian-pendidikan-inklusif" data-nav="inklusif">
+          <a href="kursus/pengajian-pendidikan-inklusif" data-nav="inklusif">
             <span>Pengajian Pendidikan Inklusif</span>
             <small>14 minggu · PKUK7043</small>
           </a>
-          <a href="/kursus#kursus-psikologi">
+          <a href="kursus#kursus-psikologi">
             <span>Psikologi Pendidikan</span>
             <small>14 minggu · EDUP7023</small>
           </a>
-          <a href="/kursus/kurikulum-sekolah-rendah" data-nav="kurikulum">
+          <a href="kursus/kurikulum-sekolah-rendah" data-nav="kurikulum">
             <span>Kurikulum Sekolah Rendah</span>
             <small>14 minggu · PSRK7013</small>
           </a>
-          <a href="/kursus#kursus-kokurikulum">
+          <a href="kursus#kursus-kokurikulum">
             <span>Pengurusan Kokurikulum</span>
             <small>14 minggu · MPU7011</small>
           </a>
-          <a href="/takwim" data-nav="takwim">
+          <a href="takwim" data-nav="takwim">
             <span>Takwim 2027</span>
             <small>Kalender penuh Januari hingga Disember 2027</small>
           </a>
-          <a href="/individu/taqi">
+          <a href="individu/taqi">
             <span>Individu · Taqi</span>
             <small>Diari peribadi Taqi</small>
           </a>
-          <a href="/individu/huzaifa">
+          <a href="individu/huzaifa">
             <span>Individu · Huzaifa</span>
             <small>Diari peribadi Huzaifa</small>
           </a>
-          <a href="/kumpulan/kumpulan-1">
+          <a href="kumpulan/kumpulan-1">
             <span>Kumpulan TaHu</span>
             <small>Diari Kumpulan TaHu</small>
           </a>
-          <a href="/game" data-nav="game">
+          <a href="game" data-nav="game">
             <span>Game</span>
             <small>Space Shooter · Level 1–10</small>
           </a>
-          <a href="/log-in" id="mobile-login-link">
+          <a href="log-in" id="mobile-login-link">
             <span>Log In</span>
             <small>Masuk dengan akaun anda</small>
           </a>
@@ -285,14 +309,14 @@
       <section class="intro-video" id="home-hero" data-view-only="home" aria-labelledby="hero-title">
         <canvas id="particle-canvas" aria-hidden="true"></canvas>
         <div class="intro-vignette" aria-hidden="true"></div>
-        <img class="hero-ship" id="hero-ship" src="/images/kapal-angkasa.webp" alt="" width="560" height="197" decoding="async" aria-hidden="true" />
+        <img class="hero-ship" id="hero-ship" src="images/kapal-angkasa.webp" alt="" width="560" height="197" decoding="async" aria-hidden="true" />
         <div class="shell intro-inner">
           <div class="intro-copy">
             <p class="kicker" id="hero-kicker">Arkib pembelajaran · Sejak 1816</p>
             <h1 id="hero-title">TaHu Arkib USJ 7</h1>
             <p class="lead" id="hero-lead"></p>
             <div class="intro-actions">
-              <a class="btn btn-gold" href="/kursus">
+              <a class="btn btn-gold" href="kursus">
                 Terokai kursus
                 <span class="icon" aria-hidden="true">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
@@ -328,7 +352,7 @@
           </header>
 
           <div class="course-grid">
-            <a class="course-card" href="/kursus/sejarah-pendidikan-malaysia">
+            <a class="course-card" href="kursus/sejarah-pendidikan-malaysia">
               <span class="course-num" aria-hidden="true">01</span>
               <div class="course-card-body">
                 <p class="course-kicker" id="card-sejarah-kicker">Kursus teras</p>
@@ -352,7 +376,7 @@
               </span>
             </a>
 
-            <a class="course-card course-card-alt" href="/kursus/pedagogi-sekolah-rendah">
+            <a class="course-card course-card-alt" href="kursus/pedagogi-sekolah-rendah">
               <span class="course-num" aria-hidden="true">02</span>
               <div class="course-card-body">
                 <p class="course-kicker" id="card-pedagogi-kicker">Kursus pedagogi</p>
@@ -376,7 +400,7 @@
               </span>
             </a>
 
-            <a class="course-card course-card-alt" href="/kursus/pengajian-pendidikan-inklusif">
+            <a class="course-card course-card-alt" href="kursus/pengajian-pendidikan-inklusif">
               <span class="course-num" aria-hidden="true">03</span>
               <div class="course-card-body">
                 <p class="course-kicker" id="card-inklusif-kicker">Kursus baharu</p>
@@ -428,7 +452,7 @@
               </span>
             </div>
 
-            <a class="course-card" href="/kursus/kurikulum-sekolah-rendah">
+            <a class="course-card" href="kursus/kurikulum-sekolah-rendah">
               <span class="course-num" aria-hidden="true">05</span>
               <div class="course-card-body">
                 <p class="course-kicker" id="card-kurikulum-kicker">Kursus kurikulum</p>
@@ -488,7 +512,7 @@
         <div class="shell">
           <div class="sejarah-banner-layout">
             <div class="sejarah-banner-text">
-              <a class="breadcrumb" href="/kursus">Semua kursus</a>
+              <a class="breadcrumb" href="kursus">Semua kursus</a>
               <p class="eyebrow" id="sejarah-eyebrow">Kursus 01 · Sejarah</p>
               <h1 id="sejarah-heading">Sejarah Pendidikan di Malaysia</h1>
               <p class="section-lead" id="sejarah-lead">
@@ -496,7 +520,7 @@
               </p>
             </div>
             <div class="lecturer-block">
-              <img class="lecturer-photo" src="/images/dr-santhi.webp" alt="Dr Santhi A/P Letchumanan" width="760" height="873" decoding="async" />
+              <img class="lecturer-photo" src="images/dr-santhi.webp" alt="Dr Santhi A/P Letchumanan" width="760" height="873" decoding="async" />
               <div class="lecturer-text">
                 <p class="lecturer-name" id="lecturer-name">DR SANTHI A/P LETCHUMANAN</p>
                 <p class="lecturer-role" id="lecturer-role">Pensyarah Akademik</p>
@@ -542,7 +566,7 @@
 
       <section class="page-banner" data-view-only="pedagogi" aria-labelledby="pedagogi-heading" hidden>
         <div class="shell">
-          <a class="breadcrumb" href="/kursus">Semua kursus</a>
+          <a class="breadcrumb" href="kursus">Semua kursus</a>
           <p class="eyebrow" id="pedagogi-eyebrow">Kursus 02 · Pedagogi</p>
           <h1 id="pedagogi-heading">Pedagogi Sekolah Rendah</h1>
           <p class="section-lead" id="pedagogi-lead">
@@ -562,7 +586,7 @@
                   membuka laman minggu tersebut — Minggu 1 disertakan dengan PDF borang kursus.
                 </p>
               </div>
-              <a class="btn btn-gold" href="/kursus/pedagogi-sekolah-rendah/minggu-1">Mula Minggu 1</a>
+              <a class="btn btn-gold" href="kursus/pedagogi-sekolah-rendah/minggu-1">Mula Minggu 1</a>
             </div>
 
             <div class="panel-doc">
@@ -575,8 +599,8 @@
                 </p>
               </div>
               <div class="panel-doc-actions">
-                <a class="btn btn-gold" href="/docs/psrp7023-pedagogi-sekolah-rendah.pdf" target="_blank" rel="noopener noreferrer">Lihat PDF</a>
-                <a class="btn btn-ghost-light" href="/docs/psrp7023-pedagogi-sekolah-rendah.pdf" download>Muat turun PDF</a>
+                <a class="btn btn-gold" href="docs/psrp7023-pedagogi-sekolah-rendah.pdf" target="_blank" rel="noopener noreferrer">Lihat PDF</a>
+                <a class="btn btn-ghost-light" href="docs/psrp7023-pedagogi-sekolah-rendah.pdf" download>Muat turun PDF</a>
               </div>
             </div>
 
@@ -589,7 +613,7 @@
 
       <section class="section week-detail-section" id="laman-minggu" data-view-only="minggu" aria-labelledby="week-title" hidden>
         <div class="shell">
-          <a class="breadcrumb" id="week-breadcrumb" href="/kursus/pedagogi-sekolah-rendah">Pedagogi Sekolah Rendah</a>
+          <a class="breadcrumb" id="week-breadcrumb" href="kursus/pedagogi-sekolah-rendah">Pedagogi Sekolah Rendah</a>
           <p class="eyebrow" id="week-eyebrow">Pedagogi Sekolah Rendah</p>
           <h1 class="week-detail-title week-title" id="week-title">Minggu</h1>
           <p class="lead week-detail-lead week-details" id="week-details"></p>
@@ -601,9 +625,9 @@
           </p>
 
           <nav class="week-pager" aria-label="Navigasi minggu">
-            <a class="btn btn-ghost" id="week-prev" href="/kursus/pedagogi-sekolah-rendah">← Minggu sebelumnya</a>
-            <a class="btn btn-ghost" id="week-all" href="/kursus/pedagogi-sekolah-rendah#minggu-pedagogi">Semua minggu</a>
-            <a class="btn btn-ghost" id="week-next" href="/kursus/pedagogi-sekolah-rendah">Minggu berikutnya →</a>
+            <a class="btn btn-ghost" id="week-prev" href="kursus/pedagogi-sekolah-rendah">← Minggu sebelumnya</a>
+            <a class="btn btn-ghost" id="week-all" href="kursus/pedagogi-sekolah-rendah#minggu-pedagogi">Semua minggu</a>
+            <a class="btn btn-ghost" id="week-next" href="kursus/pedagogi-sekolah-rendah">Minggu berikutnya →</a>
           </nav>
         </div>
       </section>
@@ -657,7 +681,7 @@
 
       <section class="page-banner" data-view-only="kurikulum" aria-labelledby="kurikulum-heading" hidden>
         <div class="shell">
-          <a class="breadcrumb" href="/kursus">Semua kursus</a>
+          <a class="breadcrumb" href="kursus">Semua kursus</a>
           <p class="eyebrow" id="kurikulum-eyebrow">Kursus 05 · Kurikulum</p>
           <h1 id="kurikulum-heading">Kurikulum Sekolah Rendah</h1>
           <p class="section-lead" id="kurikulum-lead">
@@ -681,7 +705,7 @@
                   maklumat kursus (MK).
                 </p>
               </div>
-              <a class="btn btn-gold" href="/kursus/kurikulum-sekolah-rendah/minggu-1">Mula Minggu 1</a>
+              <a class="btn btn-gold" href="kursus/kurikulum-sekolah-rendah/minggu-1">Mula Minggu 1</a>
             </div>
 
             <div class="panel-doc">
@@ -694,8 +718,8 @@
                 </p>
               </div>
               <div class="panel-doc-actions">
-                <a class="btn btn-gold" href="/docs/mk-psrk7013-kurikulum-sekolah-rendah.pdf" target="_blank" rel="noopener noreferrer">Lihat PDF</a>
-                <a class="btn btn-ghost-light" href="/docs/mk-psrk7013-kurikulum-sekolah-rendah.pdf" download>Muat turun PDF</a>
+                <a class="btn btn-gold" href="docs/mk-psrk7013-kurikulum-sekolah-rendah.pdf" target="_blank" rel="noopener noreferrer">Lihat PDF</a>
+                <a class="btn btn-ghost-light" href="docs/mk-psrk7013-kurikulum-sekolah-rendah.pdf" download>Muat turun PDF</a>
               </div>
             </div>
 
@@ -755,7 +779,7 @@
 
       <section class="page-banner" data-view-only="inklusif" aria-labelledby="inklusif-heading" hidden>
         <div class="shell">
-          <a class="breadcrumb" href="/kursus">Semua kursus</a>
+          <a class="breadcrumb" href="kursus">Semua kursus</a>
           <p class="eyebrow" id="inklusif-eyebrow">Kursus 03 · Inklusif</p>
           <h1 id="inklusif-heading">Pengajian Pendidikan Inklusif</h1>
           <p class="section-lead" id="inklusif-lead">
@@ -778,7 +802,7 @@
                   membuka laman minggu tersebut — borang maklumat kursus disertakan di bawah.
                 </p>
               </div>
-              <a class="btn btn-gold" href="/kursus/pengajian-pendidikan-inklusif/minggu-1">Mula Minggu 1</a>
+              <a class="btn btn-gold" href="kursus/pengajian-pendidikan-inklusif/minggu-1">Mula Minggu 1</a>
             </div>
 
             <div class="panel-doc">
@@ -791,8 +815,8 @@
                 </p>
               </div>
               <div class="panel-doc-actions">
-                <a class="btn btn-gold" href="/docs/pkuk7043-pengajian-pendidikan-inklusif.pdf" target="_blank" rel="noopener noreferrer">Lihat PDF</a>
-                <a class="btn btn-ghost-light" href="/docs/pkuk7043-pengajian-pendidikan-inklusif.pdf" download>Muat turun PDF</a>
+                <a class="btn btn-gold" href="docs/pkuk7043-pengajian-pendidikan-inklusif.pdf" target="_blank" rel="noopener noreferrer">Lihat PDF</a>
+                <a class="btn btn-ghost-light" href="docs/pkuk7043-pengajian-pendidikan-inklusif.pdf" download>Muat turun PDF</a>
               </div>
             </div>
 
@@ -905,11 +929,11 @@
                   <p class="cal-pdf-text">Semester Disember 2026 – April 2027 (Umum, BM &amp; BI)</p>
                 </div>
                 <div class="week-file-actions">
-                  <a class="btn btn-solid" href="/docs/kalendar-akademik-pdpp-dis2026-apr2027.pdf" target="_blank" rel="noopener noreferrer">Lihat PDF</a>
-                  <a class="btn btn-ghost" href="/docs/kalendar-akademik-pdpp-dis2026-apr2027.pdf" download>Muat turun PDF</a>
+                  <a class="btn btn-solid" href="docs/kalendar-akademik-pdpp-dis2026-apr2027.pdf" target="_blank" rel="noopener noreferrer">Lihat PDF</a>
+                  <a class="btn btn-ghost" href="docs/kalendar-akademik-pdpp-dis2026-apr2027.pdf" download>Muat turun PDF</a>
                 </div>
               </div>
-              <iframe class="cal-pdf-frame" src="/docs/kalendar-akademik-pdpp-dis2026-apr2027.pdf" title="Kalendar Akademik PDPP KDC CoS Ambilan Disember 2026" loading="lazy"></iframe>
+              <iframe class="cal-pdf-frame" src="docs/kalendar-akademik-pdpp-dis2026-apr2027.pdf" title="Kalendar Akademik PDPP KDC CoS Ambilan Disember 2026" loading="lazy"></iframe>
             </div>
           </div>
         </div>
@@ -1218,7 +1242,7 @@
       <div class="shell footer-inner">
         <div class="footer-brand">
           <span class="brand-mark brand-mark-light" aria-hidden="true">
-            <img src="/images/logo-arkib.webp" alt="" width="512" height="512" loading="lazy" decoding="async" />
+            <img src="images/logo-arkib.webp" alt="" width="512" height="512" loading="lazy" decoding="async" />
           </span>
           <div>
             <strong id="footer-brand-title">TaHu Arkib USJ 7</strong>
@@ -1239,7 +1263,7 @@
       <section class="chat-panel" id="chat-panel" aria-label="Chatbot blog" hidden>
         <header class="chat-head">
           <div class="chat-head-main">
-            <img class="chat-head-logo" src="/images/logo-arkib.webp" alt="" width="512" height="512" decoding="async" aria-hidden="true" />
+            <img class="chat-head-logo" src="images/logo-arkib.webp" alt="" width="512" height="512" decoding="async" aria-hidden="true" />
             <div>
               <p class="chat-title">TaHu CHATBOT</p>
               <p class="chat-sub">Cari maklumat dalam blog ini</p>
@@ -1265,7 +1289,7 @@
         </form>
       </section>
       <button class="chat-toggle" id="chat-toggle" type="button" aria-expanded="false" aria-controls="chat-panel" aria-label="Buka chat bantuan">
-        <img class="chat-toggle-logo" src="/images/logo-arkib.webp" alt="" width="512" height="512" decoding="async" aria-hidden="true" />
+        <img class="chat-toggle-logo" src="images/logo-arkib.webp" alt="" width="512" height="512" decoding="async" aria-hidden="true" />
         <span class="chat-toggle-label">TaHu CHATBOT</span>
       </button>
     </div>
@@ -1277,9 +1301,9 @@
       <div class="noscript">JavaScript diperlukan untuk memaparkan blog ini.</div>
     </noscript>
 
-    <script src="/hero-particles.js" defer></script>
-    <script src="/game.js" defer></script>
-    <script src="/app.js" defer></script>
+    <script src="hero-particles.js" defer></script>
+    <script src="game.js" defer></script>
+    <script src="app.js" defer></script>
     <script>
       (function () {
         const QUIZ_MASTER = [

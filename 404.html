@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ms">
+  <head>
+    <meta charset="utf-8" />
+    <title>TaHu Arkib USJ 7</title>
+    <script>
+      try {
+        var p = window.location.pathname;
+        var i = p.indexOf("/public/");
+        var tail = i >= 0 ? p.slice(i + 8) : p.split("/").slice(2).join("/");
+        var base = i >= 0 ? p.slice(0, i + 8) : "/" + p.split("/")[1] + "/public/";
+        sessionStorage.setItem("spa-r", tail + window.location.search + window.location.hash);
+        window.location.replace(base + "index.html");
+      } catch (e) {
+        window.location.replace("./public/");
+      }
+    </script>
+  </head>
+  <body>
+    <p><a href="./public/">Buka TaHu Arkib USJ 7</a></p>
+  </body>
+</html>

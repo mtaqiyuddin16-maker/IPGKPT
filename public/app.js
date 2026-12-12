@@ -4,7 +4,10 @@
   const API = "/api/content";
   const EDITOR_KEY = "spm:editorName";
 
-  const PATH = window.location.pathname.replace(/\/+$/, "") || "/";
+  const RAW_PATH = window.location.pathname;
+  const PUBLIC_IDX = RAW_PATH.indexOf("/public/");
+  const SITE_PREFIX = PUBLIC_IDX >= 0 ? RAW_PATH.slice(0, PUBLIC_IDX + 7) : "";
+  const PATH = (PUBLIC_IDX >= 0 ? RAW_PATH.slice(PUBLIC_IDX + 7) : RAW_PATH).replace(/\/+$/, "") || "/";
   const WEEK_MATCH = PATH.match(
     /^\/kursus\/(pedagogi-sekolah-rendah|pengajian-pendidikan-inklusif|kurikulum-sekolah-rendah)\/minggu-(\d{1,2})$/
   );
@@ -2368,13 +2371,47 @@
   /* Muat & segar semula                                               */
   /* ---------------------------------------------------------------- */
 
+  function prefixContentUrls(value) {
+    if (!SITE_PREFIX) return value;
+    if (typeof value === "string") {
+      return value.startsWith("/images/") || value.startsWith("/docs/") || value.startsWith("/data/")
+        ? SITE_PREFIX + value
+        : value;
+    }
+    if (Array.isArray(value)) return value.map(prefixContentUrls);
+    if (value && typeof value === "object") {
+      Object.keys(value).forEach((k) => {
+        value[k] = prefixContentUrls(value[k]);
+      });
+      return value;
+    }
+    return value;
+  }
+
   async function loadContent() {
-    const response = await fetch(`${API}?t=${Date.now()}`, {
-      cache: "no-store",
-      headers: { Accept: "application/json" },
-    });
-    if (!response.ok) throw new Error(`pelayan membalas ${response.status}`);
-    return response.json();
+    try {
+      const response = await fetch(`${API}?t=${Date.now()}`, {
+        cache: "no-store",
+        headers: { Accept: "application/json" },
+      });
+      if (response.ok) return prefixContentUrls(await response.json());
+    } catch {
+      // API tiada (contohnya GitHub Pages) — guna snapshot statik di bawah
+    }
+    const candidates = [`${SITE_PREFIX}/data/content.json`, "data/content.json"];
+    const firstSeg = window.location.pathname.split("/").filter(Boolean)[0];
+    if (firstSeg && window.location.hostname.endsWith("github.io")) {
+      candidates.push(`/${firstSeg}/data/content.json`);
+    }
+    for (const url of [...new Set(candidates)]) {
+      try {
+        const res = await fetch(url, { cache: "no-store", headers: { Accept: "application/json" } });
+        if (res.ok) return prefixContentUrls(await res.json());
+      } catch {
+        // cuba URL seterusnya
+      }
+    }
+    throw new Error("Gagal memuatkan kandungan daripada pelayan dan snapshot statik.");
   }
 
   async function refreshSilently() {
@@ -2420,8 +2457,41 @@
     window.setInterval(tick, 1000);
   }
 
+  function startLinkPrefixer() {
+    if (!SITE_PREFIX) return;
+    const fixEl = (node) => {
+      if (!node || node.nodeType !== 1 || typeof node.getAttribute !== "function") return;
+      ["href", "src"].forEach((attr) => {
+        const v = node.getAttribute(attr);
+        if (v && v.startsWith("/") && !v.startsWith("//") && !v.startsWith(`${SITE_PREFIX}/`)) {
+          node.setAttribute(attr, SITE_PREFIX + v);
+        }
+      });
+    };
+    const sweep = (rootNode) => {
+      if (!rootNode) return;
+      fixEl(rootNode);
+      if (rootNode.querySelectorAll) {
+        rootNode.querySelectorAll('[href^="/"], [src^="/"]').forEach(fixEl);
+      }
+    };
+    sweep(document);
+    new MutationObserver((mutations) => {
+      mutations.forEach((m) => {
+        if (m.type === "attributes") fixEl(m.target);
+        m.addedNodes.forEach((n) => sweep(n));
+      });
+    }).observe(document.documentElement, {
+      childList: true,
+      subtree: true,
+      attributes: true,
+      attributeFilter: ["href", "src"],
+    });
+  }
+
   function bindEvents() {
     startChatClock();
+    startLinkPrefixer();
     if (els.chatToggle && els.chatPanel) {
       els.chatToggle.addEventListener("click", () => {
         const open = els.chatPanel.hidden;
@@ -2488,7 +2558,7 @@
           updateLoginUI();
           const ret = new URLSearchParams(window.location.search).get("return") || "/";
           window.location.href =
-            ret.startsWith("/") && !ret.startsWith("//") ? ret : "/";
+            ret.startsWith("/") && !ret.startsWith("//") ? (ret === "/" ? `${SITE_PREFIX}/` : ret) : `${SITE_PREFIX}/`;
         } catch {
           showError("Tidak dapat menghubungi pelayan. Cuba lagi.");
         }
@@ -2699,7 +2769,7 @@
   function requireLogin() {
     if (state.loggedIn) return true;
     const ret = encodeURIComponent(window.location.pathname + window.location.hash);
-    window.location.href = `/log-in?return=${ret}`;
+    window.location.href = `${SITE_PREFIX}/log-in?return=${ret}`;
     return false;
   }
 

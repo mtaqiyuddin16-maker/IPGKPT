@@ -4277,7 +4277,7 @@ p,
   content: "";
   position: absolute;
   inset: 0;
-  background-image: url("/images/jata-negara.svg");
+  background-image: url("images/jata-negara.svg");
   background-repeat: no-repeat;
   background-position: center;
   background-size: auto 88%;
