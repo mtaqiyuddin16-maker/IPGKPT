@@ -4623,29 +4623,6 @@ body.editing .chat-widget {
   color: var(--green);
 }
 
-.chat-chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 7px;
-  padding: 0 16px 12px;
-}
-
-.chat-chip {
-  padding: 7px 11px;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  background: transparent;
-  color: var(--green);
-  font-size: 12px;
-  font-weight: 600;
-  cursor: pointer;
-}
-
-.chat-chip:hover {
-  border-color: var(--gold);
-  background: rgba(195, 155, 79, 0.12);
-}
-
 .chat-form {
   display: flex;
   gap: 8px;

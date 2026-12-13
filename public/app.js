@@ -2685,10 +2685,6 @@
         answerChatQuery(query);
       });
     }
-    document.querySelectorAll(".chat-chip").forEach((chip) => {
-      chip.addEventListener("click", () => answerChatQuery(chip.dataset.query || ""));
-    });
-
     if (els.diaryForm) els.diaryForm.addEventListener("submit", submitDiaryEntry);
 
     els.editBtn.addEventListener("click", enterEdit);
