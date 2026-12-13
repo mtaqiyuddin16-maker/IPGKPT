@@ -63,6 +63,24 @@ if (!AUTH_PASSWORD) {
   AUTH_PASSWORD = crypto.randomBytes(9).toString("base64url");
   console.warn(`\n*** Kata laluan sementara log masuk blog (simpan sekarang): ${AUTH_PASSWORD}\n`);
 }
+const AI_SYSTEM_PROMPT =
+  "Anda ialah TaHu CHATBOT, pembantu AI untuk blog TaHu Arkib USJ 7 (arkib pendidikan Malaysia: Sejarah, Pedagogi, Pendidikan Inklusif, Kurikulum, Takwim, diari dan permainan Space Shooter). " +
+  "Jawab dalam Bahasa Melayu yang mesra dan jelas berdasarkan konteks blog yang diberikan dalam mesej pengguna. " +
+  "Jika maklumat tiada dalam konteks, nyatakan dengan jujur dan cadangkan topik berkaitan dalam blog. Jangan mereka fakta baharu. " +
+  "Gunakan senarai ringkas jika sesuai dan elakkan jawapan yang terlalu panjang.";
+const aiAttempts = new Map();
+function aiRateLimited(req) {
+  const now = Date.now();
+  const key = (req.socket && req.socket.remoteAddress) || "unknown";
+  const rec = aiAttempts.get(key) || { count: 0, windowStart: now };
+  if (now - rec.windowStart > 60000) {
+    rec.count = 0;
+    rec.windowStart = now;
+  }
+  rec.count += 1;
+  aiAttempts.set(key, rec);
+  return rec.count > 20;
+}
 const SESSION_SECRET = crypto.randomBytes(32).toString("hex");
 const SESSION_COOKIE = "tahu_session";
 
@@ -564,6 +582,60 @@ const server = http.createServer(async (req, res) => {
         `${SESSION_COOKIE}=; HttpOnly; Path=/; SameSite=Lax; Max-Age=0`
       );
       sendJSON(res, 200, { ok: true });
+      return;
+    }
+
+    if (pathname === "/api/ai-chat") {
+      if (req.method !== "POST") {
+        sendJSON(res, 405, { error: "Kaedah tidak dibenarkan." });
+        return;
+      }
+      const apiKey = process.env.NVIDIA_API_KEY || "";
+      if (!apiKey) {
+        sendJSON(res, 503, { error: "AI belum dikonfigurasi." });
+        return;
+      }
+      if (aiRateLimited(req)) {
+        sendJSON(res, 429, { error: "Terlalu banyak permintaan AI. Cuba lagi sebentar lagi." });
+        return;
+      }
+      const body = await readRequestBody(req);
+      const messages = [{ role: "system", content: AI_SYSTEM_PROMPT }];
+      const rawMessages = Array.isArray(body.messages) ? body.messages.slice(-10) : [];
+      rawMessages.forEach((m) => {
+        if (m && (m.role === "user" || m.role === "assistant") && typeof m.content === "string" && m.content.trim()) {
+          messages.push({ role: m.role, content: m.content.slice(0, 2000) });
+        }
+      });
+      if (messages.length < 2) {
+        sendJSON(res, 400, { error: "Tiada mesej pengguna." });
+        return;
+      }
+      try {
+        const upstream = await fetch("https://integrate.api.nvidia.com/v1/chat/completions", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Authorization: `Bearer ${apiKey}` },
+          body: JSON.stringify({
+            model: process.env.NVIDIA_MODEL || "nvidia/nemotron-3-nano-30b-a3b",
+            messages,
+            max_tokens: 800,
+            temperature: 0.7,
+          }),
+          signal: AbortSignal.timeout(45000),
+        });
+        const data = await upstream.json().catch(() => ({}));
+        const answerText =
+          data && data.choices && data.choices[0] && data.choices[0].message
+            ? String(data.choices[0].message.content || "").trim()
+            : "";
+        if (!upstream.ok || !answerText) {
+          sendJSON(res, 502, { error: "AI tidak tersedia sekarang." });
+          return;
+        }
+        sendJSON(res, 200, { ok: true, text: answerText });
+      } catch {
+        sendJSON(res, 502, { error: "AI tidak tersedia sekarang." });
+      }
       return;
     }
 

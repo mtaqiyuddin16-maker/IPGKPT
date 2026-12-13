@@ -1236,15 +1236,125 @@
     );
   }
 
-  function answerChatQuery(query) {
+  function rankChatResults(query) {
+    const content = currentContent();
+    const nq = normText(query);
+    const stop = new Set(["yang", "dan", "di", "ke", "dari", "untuk", "adalah", "itu", "ini", "dalam", "pada", "dengan", "atau", "juga", "ada", "apa", "saya", "nak", "mahu", "tolong", "cari", "maklumat", "tentang", "blog", "tanya", "tunjuk"]);
+    const tokens = nq
+      .split(/[^a-z0-9]+/)
+      .filter((t) => (t.length > 1 || /^\d$/.test(t)) && !stop.has(t));
+    const items = buildChatIndex(content)
+      .map((item) => {
+        const titleN = normText(item.title);
+        const bodyN = normText(item.body);
+        const catN = normText(item.category);
+        let score = 0;
+        tokens.forEach((token) => {
+          if (titleN.includes(token)) score += 6;
+          if (/^\d$/.test(token) && titleN.startsWith(`minggu ${token}:`)) score += 12;
+          if (catN.includes(token)) score += 2;
+          if (bodyN.includes(token)) score += 1;
+        });
+        const phrase = nq.trim();
+        if (phrase.length > 3) {
+          if (titleN.includes(phrase)) score += 10;
+          else if (bodyN.includes(phrase)) score += 4;
+        }
+        return { item, score };
+      })
+      .filter((entry) => entry.score > 0)
+      .sort((a, b) => b.score - a.score)
+      .slice(0, 5);
+    return { items, tokens };
+  }
+
+  async function askAi(query) {
+    const ranked = rankChatResults(query);
+    const contextText = ranked.items
+      .map(({ item }) => `- ${item.title} (${item.category || "Blog"}): ${chatSnippet(item, ranked.tokens)}`)
+      .join("\n");
+    const messages = [
+      {
+        role: "user",
+        content: contextText ? `Soalan: ${query}\n\nMaklumat berkaitan dalam blog:\n${contextText}` : query,
+      },
+    ];
+    const controller = new AbortController();
+    const timer = window.setTimeout(() => controller.abort(), 30000);
+    let raceTimer = 0;
+    try {
+      let data = null;
+      if (GAS_MODE) {
+        const timeoutP = new Promise((_, reject) => {
+          raceTimer = window.setTimeout(() => reject(new Error("timeout")), 30000);
+        });
+        timeoutP.catch(() => {});
+        data = await Promise.race([gasPost({ action: "ai", messages }), timeoutP]);
+      } else {
+        const res = await fetch("/api/ai-chat", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify({ messages }),
+          signal: controller.signal,
+        });
+        data = await res.json().catch(() => null);
+        if (!res.ok) return "";
+      }
+      if (data && typeof data.text === "string" && data.text.trim()) return data.text.trim();
+      return "";
+    } catch {
+      return "";
+    } finally {
+      window.clearTimeout(timer);
+      if (raceTimer) window.clearTimeout(raceTimer);
+    }
+  }
+
+  async function answerChatQuery(query) {
     if (!els.chatMessages) return;
     const userWrap = el("div", { class: "chat-msg user" }, el("p", { text: query }));
     els.chatMessages.append(userWrap);
 
-    const botWrap = el("div", { class: "chat-msg bot" });
-    els.chatMessages.append(botWrap);
     const nq = normText(query);
     const content = currentContent();
+
+    const isSpecialQuery =
+      /^(hi|hello|hai|halo|hei|assalamualaikum|salam)\b/.test(nq.trim()) ||
+      nq.includes("log in") ||
+      nq.includes("login") ||
+      nq.includes("log masuk") ||
+      nq.includes("kata laluan") ||
+      nq.includes("password") ||
+      (nq.includes("kursus") &&
+        (nq.includes("senarai") || nq.includes("apa") || nq.includes("semua") || nq.includes("yang ada")));
+
+    if (!isSpecialQuery) {
+      const typing = el("div", { class: "chat-msg bot" }, el("p", { text: "TaHu AI (NVIDIA Nemotron) sedang berfikir…" }));
+      els.chatMessages.append(typing);
+      els.chatMessages.scrollTop = els.chatMessages.scrollHeight;
+      try {
+        const aiText = await askAi(query);
+        typing.remove();
+        if (aiText) {
+          const aiWrap = el("div", { class: "chat-msg bot" });
+          aiWrap.append(el("p", { class: "chat-ai-label", text: "TaHu AI · NVIDIA Nemotron" }));
+          aiText.split(/\n{2,}/).forEach((para) => {
+            const t = para.trim();
+            if (t) aiWrap.append(el("p", { text: t }));
+          });
+          const ranked = rankChatResults(query);
+          ranked.items.forEach(({ item }) => aiWrap.append(chatResultNode(item, ranked.tokens)));
+          els.chatMessages.append(aiWrap);
+          els.chatMessages.scrollTop = els.chatMessages.scrollHeight;
+          return;
+        }
+      } catch {
+        typing.remove();
+      }
+    }
+
+    const botWrap = el("div", { class: "chat-msg bot" });
+    els.chatMessages.append(botWrap);
 
     if (/^(hi|hello|hai|halo|hei|assalamualaikum|salam)\b/.test(nq.trim())) {
       botWrap.append(
@@ -1254,35 +1364,12 @@
       botWrap.append(el("p", { text: "Untuk menyunting blog ini, anda perlu log masuk dahulu melalui menu Log In. Pembacaan kekal terbuka kepada semua orang." }));
       botWrap.append(chatResultNode({ title: "Halaman Log In", body: "Masukkan username dan kata laluan yang betul untuk mengemas kini blog ini.", href: "/log-in", category: "Akses penyunting" }, []));
     } else if (nq.includes("kursus") && (nq.includes("senarai") || nq.includes("apa") || nq.includes("semua") || nq.includes("yang ada"))) {
-      botWrap.append(el("p", { text: "Blog ini mempunyai enam kursus — tiga terbuka dan tiga lagi akan datang:" }));
+      botWrap.append(el("p", { text: "Blog ini mempunyai enam kursus — empat terbuka dan dua lagi akan datang:" }));
       buildChatIndex(content).slice(0, 6).forEach((item) => botWrap.append(chatResultNode(item, [])));
     } else {
-      const stop = new Set(["yang", "dan", "di", "ke", "dari", "untuk", "adalah", "itu", "ini", "dalam", "pada", "dengan", "atau", "juga", "ada", "apa", "saya", "nak", "mahu", "tolong", "cari", "maklumat", "tentang", "blog", "tanya", "tunjuk"]);
-      const tokens = nq
-        .split(/[^a-z0-9]+/)
-        .filter((t) => (t.length > 1 || /^\d$/.test(t)) && !stop.has(t));
-      const scored = buildChatIndex(content)
-        .map((item) => {
-          const titleN = normText(item.title);
-          const bodyN = normText(item.body);
-          const catN = normText(item.category);
-          let score = 0;
-          tokens.forEach((token) => {
-            if (titleN.includes(token)) score += 6;
-            if (/^\d$/.test(token) && titleN.startsWith(`minggu ${token}:`)) score += 12;
-            if (catN.includes(token)) score += 2;
-            if (bodyN.includes(token)) score += 1;
-          });
-          const phrase = nq.trim();
-          if (phrase.length > 3) {
-            if (titleN.includes(phrase)) score += 10;
-            else if (bodyN.includes(phrase)) score += 4;
-          }
-          return { item, score };
-        })
-        .filter((entry) => entry.score > 0)
-        .sort((a, b) => b.score - a.score)
-        .slice(0, 5);
+      const ranked = rankChatResults(query);
+      const tokens = ranked.tokens;
+      const scored = ranked.items;
 
       if (!scored.length) {
         botWrap.append(

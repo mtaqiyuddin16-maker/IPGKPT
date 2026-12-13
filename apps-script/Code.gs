@@ -30,6 +30,12 @@
 
 var DATA_FILE_NAME = "tahu-arkib-content.json";
 
+var AI_SYSTEM_PROMPT_ =
+  "Anda ialah TaHu CHATBOT, pembantu AI untuk blog TaHu Arkib USJ 7 (arkib pendidikan Malaysia: Sejarah, Pedagogi, Pendidikan Inklusif, Kurikulum, Takwim, diari dan permainan Space Shooter). " +
+  "Jawab dalam Bahasa Melayu yang mesra dan jelas berdasarkan konteks blog yang diberikan dalam mesej pengguna. " +
+  "Jika maklumat tiada dalam konteks, nyatakan dengan jujur dan cadangkan topik berkaitan dalam blog. Jangan mereka fakta baharu. " +
+  "Gunakan senarai ringkas jika sesuai dan elakkan jawapan yang terlalu panjang.";
+
 function props_() {
   return PropertiesService.getScriptProperties();
 }
@@ -155,6 +161,42 @@ function doPost(e) {
       }
       var saved = writeContent_(data.content || {});
       return jsonOutput_({ ok: true, content: saved });
+    }
+    if (action === "ai") {
+      var apiKey = props_().getProperty("NVIDIA_API_KEY");
+      if (!apiKey) return jsonOutput_({ ok: false, error: "ai_not_configured" });
+      var model = props_().getProperty("NVIDIA_MODEL") || "nvidia/nemotron-3-nano-30b-a3b";
+      var msgs = [{ role: "system", content: AI_SYSTEM_PROMPT_ }];
+      var incoming = (data.messages || []).slice(-10);
+      for (var i = 0; i < incoming.length; i++) {
+        var m = incoming[i];
+        if (m && (m.role === "user" || m.role === "assistant") && m.content) {
+          msgs.push({ role: m.role, content: String(m.content).slice(0, 2000) });
+        }
+      }
+      if (msgs.length < 2) return jsonOutput_({ ok: false, error: "no_user_message" });
+      var resp = UrlFetchApp.fetch("https://integrate.api.nvidia.com/v1/chat/completions", {
+        method: "post",
+        contentType: "application/json",
+        headers: { Authorization: "Bearer " + apiKey },
+        payload: JSON.stringify({ model: model, messages: msgs, max_tokens: 800, temperature: 0.7 }),
+        muteHttpExceptions: true,
+      });
+      var code = resp.getResponseCode();
+      var parsed = {};
+      try {
+        parsed = JSON.parse(resp.getContentText() || "{}");
+      } catch (e) {
+        parsed = {};
+      }
+      var answerText = "";
+      if (parsed && parsed.choices && parsed.choices[0] && parsed.choices[0].message) {
+        answerText = String(parsed.choices[0].message.content || "").trim();
+      }
+      if (code < 200 || code >= 300 || !answerText) {
+        return jsonOutput_({ ok: false, error: "ai_unavailable" });
+      }
+      return jsonOutput_({ ok: true, text: answerText });
     }
     if (action === "content") {
       return jsonOutput_(readContent_());
