@@ -1741,10 +1741,14 @@
         );
       }
 
-      const media = mediaFigure(article, `articles.${index}`, {
-        className: "post-media",
-        editable: false,
-      });
+      // Kad Topik Pedagogi tidak memaparkan gambar (teks sahaja)
+      const media =
+        course === "pedagogi"
+          ? null
+          : mediaFigure(article, `articles.${index}`, {
+              className: "post-media",
+              editable: false,
+            });
 
       card.append(top);
       if (media) card.append(media);
