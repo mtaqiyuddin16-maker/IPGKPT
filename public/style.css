@@ -4623,44 +4623,6 @@ body.editing .chat-widget {
   color: var(--green);
 }
 
-.chat-result {
-  display: block;
-  margin-top: 8px;
-  padding: 10px 12px;
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  background: #fffdf8;
-  color: var(--ink);
-  text-decoration: none;
-}
-
-.chat-result:hover {
-  border-color: rgba(195, 155, 79, 0.65);
-}
-
-.chat-result strong {
-  display: block;
-  margin-bottom: 3px;
-  font-family: var(--serif);
-  font-size: 14px;
-  line-height: 1.3;
-}
-
-.chat-result small {
-  display: block;
-  color: var(--muted);
-  font-size: 11.5px;
-  line-height: 1.55;
-}
-
-.chat-result .chat-link-label {
-  display: block;
-  margin-top: 5px;
-  color: var(--green);
-  font-size: 11px;
-  font-weight: 700;
-}
-
 .chat-chips {
   display: flex;
   flex-wrap: wrap;

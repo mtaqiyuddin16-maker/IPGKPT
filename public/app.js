@@ -1226,16 +1226,6 @@
     return (start > 0 ? "…" : "") + body.slice(start, end) + (end < body.length ? "…" : "");
   }
 
-  function chatResultNode(item, tokens) {
-    return el(
-      "a",
-      { class: "chat-result", href: item.href },
-      el("strong", { text: item.title }),
-      el("small", { text: chatSnippet(item, tokens || []) }),
-      el("span", { class: "chat-link-label", text: `${item.category || "Blog"} · Buka pautan` })
-    );
-  }
-
   function rankChatResults(query) {
     const content = currentContent();
     const nq = normText(query);
@@ -1367,13 +1357,15 @@
       );
     } else if (nq.includes("log in") || nq.includes("login") || nq.includes("log masuk") || nq.includes("kata laluan") || nq.includes("password")) {
       botWrap.append(el("p", { text: "Untuk menyunting blog ini, anda perlu log masuk dahulu melalui menu Log In. Pembacaan kekal terbuka kepada semua orang." }));
-      botWrap.append(chatResultNode({ title: "Halaman Log In", body: "Masukkan username dan kata laluan yang betul untuk mengemas kini blog ini.", href: "/log-in", category: "Akses penyunting" }, []));
     } else if (nq.includes("kursus") && (nq.includes("senarai") || nq.includes("apa") || nq.includes("semua") || nq.includes("yang ada"))) {
       botWrap.append(el("p", { text: "Blog ini mempunyai enam kursus — empat terbuka dan dua lagi akan datang:" }));
-      buildChatIndex(content).slice(0, 6).forEach((item) => botWrap.append(chatResultNode(item, [])));
+      botWrap.append(
+        el("p", {
+          text: "Sejarah Pendidikan di Malaysia, Pedagogi Sekolah Rendah, Pengajian Pendidikan Inklusif, Kurikulum Sekolah Rendah, Psikologi Pendidikan (akan datang) dan Pengurusan Kokurikulum (akan datang).",
+        })
+      );
     } else {
       const ranked = rankChatResults(query);
-      const tokens = ranked.tokens;
       const scored = ranked.items;
 
       if (!scored.length) {
@@ -1381,8 +1373,10 @@
           el("p", { text: "Maaf, saya tidak menjumpai maklumat yang sepadan dengan soalan itu dalam blog ini. Cuba gunakan kata kunci yang lebih khusus — contohnya nama kursus, tajuk minggu, nama peristiwa Takwim, atau kod kursus (EDUP7013, PSRP7023, PKUK7043, EDUP7023, PSRK7013, MPU7011)." })
         );
       } else {
-        botWrap.append(el("p", { text: `Saya jumpa ${scored.length} hasil berkaitan:` }));
-        scored.forEach(({ item }) => botWrap.append(chatResultNode(item, tokens)));
+        botWrap.append(el("p", { text: `Saya jumpa ${scored.length} hasil berkaitan (carian tempatan):` }));
+        scored.forEach(({ item }) => {
+          botWrap.append(el("p", { text: `${item.category ? `${item.category} — ` : ""}${item.title}` }));
+        });
       }
     }
 
