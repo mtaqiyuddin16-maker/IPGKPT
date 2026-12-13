@@ -29,7 +29,8 @@ const MAX_HISTORY_FILES = 40;
 // Baca .env (jika ada) ke process.env — nilai sedia ada dalam persekitaran
 // tidak ditimpa. Fail .env dilindungi .gitignore, jadi token/kata laluan
 // tidak pernah masuk ke GitHub.
-function loadEnvFile() {
+function loadEnvFile(forceKeys) {
+  const force = new Set(forceKeys || []);
   try {
     const raw = fsSync.readFileSync(path.join(ROOT, ".env"), "utf8");
     raw.split(/\r?\n/).forEach((line) => {
@@ -45,7 +46,7 @@ function loadEnvFile() {
       ) {
         value = value.slice(1, -1);
       }
-      if (!(key in process.env)) process.env[key] = value;
+      if (force.has(key) || !(key in process.env) || !process.env[key]) process.env[key] = value;
     });
   } catch {
     // .env tiada — bergantung pada persekitaran / kata laluan sementara di bawah
@@ -64,10 +65,9 @@ if (!AUTH_PASSWORD) {
   console.warn(`\n*** Kata laluan sementara log masuk blog (simpan sekarang): ${AUTH_PASSWORD}\n`);
 }
 const AI_SYSTEM_PROMPT =
-  "Anda ialah TaHu CHATBOT, pembantu AI untuk blog TaHu Arkib USJ 7 (arkib pendidikan Malaysia: Sejarah, Pedagogi, Pendidikan Inklusif, Kurikulum, Takwim, diari dan permainan Space Shooter). " +
-  "Jawab dalam Bahasa Melayu yang mesra dan jelas berdasarkan konteks blog yang diberikan dalam mesej pengguna. " +
-  "Jika maklumat tiada dalam konteks, nyatakan dengan jujur dan cadangkan topik berkaitan dalam blog. Jangan mereka fakta baharu. " +
-  "Gunakan senarai ringkas jika sesuai dan elakkan jawapan yang terlalu panjang.";
+  "Anda ialah TaHu CHATBOT, pembantu AI untuk blog TaHu Arkib USJ 7. Anda boleh menjawab SOALAN UMUM tentang apa sahaja — termasuk sejarah, sains, matematik, bahasa, kerja sekolah, kehidupan seharian dan topik lain — menggunakan pengetahuan am anda, dalam Bahasa Melayu yang mesra dan jelas. " +
+  "Apabila soalan berkaitan kandungan blog ini dan konteks blog diberikan dalam mesej pengguna, gunakan konteks itu dan cadangkan halaman berkaitan dalam blog. Jika konteks yang diberikan tidak relevan dengan soalan, abaikan konteks itu dan jawab soalan secara umum. " +
+  "Anda juga boleh membantu mencari maklumat dalam blog ini (kursus, minggu pembelajaran, artikel sejarah dan Takwim). Jangan mereka fakta dengan yakin jika tidak pasti; nyatakan batas pengetahuan anda. Gunakan senarai ringkas jika sesuai dan elakkan jawapan yang terlalu panjang. Jawab SEPENUHNYA dalam Bahasa Melayu tulen tanpa mencampur frasa Bahasa Inggeris.";
 const aiAttempts = new Map();
 function aiRateLimited(req) {
   const now = Date.now();
@@ -590,6 +590,9 @@ const server = http.createServer(async (req, res) => {
         sendJSON(res, 405, { error: "Kaedah tidak dibenarkan." });
         return;
       }
+      // Baca semula kunci/model dari .env setiap permintaan supaya kunci
+      // baharu berfungsi tanpa perlu mulakan semula pelayan.
+      loadEnvFile(["NVIDIA_API_KEY", "NVIDIA_MODEL"]);
       const apiKey = process.env.NVIDIA_API_KEY || "";
       if (!apiKey) {
         sendJSON(res, 503, { error: "AI belum dikonfigurasi." });
@@ -611,31 +614,40 @@ const server = http.createServer(async (req, res) => {
         sendJSON(res, 400, { error: "Tiada mesej pengguna." });
         return;
       }
-      try {
-        const upstream = await fetch("https://integrate.api.nvidia.com/v1/chat/completions", {
-          method: "POST",
-          headers: { "Content-Type": "application/json", Authorization: `Bearer ${apiKey}` },
-          body: JSON.stringify({
-            model: process.env.NVIDIA_MODEL || "nvidia/nemotron-3-nano-30b-a3b",
-            messages,
-            max_tokens: 800,
-            temperature: 0.7,
-          }),
-          signal: AbortSignal.timeout(45000),
-        });
-        const data = await upstream.json().catch(() => ({}));
-        const answerText =
-          data && data.choices && data.choices[0] && data.choices[0].message
-            ? String(data.choices[0].message.content || "").trim()
-            : "";
-        if (!upstream.ok || !answerText) {
-          sendJSON(res, 502, { error: "AI tidak tersedia sekarang." });
-          return;
+      const primaryModel = process.env.NVIDIA_MODEL || "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning";
+      const models = [...new Set([primaryModel, "nvidia/nemotron-3.5-lightning-30b-a3b"])];
+      let answerText = "";
+      for (const model of models) {
+        try {
+          const upstream = await fetch("https://integrate.api.nvidia.com/v1/chat/completions", {
+            method: "POST",
+            headers: { "Content-Type": "application/json", Authorization: `Bearer ${apiKey}` },
+            body: JSON.stringify({
+              model,
+              messages,
+              max_tokens: 2048,
+              temperature: 0.7,
+            }),
+            signal: AbortSignal.timeout(45000),
+          });
+          const data = await upstream.json().catch(() => ({}));
+          const rawText =
+            data && data.choices && data.choices[0] && data.choices[0].message
+              ? String(data.choices[0].message.content || "").trim()
+              : "";
+          answerText = rawText.replace(/<think>[\s\S]*?<\/think>/gi, "").trim();
+          if (upstream.ok && answerText) break;
+          if (upstream.status !== 404 && upstream.status !== 410) break;
+        } catch {
+          answerText = "";
+          break;
         }
-        sendJSON(res, 200, { ok: true, text: answerText });
-      } catch {
-        sendJSON(res, 502, { error: "AI tidak tersedia sekarang." });
       }
+      if (!answerText) {
+        sendJSON(res, 502, { error: "AI tidak tersedia sekarang." });
+        return;
+      }
+      sendJSON(res, 200, { ok: true, text: answerText });
       return;
     }
 

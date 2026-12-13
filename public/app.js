@@ -1269,14 +1269,20 @@
   }
 
   async function askAi(query) {
-    const ranked = rankChatResults(query);
+    const ranked = (() => {
+      try {
+        return rankChatResults(query);
+      } catch {
+        return { items: [], tokens: [] };
+      }
+    })();
     const contextText = ranked.items
       .map(({ item }) => `- ${item.title} (${item.category || "Blog"}): ${chatSnippet(item, ranked.tokens)}`)
       .join("\n");
     const messages = [
       {
         role: "user",
-        content: contextText ? `Soalan: ${query}\n\nMaklumat berkaitan dalam blog:\n${contextText}` : query,
+        content: contextText ? `Soalan: ${query}\n\nKonteks blog yang mungkin berkaitan (abaikan jika tidak relevan dengan soalan):\n${contextText}` : query,
       },
     ];
     const controller = new AbortController();
@@ -1300,7 +1306,8 @@
         data = await res.json().catch(() => null);
         if (!res.ok) return "";
       }
-      if (data && typeof data.text === "string" && data.text.trim()) return data.text.trim();
+      if (data && typeof data.text === "string" && data.text.trim())
+        return data.text.replace(/<think>[\s\S]*?<\/think>/gi, "").trim();
       return "";
     } catch {
       return "";
