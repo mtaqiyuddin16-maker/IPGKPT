@@ -1349,8 +1349,6 @@
             const t = para.trim();
             if (t) aiWrap.append(el("p", { text: t }));
           });
-          const ranked = rankChatResults(query);
-          ranked.items.forEach(({ item }) => aiWrap.append(chatResultNode(item, ranked.tokens)));
           els.chatMessages.append(aiWrap);
           els.chatMessages.scrollTop = els.chatMessages.scrollHeight;
           return;
