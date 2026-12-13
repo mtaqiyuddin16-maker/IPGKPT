@@ -1,7 +1,7 @@
 "use strict";
 
 /**
- * Pelayan blog "TaHu Arkib USJ 7".
+ * Pelayan blog "TAHU Arkib USJ 7".
  *
  * - Menyajikan laman web daripada folder /public
  * - Menyimpan kandungan dalam /data/content.json
@@ -65,7 +65,7 @@ if (!AUTH_PASSWORD) {
   console.warn(`\n*** Kata laluan sementara log masuk blog (simpan sekarang): ${AUTH_PASSWORD}\n`);
 }
 const AI_SYSTEM_PROMPT =
-  "Anda ialah TaHu CHATBOT, pembantu AI untuk blog TaHu Arkib USJ 7. Anda boleh menjawab SOALAN UMUM tentang apa sahaja — termasuk sejarah, sains, matematik, bahasa, kerja sekolah, kehidupan seharian dan topik lain — menggunakan pengetahuan am anda, dalam Bahasa Melayu yang mesra dan jelas. " +
+  "Anda ialah TaHu CHATBOT, pembantu AI untuk blog TAHU Arkib USJ 7. Anda boleh menjawab SOALAN UMUM tentang apa sahaja — termasuk sejarah, sains, matematik, bahasa, kerja sekolah, kehidupan seharian dan topik lain — menggunakan pengetahuan am anda, dalam Bahasa Melayu yang mesra dan jelas. " +
   "Apabila soalan berkaitan kandungan blog ini dan konteks blog diberikan dalam mesej pengguna, gunakan konteks itu dan cadangkan halaman berkaitan dalam blog. Jika konteks yang diberikan tidak relevan dengan soalan, abaikan konteks itu dan jawab soalan secara umum. " +
   "Anda juga boleh membantu mencari maklumat dalam blog ini (kursus, minggu pembelajaran, artikel sejarah dan Takwim). Jangan mereka fakta dengan yakin jika tidak pasti; nyatakan batas pengetahuan anda. Gunakan senarai ringkas jika sesuai dan elakkan jawapan yang terlalu panjang. Jawab SEPENUHNYA dalam Bahasa Melayu tulen tanpa mencampur frasa Bahasa Inggeris.";
 const aiAttempts = new Map();
@@ -123,7 +123,7 @@ const MIME_TYPES = {
 const EMPTY_CONTENT = {
   meta: {
     kicker: "Arkib komuniti",
-    title: "TaHu Arkib USJ 7",
+    title: "TAHU Arkib USJ 7",
     lead: "Blog komuniti tentang perjalanan pendidikan di Malaysia.",
     yearSpan: "1816 — kini",
     updatedAt: new Date().toISOString(),
@@ -350,7 +350,7 @@ function normalizeContent(input, editor) {
   return {
     meta: {
       kicker: text(meta.kicker, 120) || "Arkib komuniti",
-      title: text(meta.title, 160) || "TaHu Arkib USJ 7",
+      title: text(meta.title, 160) || "TAHU Arkib USJ 7",
       lead: text(meta.lead, 1200),
       yearSpan: text(meta.yearSpan, 60) || "1816 — kini",
       updatedAt: new Date().toISOString(),

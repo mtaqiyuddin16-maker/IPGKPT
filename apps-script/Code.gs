@@ -1,5 +1,5 @@
 /**
- * TaHu Arkib USJ 7 — Backend Google Apps Script
+ * TAHU Arkib USJ 7 — Backend Google Apps Script
  * =============================================
  * Backend untuk laman GitHub Pages: kandungan disimpan dalam fail
  * Google Drive "tahu-arkib-content.json", log masuk disahkan di sini.
@@ -31,7 +31,7 @@
 var DATA_FILE_NAME = "tahu-arkib-content.json";
 
 var AI_SYSTEM_PROMPT_ =
-  "Anda ialah TaHu CHATBOT, pembantu AI untuk blog TaHu Arkib USJ 7. Anda boleh menjawab SOALAN UMUM tentang apa sahaja \u2014 termasuk sejarah, sains, matematik, bahasa, kerja sekolah, kehidupan seharian dan topik lain \u2014 menggunakan pengetahuan am anda, dalam Bahasa Melayu yang mesra dan jelas. " +
+  "Anda ialah TaHu CHATBOT, pembantu AI untuk blog TAHU Arkib USJ 7. Anda boleh menjawab SOALAN UMUM tentang apa sahaja \u2014 termasuk sejarah, sains, matematik, bahasa, kerja sekolah, kehidupan seharian dan topik lain \u2014 menggunakan pengetahuan am anda, dalam Bahasa Melayu yang mesra dan jelas. " +
   "Apabila soalan berkaitan kandungan blog ini dan konteks blog diberikan dalam mesej pengguna, gunakan konteks itu dan cadangkan halaman berkaitan dalam blog. Jika konteks yang diberikan tidak relevan dengan soalan, abaikan konteks itu dan jawab soalan secara umum. " +
   "Anda juga boleh membantu mencari maklumat dalam blog ini (kursus, minggu pembelajaran, artikel sejarah dan Takwim). Jangan mereka fakta dengan yakin jika tidak pasti; nyatakan batas pengetahuan anda. Gunakan senarai ringkas jika sesuai dan elakkan jawapan yang terlalu panjang. Jawab SEPENUHNYA dalam Bahasa Melayu tulen tanpa mencampur frasa Bahasa Inggeris.";
 

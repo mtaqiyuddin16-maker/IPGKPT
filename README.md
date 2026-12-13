@@ -1,4 +1,4 @@
-# TaHu Arkib USJ 7 — Kursus Sejarah, Pedagogi & Inklusif
+# TAHU Arkib USJ 7 — Kursus Sejarah, Pedagogi & Inklusif
 
 Blog pembelajaran yang **boleh dibaca oleh sesiapa yang mempunyai pautan**. Menyunting memerlukan log masuk melalui menu **Log In** (halaman `/log-in`).
 

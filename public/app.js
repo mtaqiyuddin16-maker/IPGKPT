@@ -611,7 +611,7 @@
     if (state.modalId) renderModal();
 
     if (els.footerYear) {
-      els.footerYear.textContent = `© ${new Date().getFullYear()} TaHu Arkib USJ 7`;
+      els.footerYear.textContent = `© ${new Date().getFullYear()} TAHU Arkib USJ 7`;
     }
   }
 
@@ -2990,7 +2990,7 @@
     bindEvents();
     await refreshSession();
     if (els.footerYear) {
-      els.footerYear.textContent = `© ${new Date().getFullYear()} TaHu Arkib USJ 7`;
+      els.footerYear.textContent = `© ${new Date().getFullYear()} TAHU Arkib USJ 7`;
     }
 
     try {
