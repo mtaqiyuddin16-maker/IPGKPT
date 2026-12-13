@@ -227,3 +227,16 @@ function setupPasswordHash() {
   props_().setProperty("AUTH_PASSWORD_SHA256", sha256Hex_(SETUP_PASSWORD));
   props_().deleteProperty("AUTH_PASSWORD");
 }
+
+/**
+ * Uji kebenaran UrlFetchApp (diperlukan untuk panggilan API NVIDIA).
+ * Jalankan sekali dari editor Apps Script -> Run -> testUrlFetch.
+ * Apabila dialog kebenaran muncul, pilih akaun anda -> Advanced ->
+ * "Go to ... (unsafe)" -> Allow. Selepas itu panggilan AI berfungsi.
+ */
+function testUrlFetch() {
+  var r = UrlFetchApp.fetch("https://integrate.api.nvidia.com/v1/models", {
+    muteHttpExceptions: true,
+  });
+  Logger.log("NVIDIA models HTTP: " + r.getResponseCode());
+}
