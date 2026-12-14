@@ -10,7 +10,7 @@
       "courses": {
         "eyebrow": "KURSUS TERBUKA",
         "title": "Pilih kursus anda",
-        "lead": "Enam kursus dalam satu arkib komuniti — empat kursus terbuka dan dua kursus baharu yang akan datang. Setiap kursus boleh dibaca secara bebas, dan sesiapa yang mempunyai pautan boleh menambah atau membetulkan kandungan."
+        "lead": "Enam kursus dalam satu arkib komuniti — lima kursus terbuka dan satu kursus baharu yang akan datang. Setiap kursus boleh dibaca secara bebas, dan sesiapa yang mempunyai pautan boleh menambah atau membetulkan kandungan."
       },
       "cards": {
         "sejarahKicker": "KURSUS TERAS",
@@ -31,9 +31,9 @@
         "inklusifMinggu": "14",
         "inklusifKod": "PKUK7043",
         "inklusifKredit": "3",
-        "psikologiKicker": "KURSUS BAHARU",
+        "psikologiKicker": "KURSUS PSIKOLOGI",
         "psikologiTitle": "Psikologi Pendidikan",
-        "psikologiText": "Kursus berkaitan psikologi pendidikan: memahami perkembangan murid, proses pembelajaran, motivasi, emosi dan sosial, serta bagaimana guru dapat menyokong pembelajaran yang berkesan.",
+        "psikologiText": "Konsep dan teori perkembangan, perbezaan individu, personaliti dan konsep kendiri, teori pembelajaran serta motivasi dalam pembelajaran.",
         "psikologiMinggu": "14",
         "psikologiKod": "EDUP7023",
         "psikologiKredit": "3",
@@ -204,6 +204,35 @@
         "card2Desc": "Sumber khusus kursus ini · Dokumen kurikulum KSSR",
         "card3Title": "Kementerian Pendidikan Malaysia",
         "card3Desc": "Dasar dan hala tuju pendidikan negara"
+      },
+      "psikologiBanner": {
+        "eyebrow": "Kursus 04 · Psikologi",
+        "title": "Psikologi Pendidikan",
+        "lead": "Konsep dan prinsip psikologi pendidikan, pertumbuhan dan perkembangan individu, perbezaan individu, personaliti dan konsep kendiri, teori pembelajaran serta motivasi dalam pembelajaran."
+      },
+      "psikologiPanel": {
+        "eyebrow": "Kursus 04 · Psikologi Pendidikan · EDUP7023",
+        "title": "Di bawah Psikologi: Minggu 1 hingga 14",
+        "lead": "Setiap minggu ialah laman baharu yang berasingan. Pilih minggu untuk membuka laman minggu tersebut — Minggu 1 disertakan dengan PDF borang maklumat kursus (MK).",
+        "docEyebrow": "Dokumen kursus (MK)",
+        "docTitle": "Borang Maklumat Kursus EDUP7023",
+        "docText": "Psikologi Pendidikan (Educational Psychology) · Kod EDUP7023 · Klasifikasi Asas Pendidikan · Nilai kredit 3 · Berkuat kuasa Julai 2026"
+      },
+      "psikologiTopik": {
+        "eyebrow": "Topik kursus",
+        "title": "Terokai psikologi pendidikan",
+        "lead": "Lima topik mengikut kerangka kandungan kursus. Klik mana-mana kad untuk membaca nota penuh."
+      },
+      "psikologiRefs": {
+        "eyebrow": "Untuk dipercayai",
+        "title": "Rujukan psikologi",
+        "lead": "Rujukan asas kursus Psikologi Pendidikan (EDUP7023).",
+        "card1Title": "Berk, L.E. (2022) — Infants, Children and Adolescents",
+        "card1Desc": "Edisi ke-9 · Sage Publications (rujukan utama MK)",
+        "card2Title": "Mohd Hanip (2011) — Perkembangan Kanak-Kanak",
+        "card2Desc": "Apa yang perlu anda ketahui · Dewan Bahasa dan Pustaka",
+        "card3Title": "Kuther, T.L. (2025) — Child and Adolescent Development in Context",
+        "card3Desc": "Edisi ke-2 · Sage Publication (rujukan utama MK)"
       }
     }
   },
@@ -727,6 +756,71 @@
       "title": "Isu, cabaran dan elemen bersepadu kurikulum",
       "excerpt": "Hala tuju RPM 2026–2035, perbandingan kurikulum dan cabaran pelaksanaan membentuk semula kurikulum — dinilai melalui ulasan kritis, penghasilan produk dan peperiksaan akhir.",
       "body": "Rancangan Pendidikan Malaysia (2026–2035) menggariskan hala tuju baharu pendidikan negara, termasuk literasi digital, aplikasi AI secara beretika, inklusiviti dan kelestarian. Perkembangan dan perbandingan kurikulum dalam negara dengan luar negara turut mempengaruhi bagaimana kurikulum sekolah rendah disemak.\n\nCabaran baharu seperti teknologi dan pelaksanaan di sekolah rendah memerlukan guru yang berupaya menganalisis elemen kurikulum bersepadu secara kritis. Elemen kemanusiaan dibina melalui Sejarah, Moral dan Seni Visual; elemen psikomotor melalui Muzik serta Pendidikan Jasmani dan Kesihatan.\n\nDalam kursus Kurikulum Sekolah Rendah, kefahaman ini dinilai secara berterusan melalui Ulasan Kritis (800 patah perkataan) sebanyak 20% dan Penghasilan Produk sebanyak 40%, diikuti Peperiksaan Akhir sebanyak 40%.",
+      "image": "",
+      "imageAlt": "",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": "art-psi-01",
+      "course": "psikologi",
+      "category": "ASAS PSIKOLOGI",
+      "year": "2026",
+      "title": "Apakah psikologi pendidikan?",
+      "excerpt": "Psikologi pendidikan mengkaji bagaimana murid belajar, berkembang dan berbeza antara satu sama lain — supaya guru mengajar berdasarkan bukti, bukan tekaan.",
+      "body": "Psikologi pendidikan ialah cabang psikologi yang mengkaji pembelajaran manusia dalam konteks pendidikan. Ia merangkumi konsep dan tujuan psikologi pendidikan serta implikasinya kepada guru: memahami murid, merancang pengajaran yang sesuai dan menyokong setiap murid termasuk yang berkeperluan khas.\n\nTiga hasil pembelajaran kursus ini bermula dengan menjelaskan konsep psikologi pendidikan, prinsip asas serta faktor-faktor yang mempengaruhi pertumbuhan dan perkembangan individu. Tanpa kefahaman asas ini, strategi pengajaran yang dipilih guru mudah tersasar daripada keperluan sebenar murid.\n\nPsikologi pendidikan juga menjadi jambatan antara teori dan amalan: konsep-konsep seperti perkembangan, perbezaan individu dan motivasi diterjemahkan kepada keputusan harian guru di bilik darjah — cara menerangkan, bertanya soalan, memberi maklum balas dan menilai kemajuan murid.",
+      "image": "",
+      "imageAlt": "",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": "art-psi-02",
+      "course": "psikologi",
+      "category": "PERKEMBANGAN",
+      "year": "2026",
+      "title": "Pertumbuhan, perkembangan dan perbezaan individu",
+      "excerpt": "Murid berkembang dari segi fizikal, kognitif, sosioemosi dan moral pada kadar yang berbeza — guru yang memahami peringkat ini mengajar mengikut tahap murid, bukan semata-mata umur.",
+      "body": "Pertumbuhan ialah perubahan kuantitatif seperti saiz badan, manakala perkembangan ialah perubahan kualitatif dari segi kemahiran dan kefungsian. Kedua-duanya berkembang mengikut prinsip dan kadar tersendiri bagi setiap individu, dipengaruhi faktor genetik dan persekitaran.\n\nTeori-teori perkembangan menerangkandomain fizikal, kognitif, sosioemosi dan moral. Perbezaan individu pula merangkumi kebolehan, bakat, gaya kognitif, gaya pembelajaran dan kecerdasan yang pelbagai — termasuk murid berkeperluan khas yang memerlukan penyesuaian pengajaran.\n\nImplikasinya jelas: pengajaran yang berkesan bermula dengan mengenali tahap dan profil setiap murid, kemudian mempelbagaikan bahan, aktiviti dan sokongan supaya semua murid berpeluang mencapai potensi masing-masing.",
+      "image": "",
+      "imageAlt": "",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": "art-psi-03",
+      "course": "psikologi",
+      "category": "PERSONALITI",
+      "year": "2026",
+      "title": "Personaliti dan konsep kendiri murid",
+      "excerpt": "Personaliti dan konsep kendiri membentuk cara murid belajar dan berinteraksi — guru yang menyedarinya membina keyakinan murid melalui maklum balas yang membina.",
+      "body": "Personaliti ialah pola tingkah laku dan emosi yang konsisten, manakala konsep kendiri ialah gambaran murid tentang dirinya sendiri. Kedua-duanya dibentuk oleh faktor biologi, keluarga, budaya, pengalaman kejayaan dan layanan guru serta rakan.\n\nMurid dengan konsep kendiri positif cenderung lebih berani mencuba dan tidak mudah berputus asa. Sebaliknya, pengalaman kegagalan berulang tanpa sokongan boleh merosakkan keyakinan diri — terutama bagi murid berkeperluan khas.\n\nOleh itu guru memainkan peranan penting: memberi peluang kejayaan berperingkat, pujian yang spesifik atas usaha, dan mengelakkan label negatif. Pengajaran yang mengambil kira personaliti dan konsep kendiri melahirkan murid yang lebih yakin, bermotivasi dan bersedia belajar.",
+      "image": "",
+      "imageAlt": "",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": "art-psi-04",
+      "course": "psikologi",
+      "category": "TEORI PEMBELAJARAN",
+      "year": "2026",
+      "title": "Teori pembelajaran: dari behaviouris ke humanistik",
+      "excerpt": "Daripada peneguhan Skinner kepada pembangunan pengetahuan oleh murid — setiap teori menawarkan lensa berbeza tentang bagaimana pembelajaran berlaku.",
+      "body": "Perspektif behaviouris (Skinner, Pavlov) menekankan rangsangan, tindak balas dan peneguhan. Perspektif kognitif dan konstruktivis (Piaget, Ausubel, Vygotsky) menekankan proses mental, pembelajaran bermakna dan pembinaan pengetahuan melalui pengalaman serta interaksi sosial.\n\nTeori pembelajaran sosial Bandura menambah peranan pemerhatian dan peniruan model, manakala perspektif humanistik (Maslow, Rogers) menekankan keperluan, aktualisasi diri dan iklim kelas yang menyokong.\n\nImplikasi teori-teori pembelajaran ialah guru tidak terikat pada satu kaedah sahaja: latih tubi untuk kemahiran asas, penemuan terbimbing untuk kefahaman, teladan untuk tingkah laku sosial, dan sokongan emosi untuk motivasi — dipilih mengikut matlamat dan keperluan murid.",
+      "image": "",
+      "imageAlt": "",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": "art-psi-05",
+      "course": "psikologi",
+      "category": "MOTIVASI",
+      "year": "2026",
+      "title": "Motivasi dalam pembelajaran",
+      "excerpt": "Motivasi ialah enjin pembelajaran — daripada peneguhan Skinner kepada atribusi Weiner, guru boleh memupuknya melalui matlamat jelas, cabaran sesuai dan maklum balas membina.",
+      "body": "Motivasi ialah dorongan yang menggerakkan murid untuk belajar dan gigih menghadapi cabaran. Perspektif behaviouris melihat motivasi melalui peneguhan Skinner, manakala perspektif kognitivis melalui keperluan pencapaian McClelland dan atribusi Weiner tentang sebab kejayaan atau kegagalan.\n\nMurid yang mengaitkan kejayaan dengan usaha dan strategi cenderung lebih bermotivasi berbanding yang mengaitkannya dengan nasib atau keupayaan semata-mata. Guru boleh memupuk atribusi yang sihat ini melalui maklum balas yang menekankan proses.\n\nSecara praktikal, implikasi motivasi ialah matlamat yang jelas boleh dicapai, tugasan mencabar tetapi menyokong, pengiktirafan usaha dan suasana kelas yang selamat untuk mencuba — termasuk penyesuaian berterusan untuk murid berkeperluan khas.",
       "image": "",
       "imageAlt": "",
       "imageCredit": "",
@@ -1639,6 +1733,246 @@
         {
           "heading": "Kecergasan, kesihatan dan gaya hidup sihat",
           "body": "Kecergasan fizikal dan kesihatan yang baik menyokong pembelajaran keseluruhan murid. Gaya hidup sihat merangkumi dimensi jasmani, emosi, rohani, intelek, sahsiah dan sosial — selaras dengan falsafah pendidikan yang seimbang dan harmonis. Peperiksaan akhir kursus ini menilai penguasaan keseluruhan elemen kemanusiaan dan psikomotor ini."
+        }
+      ]
+    }
+  ],
+  "psikologiWeeks": [
+    {
+      "week": 1,
+      "title": "Psikologi dan Psikologi Pendidikan",
+      "details": "Konsep dan tujuan psikologi pendidikan; implikasi psikologi pendidikan kepada guru. HPK1.",
+      "file": "/docs/mk-edup7023-psikologi-pendidikan.pdf",
+      "fileLabel": "Borang Maklumat Kursus EDUP7023",
+      "explain": [
+        {
+          "heading": "Apa itu psikologi pendidikan?",
+          "body": "Psikologi ialah kajian tentang tingkah laku dan proses mental manusia. Psikologi pendidikan pula mengkhususkan kajian itu kepada pembelajaran: bagaimana murid belajar, berkembang dan berbeza antara satu sama lain. Tujuannya membantu guru memahami murid secara saintifik supaya pengajaran tidak bergantung kepada tekaan atau pengalaman semata-mata, sebaliknya berpandukan bukti tentang cara murid berfikir, merasa dan berkelakuan."
+        },
+        {
+          "heading": "Implikasi kepada guru",
+          "body": "Guru yang memahami psikologi pendidikan dapat menerima murid seadanya, merancang pengajaran mengikut tahap perkembangan dan perbezaan individu, memilih strategi yang sesuai, serta menilai kemajuan murid dengan lebih adil. Pemahaman ini juga membantu guru mengurus bilik darjah, memotivasi murid dan menyokong murid berkeperluan khas secara berhemah dan beretika."
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "title": "Pertumbuhan dan Perkembangan Individu",
+      "details": "Konsep pertumbuhan dan perkembangan; prinsip-prinsip asas pertumbuhan dan perkembangan; faktor-faktor yang mempengaruhi pertumbuhan dan perkembangan individu. HPK1.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Pertumbuhan dan perkembangan",
+          "body": "Pertumbuhan merujuk perubahan dari segi saiz dan kuantitatif seperti tinggi, berat dan organ badan. Perkembangan pula merujuk perubahan kualitatif dari segi kemahiran, pemikiran dan kematangan berfungsi. Kedua-duanya berjalan bersama: murid yang membesar dari segi fizikal juga berkembang dari segi kognitif, bahasa, emosi dan sosial mengikut peringkat umurnya."
+        },
+        {
+          "heading": "Prinsip dan faktor perkembangan",
+          "body": "Antara prinsip asas perkembangan ialah setiap individu adalah unik, perkembangan berlaku mengikut pola dan kadar tersendiri, serta dipengaruhi oleh kematangan dan pengalaman. Faktor-faktor seperti genetik, persekitaran, pemakanan, kesihatan, sosioekonomi dan pendidikan saling berinteraksi membentuk pertumbuhan dan perkembangan seseorang murid — sebab itulah guru tidak seharusnya membandingkan murid secara mutlak antara satu sama lain."
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "title": "Teori dan Peringkat Perkembangan Individu",
+      "details": "Perkembangan fizikal, kognitif, sosioemosi dan moral; implikasi peringkat perkembangan individu terhadap pengajaran dan pembelajaran termasuk individu berkeperluan khas. HPK2.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Domain-domain perkembangan",
+          "body": "Perkembangan merangkumi domain fizikal (motor kasar dan halus), kognitif (berfikir, mengingat dan menyelesaikan masalah), sosioemosi (perasaan, hubungan sosial dan kawalan diri) serta moral (memahami baik dan buruk). Teori-teori perkembangan seperti Piaget (kognitif), Erikson (sosioemosi) dan Kohlberg (moral) menerangkan perubahan-perubahan ini mengikut peringkat umur yang berbeza-beza bagi setiap domain."
+        },
+        {
+          "heading": "Implikasi peringkat perkembangan",
+          "body": "Implikasi utamanya ialah pengajaran mesti sesuai dengan tahap murid: aktiviti deria-motor dan permainan untuk peringkat awal, tugasan konkrit sebelum abstrak, serta peluang bersosial dan berdikari mengikut umur. Bagi murid berkeperluan khas, guru perlu menyesuaikan jangkaan dan sokongan mengikut profil perkembangannya, bukan sekadar umur kronologi semata-mata."
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "title": "Perbezaan Individu dan Pembelajaran",
+      "details": "Aspek-aspek perbezaan individu; kecerdasan. HPK2.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Aspek perbezaan individu",
+          "body": "Setiap murid berbeza dari segi kebolehan, bakat, minat, temperamen, latar belakang dan pengalaman. Perbezaan ini merangkumi aspek fizikal, kognitif, emosi dan sosial. Tiada dua murid yang mempunyai profil pembelajaran yang sama sepenuhnya — sebab itu pengajaran satu saiz untuk semua jarang berkesan, dan guru perlu mempelbagaikan pendekatan, bahan dan sokongan."
+        },
+        {
+          "heading": "Kecerdasan yang pelbagai",
+          "body": "Kecerdasan bukan sekadar skor ujian IQ. Model kecerdasan pelbagai Gardner menekankan kebolehan dalam bidang seperti linguistik, logik-matematik, spatial, muzik, kinestetik, interpersonal, intrapersonal dan semula jadi. Guru yang mengenali kekuatan pelbagai kecerdasan dapat memberi peluang kepada setiap murid menunjukkan bakatnya melalui pelbagai bentuk tugasan dan pentaksiran."
+        }
+      ]
+    },
+    {
+      "week": 5,
+      "title": "Perbezaan Individu dan Pembelajaran",
+      "details": "Gaya kognitif dan gaya pembelajaran; implikasi perbezaan individu terhadap pengajaran dan pembelajaran termasuk individu berkeperluan khas. HPK2.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Gaya kognitif dan gaya pembelajaran",
+          "body": "Gaya kognitif ialah cara seseorang memproses maklumat — contohnya gaya medan-bergantung dan medan-bebas. Gaya pembelajaran pula ialah kecenderungan murid menerima maklumat melalui penglihatan, pendengaran atau pergerakan. Walaupun bukti tentang padanan gaya pembelajaran semata-mata masih dibahaskan, prinsip mempelbagaikan kaedah pengajaran tetap penting supaya setiap murid mendapat pelbagai laluan untuk memahami kandungan yang sama."
+        },
+        {
+          "heading": "Implikasi kepada pengajaran",
+          "body": "Implikasi perbezaan individu ialah keperluan pengajaran terbeza: penyesuaian kandungan, proses, produk dan persekitaran mengikut kesiapsiagaan murid. Bagi murid berkeperluan khas, penyesuaian ini diterjemahkan kepada pelan sokongan, bantuan alat dan strategi khusus supaya mereka dapat menyertai pembelajaran arus perdana seoptimum yang mungkin."
+        }
+      ]
+    },
+    {
+      "week": 6,
+      "title": "Personaliti dan Konsep Kendiri",
+      "details": "Personaliti; konsep kendiri. HPK2.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Apa itu personaliti?",
+          "body": "Personaliti ialah pola tingkah laku, emosi dan pemikiran yang agak konsisten yang membezakan seseorang individu daripada orang lain. Model lima faktor personaliti (.Big Five) menerangkan personaliti dari segi keterbukaan, ketelitian, ekstraversi, keramahan dan kestabilan emosi. Personaliti mempengaruhi cara murid belajar, bergaul dan bertindak balas terhadap cabaran di bilik darjah."
+        },
+        {
+          "heading": "Konsep kendiri",
+          "body": "Konsep kendiri ialah gambaran seseorang tentang dirinya — siapa saya, apa yang saya mampu dan apa nilai saya. Murid yang mempunyai konsep kendiri positif cenderung lebih berani mencuba, tidak mudah berputus asa dan lebih tahan menghadapi kegagalan. Konsep kendiri dibentuk melalui pengalaman kejayaan, maklum balas guru dan rakan, serta perbandingan sosial."
+        }
+      ]
+    },
+    {
+      "week": 7,
+      "title": "Personaliti dan Konsep Kendiri",
+      "details": "Faktor-faktor yang mempengaruhi pembentukan personaliti dan konsep kendiri. HPK2.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Faktor pembentukan personaliti",
+          "body": "Personaliti dibentuk oleh interaksi faktor biologi seperti genetik dan temperamen dengan faktor persekitaran seperti keluarga, budaya, pendidikan dan pengalaman hidup. Tiada satu faktor tunggal yang menentukan — pendekatan biopsikososial melihat personaliti sebagai hasil gabungan semua pengaruh ini sepanjang hayat seseorang."
+        },
+        {
+          "heading": "Faktor pembentukan konsep kendiri",
+          "body": "Konsep kendiri dipengaruhi oleh kejayaan dan kegagalan akademik, layanan ibu bapa dan guru, penerimaan rakan sebaya, penampilan diri serta media sosial. Guru memainkan peranan besar melalui pujian yang spesifik, maklum balas membina dan peluang kejayaan berperingkat yang membolehkan murid membina keyakinan diri yang sihat dan realistik."
+        }
+      ]
+    },
+    {
+      "week": 8,
+      "title": "Personaliti dan Konsep Kendiri",
+      "details": "Implikasi personaliti dan konsep kendiri terhadap pengajaran dan pembelajaran termasuk individu berkeperluan khas. HPK2.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Implikasi terhadap pengajaran",
+          "body": "Pemahaman personaliti membantu guru merancang aktiviti yang seimbang — contohnya menyediakan tugasan individu untuk murid introvert dan kerja berkumpulan untuk murid ekstravert. Guru juga boleh memupuk konsep kendiri positif melalui penetapan matlamat yang boleh dicapai, pengiktirafan usaha dan mengelakkan label negatif terhadap murid."
+        },
+        {
+          "heading": "Implikasi untuk murid berkeperluan khas",
+          "body": "Bagi murid berkeperluan khas, personaliti dan konsep kendiri memerlukan perhatian khusus kerana pengalaman kegagalan berulang boleh menjejaskan keyakinan diri. Pendekatan seperti pengukuhan positif, pilihan aktiviti mengikut minat dan kekuatan, serta sokongan emosi membantu murid ini membina imej kendiri yang positif di samping belajar."
+        }
+      ]
+    },
+    {
+      "week": 9,
+      "title": "Konsep Pengajaran dan Pembelajaran",
+      "details": "Pengertian pengajaran dan pembelajaran; prinsip-prinsip pengajaran dan pembelajaran; proses pembelajaran; implikasi proses pembelajaran terhadap pengajaran dan pembelajaran termasuk individu berkeperluan khas. HPK3.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Pengertian dan prinsip pengajaran dan pembelajaran",
+          "body": "Pengajaran ialah proses membimbing dan memudahkan pembelajaran, manakala pembelajaran ialah perubahan yang agak kekal dalam pengetahuan, kemahiran atau tingkah laku hasil pengalaman. Prinsip pengajaran yang berkesan termasuk bermula dengan pengetahuan sedia ada murid, melibatkan murid secara aktif, memberi maklum balas segera dan menyusun pembelajaran secara beransur-ansur dari mudah kepada kompleks."
+        },
+        {
+          "heading": "Proses pembelajaran dan implikasinya",
+          "body": "Proses pembelajaran melibatkan pemerhatian, ingatan, pemehatian semula dan aplikasi pengetahuan dalam situasi baharu. Implikasinya, guru perlu mereka bentuk aktiviti yang menghubungkan pengetahuan baharu dengan pengalaman sedia ada, memberi peluang berlatih dan membuat kesilapan secara selamat, serta menilai pemahaman secara berterusan — termasuk penyesuaian untuk murid berkeperluan khas."
+        }
+      ]
+    },
+    {
+      "week": 10,
+      "title": "Teori-teori Pembelajaran",
+      "details": "Teori Pembelajaran Behaviouris; Teori Pembelajaran Kognitif dan Konstruktivis. HPK3.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Teori Behaviouris",
+          "body": "Perspektif behaviouris menekankan perubahan tingkah laku yang boleh diperhatikan hasil daripada rangsangan dan tindak balas, peneguhan dan hukuman. Menurut Skinner dan Pavlov, pembelajaran berlaku melalui pengukuhan sesuatu tingkah laku yang diingini. Dalam bilik darjah, prinsip ini diterjemahkan kepada ganjaran usaha, maklum balas segera dan latih tubi yang berstruktur."
+        },
+        {
+          "heading": "Teori Kognitif dan Konstruktivis",
+          "body": "Perspektif kognitif (Piaget, Ausubel) menekankan proses mental seperti ingatan, pemerhatian dan pemahaman bermakna. Konstruktivisme (Vygotsky) pula menekankan murid membina pengetahuan sendiri melalui pengalaman dan interaksi sosial, termasuk sokongan dalam Zon Perkembangan Proksimal. Guru sebagai fasilitator menyediakan scaffolding yang membantu murid melangkah lebih jauh dengan bimbingan."
+        }
+      ]
+    },
+    {
+      "week": 11,
+      "title": "Teori-teori Pembelajaran",
+      "details": "Teori Pembelajaran Sosial; Teori Pembelajaran Humanistik. HPK3.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Teori Pembelajaran Sosial",
+          "body": "Bandura menerangkan pembelajaran melalui pemerhatian dan peniruan model — termasuk proses perhatian, pengekalan, penghasilan dan motivasi. Murid belajar bukan sahaja daripada pengajaran langsung, tetapi juga daripada tingkah laku guru, rakan dan tokoh yang mereka contohi. Sebab itu keteladanan guru adalah sebahagian daripada pengajaran yang sebenar."
+        },
+        {
+          "heading": "Teori Pembelajaran Humanistik",
+          "body": "Perspektif humanistik (Maslow, Rogers) menekankan keperluan manusia, aktualisasi diri dan pembelajaran bermakna berpusatkan murid. Menurut Rogers, pembelajaran yang berkesan berlaku apabila guru mewujudkan iklim kelas yang selamat, menerima dan menghargai murid — supaya murid berani meneroka, membuat kesilapan dan berkembang sebagai individu yang seimbang."
+        }
+      ]
+    },
+    {
+      "week": 12,
+      "title": "Teori-teori Pembelajaran",
+      "details": "Implikasi teori-teori pembelajaran terhadap pengajaran dan pembelajaran. HPK3.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Memilih teori mengikut konteks",
+          "body": "Tiada satu teori pembelajaran yang sempurna untuk semua situasi. Guru yang berpengetahuan psikologi memilih dan menggabungkan prinsip daripada pelbagai teori: latih tubi dan peneguhan untuk kemahiran asas, pembelajaran bermakna dan penemuan untuk kefahaman, pemerhatian model untuk kemahiran sosial, serta sokongan emosi untuk motivasi. Pemilihan ini dibuat berdasarkan matlamat pembelajaran dan keperluan murid pada masa itu."
+        },
+        {
+          "heading": "Implikasi praktikal di bilik darjah",
+          "body": "Secara praktikal, implikasinya termasuk merancang pembelajaran aktif berpusatkan murid, menyediakan scaffolding dan soalan aras tinggi, memberi maklum balas yang membina, serta menilai proses dan hasil. Guru moden bertindak sebagai pereka pengalaman pembelajaran — bukan sekadar penyampai maklumat — dengan mengambil kira teori pembelajaran, perbezaan individu dan keperluan khas murid yang pelbagai."
+        }
+      ]
+    },
+    {
+      "week": 13,
+      "title": "Motivasi dan Pembelajaran",
+      "details": "Perspektif Behavioris — Teori Peneguhan Skinner; Perspektif Kognitivis — Teori Pencapaian McClelland dan Teori Atribusi Weiner. HPK3.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Motivasi dalam perspektif behaviouris",
+          "body": "Menurut Skinner, tingkah laku yang diberikan peneguhan cenderung berulang. Dalam bilik darjah, pengukuhan positif seperti pujian spesifik, ganjaran usaha dan markah yang telus dapat meningkatkan kekerapan tingkah laku belajar yang diingini. Walau bagaimanapun, peneguhan perlu digunakan dengan bijak supaya motivasi intrinsik murid tidak terjejas."
+        },
+        {
+          "heading": "Motivasi dalam perspektif kognitivis",
+          "body": "McClelland menerangkan motivasi pencapaian sebagai dorongan untuk cemerlang dan mengatasi cabaran. Weiner pula menekankan atribusi — penjelasan murid tentang sebab kejayaan atau kegagalan mereka (keupayaan, usaha, kesukaran tugasan atau nasib). Murid yang mengaitkan kejayaan dengan usaha cenderung lebih gigih; guru boleh memupuk atribusi yang sihat melalui maklum balas yang menekankan usaha dan strategi."
+        }
+      ]
+    },
+    {
+      "week": 14,
+      "title": "Motivasi dan Pembelajaran",
+      "details": "Implikasi motivasi dalam pembelajaran terhadap pengajaran dan pembelajaran. HPK3.",
+      "file": "",
+      "fileLabel": "",
+      "explain": [
+        {
+          "heading": "Implikasi motivasi kepada pengajaran",
+          "body": "Guru memotivasikan murid melalui matlamat yang jelas dan boleh dicapai, tugasan yang mencabar tetapi tidak mengecewakan, pilihan aktiviti mengikut minat, serta maklum balas yang segera dan membina. Suasana kelas yang menyokong autonomi dan rasa berjaya membantu membina motivasi intrinsik untuk belajar secara berterusan."
+        },
+        {
+          "heading": "Motivasi murid berkeperluan khas",
+          "body": "Bagi murid berkeperluan khas, motivasi perlu disokong melalui penyesuaian tugasan mengikut keupayaan, kejayaan kecil yang beransur-ansur dibina serta pengiktirafan usaha. Penekanan kepada proses dan kemajuan peribadi — bukan perbandingan dengan rakan — membina keyakinan diri dan kesediaan murid untuk terus belajar sehingga tamat kursus ini."
         }
       ]
     }

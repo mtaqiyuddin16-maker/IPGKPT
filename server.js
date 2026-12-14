@@ -132,6 +132,7 @@ const EMPTY_CONTENT = {
   pedagogiWeeks: [],
   inklusifWeeks: [],
   kurikulumWeeks: [],
+  psikologiWeeks: [],
   takwimEvents: [],
   takwimSubEvents: [],
   diaries: { taqi: [], huzaifa: [] },
@@ -208,6 +209,8 @@ const PAGE_ROUTES = new Set([
   "/kursus/pengajian-pendidikan-inklusif/",
   "/kursus/kurikulum-sekolah-rendah",
   "/kursus/kurikulum-sekolah-rendah/",
+  "/kursus/psikologi-pendidikan",
+  "/kursus/psikologi-pendidikan/",
   "/takwim",
   "/takwim/",
   "/log-in",
@@ -223,7 +226,7 @@ const PAGE_ROUTES = new Set([
 ]);
 
 function courseName(value) {
-  return value === "pedagogi" || value === "kurikulum" ? value : "sejarah";
+  return value === "pedagogi" || value === "kurikulum" || value === "psikologi" ? value : "sejarah";
 }
 
 function imageUrl(value) {
@@ -337,6 +340,7 @@ function normalizeContent(input, editor) {
   const pedagogiWeeks = cleanWeeks(source.pedagogiWeeks);
   const inklusifWeeks = cleanWeeks(source.inklusifWeeks);
   const kurikulumWeeks = cleanWeeks(source.kurikulumWeeks);
+  const psikologiWeeks = cleanWeeks(source.psikologiWeeks);
   const takwimEvents = cleanEvents(source.takwimEvents);
   const takwimSubEvents = cleanEvents(source.takwimSubEvents);
   const diaries = cleanDiaries(source.diaries);
@@ -399,6 +403,7 @@ function normalizeContent(input, editor) {
     pedagogiWeeks,
     inklusifWeeks,
     kurikulumWeeks,
+    psikologiWeeks,
     takwimEvents,
     takwimSubEvents,
     diaries,
@@ -491,7 +496,7 @@ function readRequestBody(req) {
 
 async function serveStatic(req, res, pathname) {
   let relative = pathname;
-  const weekRoute = /^\/kursus\/(pedagogi-sekolah-rendah|pengajian-pendidikan-inklusif|kurikulum-sekolah-rendah)\/minggu-\d{1,2}\/?$/.test(pathname);
+  const weekRoute = /^\/kursus\/(pedagogi-sekolah-rendah|pengajian-pendidikan-inklusif|kurikulum-sekolah-rendah|psikologi-pendidikan)\/minggu-\d{1,2}\/?$/.test(pathname);
   const diaryRoute = /^\/(individu|kumpulan)\/[a-z0-9-]+\/?$/.test(pathname);
   if (relative === "/" || PAGE_ROUTES.has(pathname) || weekRoute || diaryRoute) relative = "/index.html";
 
