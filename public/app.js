@@ -148,6 +148,13 @@
     takwimEventsList: document.getElementById("takwim-events"),
     inklusifWeekMenuList: document.getElementById("inklusif-minggu-list"),
     kurikulumWeekMenuList: document.getElementById("kurikulum-minggu-list"),
+    weekMedia: document.getElementById("week-media"),
+    weekMindmapWrap: document.getElementById("week-mindmap-wrap"),
+    weekMindmap: document.getElementById("week-mindmap"),
+    weekMindmapCaption: document.getElementById("week-mindmap-caption"),
+    weekVideo: document.getElementById("week-video"),
+    weekMediaActions: document.getElementById("week-media-actions"),
+    weekSlidesLink: document.getElementById("week-slides-link"),
     psikologiWeekMenuList: document.getElementById("psikologi-minggu-list"),
     weekBreadcrumb: document.getElementById("week-breadcrumb"),
     weekAll: document.getElementById("week-all"),
@@ -1690,6 +1697,22 @@
       placeholder: "Tulis kandungan minggu ini…",
       multiline: true,
     });
+
+    if (els.weekMedia) {
+      const hasMedia = Boolean(week.mindmap || week.video || week.slides);
+      els.weekMedia.hidden = !hasMedia;
+      if (els.weekMindmapWrap) els.weekMindmapWrap.hidden = !week.mindmap;
+      if (week.mindmap && els.weekMindmap) els.weekMindmap.src = week.mindmap;
+      if (els.weekMindmapCaption) els.weekMindmapCaption.textContent = week.mindmapCaption || "";
+      if (els.weekVideo) {
+        els.weekVideo.hidden = !week.video;
+        if (week.video && els.weekVideo.getAttribute("src") !== week.video) els.weekVideo.src = week.video;
+        if (!week.video) els.weekVideo.removeAttribute("src");
+      }
+      if (els.weekMediaActions) els.weekMediaActions.hidden = !week.slides;
+      if (week.slides && els.weekSlidesLink) els.weekSlidesLink.href = week.slides;
+    }
+
     document.title = `Minggu ${num}: ${week.title || ""} — ${content.meta.title}`;
 
     if (els.weekExplainContent) {

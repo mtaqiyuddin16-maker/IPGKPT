@@ -4,7 +4,7 @@
     "title": "TAHU Arkib USJ 7",
     "lead": "Pendidikan ialah asas pembentukan generasi berilmu, berakhlak dan berwawasan. Guru bukan sekadar penyampai ilmu, malah pembimbing serta inspirasi yang membentuk sahsiah dan masa depan demi kemajuan bangsa dan negara.",
     "yearSpan": "1816 — 2035",
-    "updatedAt": "2026-12-14T12:45:45.255Z",
+    "updatedAt": "2026-12-14T13:13:27.679Z",
     "updatedBy": "IPGKPT",
     "pages": {
       "courses": {
@@ -1741,19 +1741,35 @@
     {
       "week": 1,
       "title": "Psikologi dan Psikologi Pendidikan",
-      "details": "Konsep dan tujuan psikologi pendidikan; implikasi psikologi pendidikan kepada guru. HPK1.",
+      "details": "Konsep dan tujuan psikologi pendidikan; implikasi psikologi pendidikan kepada guru. HPK1. Slaid perkuliahan (PPTX), peta minda dan video pendek disertakan untuk membantu pemahaman.",
       "file": "/docs/mk-edup7023-psikologi-pendidikan.pdf",
       "fileLabel": "Borang Maklumat Kursus EDUP7023",
       "explain": [
         {
-          "heading": "Apa itu psikologi pendidikan?",
-          "body": "Psikologi ialah kajian tentang tingkah laku dan proses mental manusia. Psikologi pendidikan pula mengkhususkan kajian itu kepada pembelajaran: bagaimana murid belajar, berkembang dan berbeza antara satu sama lain. Tujuannya membantu guru memahami murid secara saintifik supaya pengajaran tidak bergantung kepada tekaan atau pengalaman semata-mata, sebaliknya berpandukan bukti tentang cara murid berfikir, merasa dan berkelakuan."
+          "heading": "Mengapa murid dalam kelas yang sama belajar secara berbeza?",
+          "body": "Ada murid cepat memahami konsep, ada yang memerlukan contoh atau latihan tambahan. Pengalaman, pengetahuan awal, motivasi dan konteks murid yang berbeza-beza mempengaruhi pembelajaran mereka. Soalan permulaan yang baik untuk guru ialah: apakah satu faktor yang mungkin mempengaruhi pembelajaran murid itu?"
         },
         {
-          "heading": "Implikasi kepada guru",
-          "body": "Guru yang memahami psikologi pendidikan dapat menerima murid seadanya, merancang pengajaran mengikut tahap perkembangan dan perbezaan individu, memilih strategi yang sesuai, serta menilai kemajuan murid dengan lebih adil. Pemahaman ini juga membantu guru mengurus bilik darjah, memotivasi murid dan menyokong murid berkeperluan khas secara berhemah dan beretika."
+          "heading": "Tingkah laku yang dilihat dan proses mental yang tersembunyi",
+          "body": "Tingkah laku boleh diperhatikan — seperti bertanya, mencatat atau mengelak tugasan. Sebaliknya proses mental seperti pemikiran, emosi, perhatian dan motivasi tidak dapat dilihat secara langsung. Pemerhatian sahaja tidak membuktikan sebab sesuatu tingkah laku; guru perlu menyiasat apa yang berlaku dalam diri murid sebelum membuat kesimpulan."
+        },
+        {
+          "heading": "Psikologi pendidikan: pelajar, persekitaran dan guru sebagai pembuat keputusan",
+          "body": "Psikologi pendidikan ialah pengaplikasian pengetahuan dan prinsip psikologi dalam konteks pendidikan: mengkaji cara individu belajar, berkembang, bermotivasi dan berinteraksi dalam persekitaran pembelajaran. Ia berfokus kepada pelajar dan persekitaran pembelajaran, dengan pendidik sebagai pembuat keputusan pedagogi yang membantu memahami proses pengajaran dan pembelajaran."
+        },
+        {
+          "heading": "Faktor pembelajaran dan peranan guru",
+          "body": "Pembelajaran berlaku dalam konteks yang pelbagai: perkembangan kognitif, sosial dan emosi; pengetahuan serta pengalaman sedia ada; perhatian, ingatan dan latihan; motivasi, minat dan matlamat; serta bahasa, budaya, hubungan sosial dan persekitaran. Guru merancang pengajaran dengan menyatakan objektif yang jelas, menghubungkan idea baharu dengan pengetahuan sedia ada (cth. soalan ringkas sebelum mengajar konsep baharu), memecahkan tugasan kompleks, memilih contoh dan bahan yang sesuai, serta menyediakan latihan dan semakan kefahaman. Semasa mengajar, guru mewujudkan suasana yang selamat dan menghormati murid, memberi maklum balas khusus tentang usaha atau strategi, menggunakan soalan dan aktiviti untuk melihat kefahaman, memberi peluang murid menerangkan pemikiran mereka, dan mengubah suai sokongan berdasarkan respons serta bukti. Maklum balas yang berguna menerangkan perkara yang telah dilakukan dengan baik dan langkah seterusnya."
+        },
+        {
+          "heading": "Pentaksiran dan refleksi: siasat dahulu sebelum membuat kesimpulan",
+          "body": "Pentaksiran membantu guru menentukan langkah seterusnya: semak pembelajaran secara berterusan (respons lisan, hasil kerja, kuiz dan pemerhatian), kenal pasti apa yang telah difahami dan apa yang masih mengelirukan, kemudian rancang pengajaran susulan — pentaksiran mengumpul maklumat, pengajaran susulan bertindak atas maklumat itu. Contohnya, murid yang kurang menjawab dan kerap tidak menyiapkan tugasan: adakah pengetahuan asas yang diperlukan sudah dikuasai? Adakah tugasan terlalu sukar, panjang atau tidak jelas? Adakah bahasa, keyakinan, perhatian atau konteks lain yang terlibat? Sebelum membuat kesimpulan, siasat dahulu kemungkinan yang wajar diperiksa oleh guru."
         }
-      ]
+      ],
+      "mindmap": "/images/psikologi-m1-peta-minda.webp",
+      "mindmapCaption": "Peta minda Minggu 1: Psikologi dan Psikologi Pendidikan",
+      "video": "/videos/psikologi-m1-peta-minda.mp4",
+      "slides": "/docs/t1-psikologi-pendidikan-m1.pptx"
     },
     {
       "week": 2,

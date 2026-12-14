@@ -319,6 +319,10 @@ function cleanWeeks(value) {
       details: text(week && week.details, 800),
       file: imageUrl(week && week.file),
       fileLabel: text(week && week.fileLabel, 100),
+      mindmap: imageUrl(week && week.mindmap),
+      mindmapCaption: text(week && week.mindmapCaption, 200),
+      video: imageUrl(week && week.video),
+      slides: imageUrl(week && week.slides),
       explain: (Array.isArray(week && week.explain) ? week.explain : []).slice(0, 6).map((item) => ({
         heading: text(item && item.heading, 200),
         body: text(item && item.body, 1500),

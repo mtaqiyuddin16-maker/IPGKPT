@@ -3691,6 +3691,51 @@ body.mobile-nav-open {
 
 /* Penerangan pada laman Minggu 1 */
 
+.week-media {
+  margin: 26px 0 6px;
+}
+
+.week-mindmap-figure {
+  margin: 0 0 22px;
+}
+
+.week-mindmap-figure img {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: #fffdf8;
+}
+
+.week-mindmap-figure figcaption {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 13px;
+  text-align: center;
+}
+
+.week-media video {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  border: 1px solid var(--line);
+  background: #000;
+}
+
+.week-media-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.week-media[hidden],
+.week-mindmap-figure[hidden],
+.week-media video[hidden],
+.week-media-actions[hidden] {
+  display: none;
+}
+
 .week-explain {
   max-width: 880px;
   margin-top: 38px;
