@@ -4,7 +4,7 @@
     "title": "TAHU Arkib USJ 7",
     "lead": "Pendidikan ialah asas pembentukan generasi berilmu, berakhlak dan berwawasan. Guru bukan sekadar penyampai ilmu, malah pembimbing serta inspirasi yang membentuk sahsiah dan masa depan demi kemajuan bangsa dan negara.",
     "yearSpan": "1816 — 2035",
-    "updatedAt": "2026-12-14T14:04:06.194Z",
+    "updatedAt": "2026-12-14T14:24:50.248Z",
     "updatedBy": "IPGKPT",
     "pages": {
       "courses": {
@@ -1800,14 +1800,30 @@
       "fileLabel": "",
       "explain": [
         {
-          "heading": "Domain-domain perkembangan",
-          "body": "Perkembangan merangkumi domain fizikal (motor kasar dan halus), kognitif (berfikir, mengingat dan menyelesaikan masalah), sosioemosi (perasaan, hubungan sosial dan kawalan diri) serta moral (memahami baik dan buruk). Teori-teori perkembangan seperti Piaget (kognitif), Erikson (sosioemosi) dan Kohlberg (moral) menerangkan perubahan-perubahan ini mengikut peringkat umur yang berbeza-beza bagi setiap domain."
+          "heading": "Domain fizikal: Gesell dan Havighurst",
+          "body": "Perkembangan fizikal dibezakan kepada motor kasar, seperti berlari menggunakan kaki dan badan, dan motor halus, seperti membutang baju menggunakan jari. Menurut Gesell, kematangan tubuh dan sistem saraf membantu kawalan badan berkembang mengikut urutan yang teratur, tetapi kadar setiap anak berbeza dan latihan masih penting; kajian kembar Gesell dan Thompson (1929) menunjukkan kesediaan membantu anak mencapai kemahiran dalam masa singkat. Havighurst pula melihat tugas perkembangan, iaitu kemahiran yang lazim dipelajari pada sesuatu fasa, seperti berpakaian sendiri menuju berdikari, yang berpunca daripada kematangan fizikal, jangkaan sosial dan matlamat individu."
         },
         {
-          "heading": "Implikasi peringkat perkembangan",
-          "body": "Implikasi utamanya ialah pengajaran mesti sesuai dengan tahap murid: aktiviti deria-motor dan permainan untuk peringkat awal, tugasan konkrit sebelum abstrak, serta peluang bersosial dan berdikari mengikut umur. Bagi murid berkeperluan khas, guru perlu menyesuaikan jangkaan dan sokongan mengikut profil perkembangannya, bukan sekadar umur kronologi semata-mata."
+          "heading": "Domain kognitif: Piaget, Vygotsky dan Bruner",
+          "body": "Piaget menjelaskan perubahan cara berfikir melalui skema yang dibina, digunakan (asimilasi) dan diubah (akomodasi), merentasi empat peringkat iaitu sensorimotor, praoperasi, operasi konkrit dan operasi formal; dalam kajian konservasi, murid praoperasi memusatkan perhatian pada aras air sahaja, sedangkan murid yang telah mencapai konservasi memahami jumlah kekal walaupun bekas berubah. Vygotsky memperkenalkan zon perkembangan proksimal: apa yang murid belum boleh buat sendiri tetapi boleh buat dengan bantuan, dan bantuan sementara itu dipanggil perancah yang perlu dikurangkan apabila murid bersedia. Bruner pula menunjukkan satu idea boleh diwakili secara enaktif (buat), ikonik (gambar) dan simbolik (bahasa), serta kurikulum spiral yang mengulang idea dengan pendalaman."
+        },
+        {
+          "heading": "Bahasa: Chomsky",
+          "body": "Chomsky mencadangkan kanak-kanak lahir dengan keupayaan semula jadi memperoleh aturan bahasa (LAD), bukan lahir dengan bahasa itu sendiri, dan mereka tetap memerlukan pendedahan kepada bahasa di sekeliling. Bukti pola ini kelihatan apabila kanak-kanak menghasilkan bentuk baharu seperti I goed berdasarkan pola -ed, dan kajian Berko (1958) menunjukkan kanak-kanak menjawab wugs untuk perkataan baharu yang tidak pernah didengar, iaitu penggunaan aturan dan bukan hafalan."
+        },
+        {
+          "heading": "Domain sosioemosi: Goleman dan Erikson",
+          "body": "Goleman membahagikan kecerdasan emosi kepada kesedaran diri, pengurusan diri dan motivasi diri, serta empati dan kemahiran sosial; mengurus emosi bukan bermaksud menyembunyikan perasaan, tetapi mengenalinya dan bertindak dengan baik, contohnya menarik nafas sebelum mencuba semula selepas tersalah jawab. Erikson pula membahagikan kehidupan kepada lapan cabaran psikososial dari percaya lawan tidak percaya pada bayi hingga integriti lawan putus asa pada usia tua. Bagi murid sekolah rendah, peringkat industri lawan rasa rendah diri amat penting: guru perlu menampakkan kemajuan murid dan memberi satu langkah yang boleh dicuba supaya murid membina rasa saya mampu."
+        },
+        {
+          "heading": "Domain moral dan implikasi kepada guru",
+          "body": "Piaget melihat pertimbangan moral melalui niat di sebalik tindakan, seperti tiga cawan yang tertumpah tidak disengajakan berbanding satu cawan yang ditumpahkan dengan sengaja, serta perubahan daripada moral heteronomi (peraturan tetap daripada orang berkuasa) kepada autonomi (peraturan boleh dibincangkan bersama secara adil). Kohlberg membahagikan penaakulan moral kepada tiga aras dan enam peringkat, dari mengelak hukuman dan mengejar faedah, kepada jangkaan orang lain dan tanggungjawab menjaga aturan, hingga kontrak sosial dan prinsip etika sejagat; alasan yang berbeza boleh mendasari pilihan yang sama. Implikasi PdP ialah guru mengenal pasti kesediaan murid, mendengar alasan mereka, memberi perancah setakat perlu, dan mengubah cara sokongan tanpa menggugurkan objektif, seperti menggunakan kad gambar untuk murid menerangkan urutan berpakaian."
         }
-      ]
+      ],
+      "mindmap": "/images/psikologi-m3-peta-minda.webp",
+      "mindmapCaption": "Peta minda Minggu 3: Teori Perkembangan Individu (empat domain)",
+      "video": "/videos/psikologi-m3-kartun.mp4",
+      "slides": "/docs/edup7023-teori-perkembangan.pdf"
     },
     {
       "week": 4,

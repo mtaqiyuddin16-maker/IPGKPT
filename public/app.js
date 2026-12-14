@@ -1710,7 +1710,15 @@
         if (!week.video) els.weekVideo.removeAttribute("src");
       }
       if (els.weekMediaActions) els.weekMediaActions.hidden = !week.slides;
-      if (week.slides && els.weekSlidesLink) els.weekSlidesLink.href = week.slides;
+      if (week.slides && els.weekSlidesLink) {
+        els.weekSlidesLink.href = week.slides;
+        const cleanSlides = String(week.slides).split(/[?#]/)[0].toLowerCase();
+        els.weekSlidesLink.textContent = cleanSlides.endsWith(".pdf")
+          ? "Muat turun slaid (PDF)"
+          : cleanSlides.endsWith(".pptx") || cleanSlides.endsWith(".ppt")
+            ? "Muat turun slaid (PPTX)"
+            : "Muat turun slaid";
+      }
     }
 
     document.title = `Minggu ${num}: ${week.title || ""} — ${content.meta.title}`;
