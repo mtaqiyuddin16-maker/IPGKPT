@@ -4,7 +4,7 @@
     "title": "TAHU Arkib USJ 7",
     "lead": "Pendidikan ialah asas pembentukan generasi berilmu, berakhlak dan berwawasan. Guru bukan sekadar penyampai ilmu, malah pembimbing serta inspirasi yang membentuk sahsiah dan masa depan demi kemajuan bangsa dan negara.",
     "yearSpan": "1816 — 2035",
-    "updatedAt": "2026-12-14T13:40:18.546Z",
+    "updatedAt": "2026-12-14T13:58:09.506Z",
     "updatedBy": "IPGKPT",
     "pages": {
       "courses": {
@@ -1786,7 +1786,10 @@
           "heading": "Prinsip dan faktor perkembangan",
           "body": "Antara prinsip asas perkembangan ialah setiap individu adalah unik, perkembangan berlaku mengikut pola dan kadar tersendiri, serta dipengaruhi oleh kematangan dan pengalaman. Faktor-faktor seperti genetik, persekitaran, pemakanan, kesihatan, sosioekonomi dan pendidikan saling berinteraksi membentuk pertumbuhan dan perkembangan seseorang murid — sebab itulah guru tidak seharusnya membandingkan murid secara mutlak antara satu sama lain."
         }
-      ]
+      ],
+      "mindmap": "/images/psikologi-m2-peta-minda.webp",
+      "mindmapCaption": "Peta minda Minggu 2: Pertumbuhan dan Perkembangan Individu",
+      "video": "/videos/psikologi-m2-kartun.mp4"
     },
     {
       "week": 3,
