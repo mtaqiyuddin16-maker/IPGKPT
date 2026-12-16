@@ -4,7 +4,7 @@
     "title": "TAHU Arkib USJ 7",
     "lead": "Pendidikan ialah asas pembentukan generasi berilmu, berakhlak dan berwawasan. Guru bukan sekadar penyampai ilmu, malah pembimbing serta inspirasi yang membentuk sahsiah dan masa depan demi kemajuan bangsa dan negara.",
     "yearSpan": "1816 — 2035",
-    "updatedAt": "2026-12-16T15:18:25.304Z",
+    "updatedAt": "2026-12-16T15:26:18.788Z",
     "updatedBy": "IPGKPT",
     "pages": {
       "courses": {
@@ -928,7 +928,8 @@
         }
       ],
       "mindmap": "/images/pedagogi-m3-peta-minda.webp",
-      "mindmapCaption": "Peta minda Minggu 3 Pedagogi: Pendekatan, Strategi, Kaedah & Teknik Pengajaran"
+      "mindmapCaption": "Peta minda Minggu 3 Pedagogi: Pendekatan, Strategi, Kaedah & Teknik Pengajaran",
+      "video": "/videos/pedagogi-m3-kartun.mp4"
     },
     {
       "week": 4,
