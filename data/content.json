@@ -4,7 +4,7 @@
     "title": "TAHU Arkib USJ 7",
     "lead": "Pendidikan ialah asas pembentukan generasi berilmu, berakhlak dan berwawasan. Guru bukan sekadar penyampai ilmu, malah pembimbing serta inspirasi yang membentuk sahsiah dan masa depan demi kemajuan bangsa dan negara.",
     "yearSpan": "1816 — 2035",
-    "updatedAt": "2026-12-16T15:01:59.319Z",
+    "updatedAt": "2026-12-16T15:11:17.858Z",
     "updatedBy": "IPGKPT",
     "pages": {
       "courses": {
@@ -868,7 +868,32 @@
       "details": "Pengenalan model pengajaran: model kognitif, behavioral, sosial dan humanistik; Model Pembelajaran Bersepadu (Pembelajaran Bersama), Model Kapasiti Pembelajaran Bermakna (KPPB) dan Model Pembelajaran Abad ke-21.",
       "file": "",
       "fileLabel": "",
-      "explain": []
+      "explain": [
+        {
+          "heading": "Apa itu model pengajaran?",
+          "body": "Model pengajaran ialah kerangka menyeluruh yang menerangkan bagaimana pembelajaran dirancang dan dilaksanakan dari awal hingga akhir, bukan sekadar satu aktiviti atau teknik mengajar. Sesuatu model mempunyai langkah atau sintaks yang jelas, prinsip tindak balas guru apabila murid memberi respons, sistem sosial yang menerangkan peranan dan hubungan guru dengan murid, sistem sokongan seperti bahan dan sumber, serta hasil pembelajaran yang dijangkakan. Dalam satu model boleh digabungkan beberapa strategi, kaedah dan teknik mengajar mengikut kesesuaian. Sebagai contoh, model yang berpusatkan penerangan guru berbeza coraknya daripada model yang berpusatkan penyiasatan kumpulan, walaupun kedua-duanya mungkin menggunakan teknik soal jawab. Oleh itu, guru memilih model berdasarkan objektif: sama ada sasaran utama ialah pengetahuan, kemahiran, atau sikap dan nilai murid."
+        },
+        {
+          "heading": "Model kognitif dan model behavioral",
+          "body": "Model kognitif berfokus pada proses mental murid, iaitu bagaimana maklumat diterima, disusun, disimpan dan digunakan semula. Guru menyusun input menggunakan contoh, bukan contoh, analogi dan pengatur awal, kemudian murid mengkategorikan maklumat, membuat inferens dan menyelesaikan masalah. Model ini sesuai untuk pembelajaran konsep baharu, misalnya memahami pecahan melalui pelbagai representasi sebelum murid menguasai simbol. Berbeza dengan itu, model behavioral berfokus pada perubahan tingkah laku yang boleh diperhatikan melalui hubungan rangsangan dan gerak balas, latihan yang berstruktur, maklum balas serta pengukuhan yang segera, dan penguasaan secara bertahap. Model ini berkesan untuk kemahiran asas yang perlu menjadi automatik, seperti fakta darab dan bunyi fonik. Ringkasnya, model kognitif bertanya bagaimana murid berfikir, manakala model behavioral menilai apa yang murid dapat tunjukkan secara konsisten."
+        },
+        {
+          "heading": "Model sosial dan model humanistik",
+          "body": "Model sosial menekankan pembelajaran berlaku melalui interaksi dengan orang lain. Aktivitinya termasuk perbincangan, pembelajaran koperatif, penyiasatan kumpulan dan main peranan, dengan guru bertindak sebagai penganjur interaksi yang menetapkan norma seperti mendengar pendapat rakan dan menyumbang secara saksama. Model ini membina kemahiran komunikasi, kerjasama dan pemikiran bersama di samping mengukuhkan penguasaan kandungan. Model humanistik pula berpusatkan murid dan perkembangan diri, perasaan serta sikap, dengan guru berperanan sebagai fasilitator yang menyokong pilihan, refleksi dan pembelajaran kendiri murid. Model ini sesuai untuk matlamat afektif, nilai murni dan pembinaan keyakinan diri. Kedua-dua model tetap memerlukan struktur: objektif yang jelas, tugasan yang terarah dan jangkaan hasil, supaya aktiviti kumpulan tidak sekadar menjadi bising dan aktiviti kendiri tidak hilang hala tuju."
+        },
+        {
+          "heading": "Model Pembelajaran Bersepadu (Pembelajaran Bersama)",
+          "body": "Model Pembelajaran Bersepadu menggabungkan kandungan beberapa mata pelajaran atau aspek pembelajaran dalam satu tema atau persoalan besar, supaya murid melihat kaitan antara ilmu dan bukan belajar setiap subjek secara berasingan. Sebagai contoh, tema Air untuk murid Tahun 1 boleh menyepadukan Sains tentang wujud dan kegunaan air, Bahasa Melayu tentang kosa kata dan penulisan ayat, Matematik tentang sukatan dan isi padu, dan Pendidikan Kesihatan tentang kebersihan. Pembelajaran berlaku secara bersama apabila murid bekerjasama dalam aktiviti yang dirancang guru, dan pentaksirannya menilai pengetahuan, kemahiran dan sikap secara holistik. Istilah pembelajaran bersama juga digunakan dalam pendidikan inklusif bagi dua guru, iaitu guru arus perdana dan guru pendidikan khas, yang merancang dan mengajar bersama di dalam kelas yang sama, misalnya seorang mengajar dan seorang membantu atau pengajaran stesen, supaya murid memperoleh sokongan tanpa dikeluarkan daripada kelas."
+        },
+        {
+          "heading": "Model Kapasiti Pembelajaran Bermakna (KPPB)",
+          "body": "Model Kapasiti Pembelajaran Bermakna (KPPB) berpandukan prinsip bahawa pembelajaran baharu mesti disambung kepada pengetahuan dan kapasiti sedia ada murid supaya menjadi bermakna, bukan hafalan yang terpisah daripada kefahaman. Guru terlebih dahulu menyemak pengetahuan awal murid melalui soal jawab, kuiz ringkas atau peta konsep, kemudian memberi pengatur awal atau jambatan idea sebelum memperkenalkan kandungan baharu. Susunan pembelajaran bergerak daripada idea yang diketahui kepada idea baharu, daripada mudah kepada kompleks, dan idea baharu dikaitkan semula dengan idea lama supaya struktur pengetahuan murid menjadi lebih kukuh dan bersepadu. Sebagai contoh, pecahan diperkenalkan melalui pengalaman berkongsi makanan di rumah sebelum murid belajar simbol satu per dua. Kapasiti murid juga merangkumi kesediaan, minat dan keyakinan, kerana murid yang yakin lebih mudah mengaitkan pembelajaran baharu dengan pengalamannya. Hasil pembelajaran bermakna ialah murid dapat menerangkan dengan kata sendiri dan memindahkan kefahaman itu kepada situasi baharu."
+        },
+        {
+          "heading": "Model Pembelajaran Abad ke-21 dan cara memilih model",
+          "body": "Model Pembelajaran Abad ke-21 berpusatkan murid dan menekankan pembelajaran aktif, kolaboratif dan kreatif, dengan teknologi digunakan sebagai alat menyokong pembelajaran dan bukan sebagai matlamat itu sendiri. Kemahiran yang disasarkan ialah komunikasi, kolaborasi, pemikiran kritis dan kreativiti, lazimnya melalui pembelajaran berasaskan projek atau masalah yang menghasilkan produk bermakna. Walaupun begitu, tiada satu model yang terbaik untuk semua keadaan. Guru memilih dan boleh menggabungkan model berdasarkan jajaran antara objektif, langkah pembelajaran, aktiviti dan pentaksiran: model behavioral untuk kemahiran asas yang perlu automatik, model kognitif untuk pembinaan konsep, model sosial untuk interaksi dan kerjasama, serta model humanistik untuk sikap dan perkembangan diri. Kesilapan biasa ialah memilih aktiviti yang menarik tetapi tidak selari dengan objektif, menggunakan model yang terlalu kompleks untuk tahap murid, atau membuat pentaksiran yang berbeza daripada apa yang diajar. Rumusannya, model pengajaran ialah pelan tindakan guru untuk memastikan pembelajaran berlaku secara berkesan."
+        }
+      ]
     },
     {
       "week": 3,
