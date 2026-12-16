@@ -629,6 +629,44 @@
 
           <div class="week-explain" id="week-explain-content" hidden></div>
 
+          <div class="week-quiz kuiz-wrap" id="week-quiz" hidden>
+            <div class="kuiz-screen active" id="week-quiz-intro">
+              <div class="kuiz-card">
+                <div class="kuiz-icon" aria-hidden="true">&#128396;</div>
+                <h3 id="week-quiz-title">Kuiz Minggu Ini</h3>
+                <p id="week-quiz-text">10 soalan dipilih secara rawak daripada bank soalan. Setiap soalan diberi masa 20 saat.</p>
+                <button class="btn btn-gold" type="button" id="week-quiz-start-btn">Mula Kuiz</button>
+              </div>
+            </div>
+
+            <div class="kuiz-screen" id="week-quiz-question-screen" style="display:none;">
+              <div class="kuiz-header">
+                <div class="kuiz-progress">
+                  <span class="kuiz-qnum">Soalan <span id="week-quiz-qcur">1</span> / 10</span>
+                  <div class="kuiz-timer-bar"><div class="kuiz-timer-fill" id="week-quiz-timer-fill"></div></div>
+                  <span class="kuiz-time" id="week-quiz-time">20s</span>
+                </div>
+              </div>
+              <div class="kuiz-card">
+                <h3 id="week-quiz-question">Soalan di sini?</h3>
+                <div class="kuiz-options" id="week-quiz-options"></div>
+              </div>
+              <div class="kuiz-feedback" id="week-quiz-feedback" style="display:none;"></div>
+            </div>
+
+            <div class="kuiz-screen" id="week-quiz-result-screen" style="display:none;">
+              <div class="kuiz-card">
+                <div class="kuiz-score" id="week-quiz-score">0 / 10</div>
+                <h3 id="week-quiz-result-title">Tamat!</h3>
+                <p id="week-quiz-result-msg">Cuba lagi untuk meningkatkan skor anda.</p>
+                <div class="kuiz-actions">
+                  <button class="btn btn-ghost" type="button" id="week-quiz-restart-btn">Jawab Semula (Soalan Baharu)</button>
+                  <button class="btn btn-gold" type="button" id="week-quiz-close-btn">Kembali ke Bacaan</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
           <p class="week-no-file" id="week-no-file" hidden>
             Bahan PDF untuk minggu ini akan dikemas kini.
           </p>

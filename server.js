@@ -327,6 +327,17 @@ function cleanWeeks(value) {
         heading: text(item && item.heading, 200),
         body: text(item && item.body, 1500),
       })),
+      quiz: (Array.isArray(week && week.quiz) ? week.quiz : []).slice(0, 60).map((item) => {
+        const opts = (Array.isArray(item && item.o) ? item.o : []).slice(0, 4).map((opt) => text(opt, 200));
+        const rawAnswer = Number(item && item.a);
+        const answer = Number.isFinite(rawAnswer) ? Math.min(3, Math.max(0, Math.round(rawAnswer))) : 0;
+        return {
+          q: text(item && item.q, 400),
+          o: opts,
+          a: opts.length ? Math.min(answer, opts.length - 1) : 0,
+          x: text(item && item.x, 400),
+        };
+      }),
     };
   });
 }

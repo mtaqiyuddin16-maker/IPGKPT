@@ -169,6 +169,24 @@
     weekNoFile: document.getElementById("week-no-file"),
     weekExplain: document.getElementById("minggu1-penerangan"),
     weekExplainContent: document.getElementById("week-explain-content"),
+    weekQuiz: document.getElementById("week-quiz"),
+    weekQuizTitle: document.getElementById("week-quiz-title"),
+    weekQuizText: document.getElementById("week-quiz-text"),
+    weekQuizStartBtn: document.getElementById("week-quiz-start-btn"),
+    weekQuizIntro: document.getElementById("week-quiz-intro"),
+    weekQuizQuestionScreen: document.getElementById("week-quiz-question-screen"),
+    weekQuizResultScreen: document.getElementById("week-quiz-result-screen"),
+    weekQuizQNum: document.getElementById("week-quiz-qcur"),
+    weekQuizQuestion: document.getElementById("week-quiz-question"),
+    weekQuizOptions: document.getElementById("week-quiz-options"),
+    weekQuizTime: document.getElementById("week-quiz-time"),
+    weekQuizTimerFill: document.getElementById("week-quiz-timer-fill"),
+    weekQuizFeedback: document.getElementById("week-quiz-feedback"),
+    weekQuizScore: document.getElementById("week-quiz-score"),
+    weekQuizResultTitle: document.getElementById("week-quiz-result-title"),
+    weekQuizResultMsg: document.getElementById("week-quiz-result-msg"),
+    weekQuizRestartBtn: document.getElementById("week-quiz-restart-btn"),
+    weekQuizCloseBtn: document.getElementById("week-quiz-close-btn"),
     weekPrev: document.getElementById("week-prev"),
     weekNext: document.getElementById("week-next"),
     courseSejarahEras: document.getElementById("course-sejarah-eras"),
@@ -1639,6 +1657,188 @@
     }
   }
 
+  const weekQuizState = { pool: [], currentSet: [], current: 0, score: 0, timeLeft: 20, timer: null, answered: false, bound: false };
+
+  function weekQuizShuffle(array) {
+    const shuffled = array.slice();
+    for (let i = shuffled.length - 1; i > 0; i -= 1) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+    }
+    return shuffled;
+  }
+
+  function weekQuizStopTimer() {
+    if (weekQuizState.timer) clearInterval(weekQuizState.timer);
+    weekQuizState.timer = null;
+  }
+
+  function weekQuizShowScreen(name) {
+    const screens = [
+      [els.weekQuizIntro, "intro"],
+      [els.weekQuizQuestionScreen, "question"],
+      [els.weekQuizResultScreen, "result"],
+    ];
+    screens.forEach(([screen, screenName]) => {
+      if (!screen) return;
+      const on = screenName === name;
+      screen.style.display = on ? "block" : "none";
+      screen.classList.toggle("active", on);
+    });
+  }
+
+  function weekQuizStartTimer() {
+    weekQuizState.timeLeft = 20;
+    if (els.weekQuizTime) els.weekQuizTime.textContent = weekQuizState.timeLeft + "s";
+    if (els.weekQuizTimerFill) els.weekQuizTimerFill.style.width = "100%";
+    weekQuizStopTimer();
+    weekQuizState.timer = setInterval(() => {
+      weekQuizState.timeLeft -= 1;
+      if (els.weekQuizTime) els.weekQuizTime.textContent = weekQuizState.timeLeft + "s";
+      if (els.weekQuizTimerFill) els.weekQuizTimerFill.style.width = Math.max(0, weekQuizState.timeLeft / 20 * 100) + "%";
+      if (weekQuizState.timeLeft <= 0) {
+        weekQuizStopTimer();
+        weekQuizHandleTimeout();
+      }
+    }, 1000);
+  }
+
+  function weekQuizRenderQuestion() {
+    const item = weekQuizState.currentSet[weekQuizState.current];
+    if (!item) return;
+    if (els.weekQuizQNum) els.weekQuizQNum.textContent = weekQuizState.current + 1;
+    if (els.weekQuizQuestion) els.weekQuizQuestion.textContent = item.q;
+    if (els.weekQuizOptions) {
+      els.weekQuizOptions.innerHTML = "";
+      item.o.forEach((opt, i) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "kuiz-opt";
+        btn.textContent = String.fromCharCode(65 + i) + ". " + opt;
+        btn.dataset.index = i;
+        btn.addEventListener("click", () => weekQuizHandleAnswer(i));
+        els.weekQuizOptions.appendChild(btn);
+      });
+    }
+    if (els.weekQuizFeedback) els.weekQuizFeedback.style.display = "none";
+    weekQuizState.answered = false;
+    weekQuizStartTimer();
+  }
+
+  function weekQuizMarkButtons(chosen) {
+    const item = weekQuizState.currentSet[weekQuizState.current];
+    if (!item || !els.weekQuizOptions) return;
+    els.weekQuizOptions.querySelectorAll(".kuiz-opt").forEach((b, i) => {
+      b.disabled = true;
+      if (i === item.a) b.classList.add("correct");
+      if (i === chosen && i !== item.a) b.classList.add("wrong");
+    });
+  }
+
+  function weekQuizHandleAnswer(idx) {
+    if (weekQuizState.answered) return;
+    weekQuizState.answered = true;
+    weekQuizStopTimer();
+    const item = weekQuizState.currentSet[weekQuizState.current];
+    if (!item) return;
+    weekQuizMarkButtons(idx);
+    if (els.weekQuizFeedback) {
+      if (idx === item.a) {
+        weekQuizState.score += 1;
+        els.weekQuizFeedback.textContent = "Betul! " + (item.x || "");
+        els.weekQuizFeedback.className = "kuiz-feedback correct";
+      } else {
+        els.weekQuizFeedback.textContent = "Salah. " + (item.x || "");
+        els.weekQuizFeedback.className = "kuiz-feedback wrong";
+      }
+      els.weekQuizFeedback.style.display = "block";
+    }
+    setTimeout(weekQuizNext, 1500);
+  }
+
+  function weekQuizHandleTimeout() {
+    if (weekQuizState.answered) return;
+    weekQuizState.answered = true;
+    const item = weekQuizState.currentSet[weekQuizState.current];
+    if (!item) return;
+    weekQuizMarkButtons(-1);
+    if (els.weekQuizFeedback) {
+      els.weekQuizFeedback.textContent = "Masa tamat. " + (item.x || "");
+      els.weekQuizFeedback.className = "kuiz-feedback wrong";
+      els.weekQuizFeedback.style.display = "block";
+    }
+    setTimeout(weekQuizNext, 1500);
+  }
+
+  function weekQuizNext() {
+    weekQuizState.current += 1;
+    if (weekQuizState.current < weekQuizState.currentSet.length) {
+      weekQuizRenderQuestion();
+    } else {
+      weekQuizShowResult();
+    }
+  }
+
+  function weekQuizShowResult() {
+    weekQuizStopTimer();
+    weekQuizShowScreen("result");
+    const total = weekQuizState.currentSet.length || 10;
+    if (els.weekQuizScore) els.weekQuizScore.textContent = weekQuizState.score + " / " + total;
+    const pct = Math.round((weekQuizState.score / total) * 100);
+    if (els.weekQuizResultTitle && els.weekQuizResultMsg) {
+      if (pct >= 80) {
+        els.weekQuizResultTitle.textContent = "Hebat!";
+        els.weekQuizResultMsg.textContent = "Anda memahami topik minggu ini dengan baik. Cuba lagi untuk set soalan baharu!";
+      } else if (pct >= 50) {
+        els.weekQuizResultTitle.textContent = "Bagus!";
+        els.weekQuizResultMsg.textContent = "Anda mempunyai asas yang baik. Jawab semula untuk set soalan rawak yang baharu.";
+      } else {
+        els.weekQuizResultTitle.textContent = "Cuba Lagi!";
+        els.weekQuizResultMsg.textContent = "Baca semula penerangan minggu ini, kemudian jawab semula dengan set soalan baharu.";
+      }
+    }
+  }
+
+  function weekQuizBegin() {
+    if (!weekQuizState.pool.length) return;
+    weekQuizState.currentSet = weekQuizShuffle(weekQuizState.pool).slice(0, 10);
+    weekQuizState.current = 0;
+    weekQuizState.score = 0;
+    weekQuizState.timeLeft = 20;
+    weekQuizStopTimer();
+    weekQuizShowScreen("question");
+    weekQuizRenderQuestion();
+  }
+
+  function setupWeekQuiz(week, num) {
+    weekQuizStopTimer();
+    const pool = (Array.isArray(week.quiz) ? week.quiz : []).filter(
+      (item) => item && item.q && Array.isArray(item.o) && item.o.length >= 2
+    );
+    weekQuizState.pool = pool;
+    weekQuizState.currentSet = [];
+    weekQuizState.current = 0;
+    weekQuizState.score = 0;
+    if (els.weekQuiz) els.weekQuiz.hidden = !pool.length;
+    if (!pool.length) return;
+    if (els.weekQuizTitle) els.weekQuizTitle.textContent = `Kuiz Minggu ${num}: ${week.title || ""}`;
+    if (els.weekQuizText) {
+      els.weekQuizText.textContent = `10 soalan dipilih secara rawak daripada bank ${pool.length} soalan minggu ini. Setiap soalan diberi masa 20 saat. Klik Jawab Semula selepas tamat untuk set soalan rawak yang baharu.`;
+    }
+    weekQuizShowScreen("intro");
+    if (!weekQuizState.bound) {
+      if (els.weekQuizStartBtn) els.weekQuizStartBtn.addEventListener("click", weekQuizBegin);
+      if (els.weekQuizRestartBtn) els.weekQuizRestartBtn.addEventListener("click", weekQuizBegin);
+      if (els.weekQuizCloseBtn) {
+        els.weekQuizCloseBtn.addEventListener("click", () => {
+          weekQuizStopTimer();
+          weekQuizShowScreen("intro");
+        });
+      }
+      weekQuizState.bound = true;
+    }
+  }
+
   function renderWeekMenu(content) {
     renderWeekList(els.weekMenuList, content.pedagogiWeeks, "/kursus/pedagogi-sekolah-rendah");
     renderWeekList(
@@ -1678,6 +1878,8 @@
       if (els.weekNoFile) els.weekNoFile.hidden = true;
       if (els.weekExplain) els.weekExplain.hidden = true;
       if (els.weekExplainContent) els.weekExplainContent.hidden = true;
+      weekQuizStopTimer();
+      if (els.weekQuiz) els.weekQuiz.hidden = true;
       if (els.weekPrev) els.weekPrev.hidden = true;
       if (els.weekNext) els.weekNext.hidden = true;
       document.title = `Minggu tidak ditemui — ${content.meta.title}`;
@@ -1720,6 +1922,8 @@
             : "Muat turun slaid";
       }
     }
+
+    setupWeekQuiz(week, num);
 
     document.title = `Minggu ${num}: ${week.title || ""} — ${content.meta.title}`;
 
