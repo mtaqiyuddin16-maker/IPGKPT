@@ -4,7 +4,7 @@
     "title": "TAHU Arkib USJ 7",
     "lead": "Pendidikan ialah asas pembentukan generasi berilmu, berakhlak dan berwawasan. Guru bukan sekadar penyampai ilmu, malah pembimbing serta inspirasi yang membentuk sahsiah dan masa depan demi kemajuan bangsa dan negara.",
     "yearSpan": "1816 — 2035",
-    "updatedAt": "2026-12-17T14:56:57.509Z",
+    "updatedAt": "2026-12-17T15:03:28.820Z",
     "updatedBy": "IPGKPT",
     "pages": {
       "courses": {
@@ -3208,6 +3208,779 @@
           "src": "/images/kokurikulum-m1-nota-1-6.webp",
           "caption": "1.6 Peranan Guru Penasihat",
           "alt": "Nota grafik 1.6: Tugas umum dan tugas khusus guru penasihat mengikut komponen, strategi, pendekatan dan kaedah pelaksanaan serta kod etika guru penasihat."
+        }
+      ],
+      "quizCount": 30,
+      "quiz": [
+        {
+          "q": "Menurut Peraturan-Peraturan Pendidikan (Kurikulum Kebangsaan) 1997, kokurikulum ialah...",
+          "o": [
+            "Aktiviti pendidikan di luar bilik darjah yang menjadi sebahagian daripada Kurikulum Kebangsaan",
+            "Aktiviti riadah tidak formal yang tiada kaitan dengan kurikulum",
+            "Program kebajikan yang hanya dianjurkan oleh ibu bapa",
+            "Aktiviti akademik yang menggantikan waktu mata pelajaran teras"
+          ],
+          "a": 0,
+          "x": "Kokurikulum ialah aktiviti pendidikan di luar bilik darjah yang menjadi sebahagian daripada Kurikulum Kebangsaan."
+        },
+        {
+          "q": "Kokurikulum merangkumi aktiviti pembelajaran terancang yang mengukuhkan perkara berikut, KECUALI...",
+          "o": [
+            "Pengetahuan yang dipelajari dalam bilik darjah",
+            "Keputusan peperiksaan akhir tahun",
+            "Kemahiran yang dipelajari dalam bilik darjah",
+            "Nilai yang dipelajari dalam bilik darjah"
+          ],
+          "a": 1,
+          "x": "Kokurikulum mengukuhkan pengetahuan, kemahiran dan nilai yang dipelajari dalam bilik darjah, bukan keputusan peperiksaan."
+        },
+        {
+          "q": "Matlamat kokurikulum di sekolah diselaraskan dengan...",
+          "o": [
+            "Dasar Perumahan Negara",
+            "Pelan Induk Perindustrian",
+            "Falsafah Pendidikan Kebangsaan (FPK)",
+            "Dasar Luar Negara Malaysia"
+          ],
+          "a": 2,
+          "x": "Matlamat kokurikulum adalah selaras dengan Falsafah Pendidikan Kebangsaan (FPK)."
+        },
+        {
+          "q": "Matlamat kokurikulum 'Menyemai Kesedaran Agama & Kepercayaan' menekankan...",
+          "o": [
+            "Peningkatan kemahiran teknologi digital",
+            "Penguasaan bahasa asing",
+            "Persaingan dalam pertandingan sukan",
+            "Kesedaran terhadap agama dan kepercayaan kepada Tuhan"
+          ],
+          "a": 3,
+          "x": "Matlamat pertama ialah menyemai kesedaran terhadap agama dan kepercayaan kepada Tuhan."
+        },
+        {
+          "q": "Matlamat 'Keseimbangan Perkembangan Murid' merangkumi keseimbangan perkembangan...",
+          "o": [
+            "Mental, sosial, jasmani dan rohani",
+            "Akademik dan kewangan sahaja",
+            "Fizikal dan teknologi sahaja",
+            "Emosi dan kerjaya sahaja"
+          ],
+          "a": 0,
+          "x": "Matlamat ini menyeimbangkan perkembangan mental, sosial, jasmani dan rohani murid."
+        },
+        {
+          "q": "Matlamat 'Mengukuhkan Perpaduan Nasional' dicapai melalui...",
+          "o": [
+            "Mengasingkan murid mengikut kaum dalam setiap aktiviti",
+            "Mempererat perhubungan dan pergaulan murid berbilang kaum",
+            "Menganjurkan pertandingan antara sekolah sahaja",
+            "Memberi keutamaan kepada murid yang cemerlang akademik"
+          ],
+          "a": 1,
+          "x": "Perpaduan nasional dikukuhkan dengan mempererat perhubungan dan pergaulan murid berbilang kaum."
+        },
+        {
+          "q": "Antara berikut, yang manakah termasuk dalam matlamat 'Membina Disiplin & Kepimpinan'?",
+          "o": [
+            "Menambah bilangan kelas akademik di sekolah",
+            "Mengurangkan waktu rehat murid",
+            "Meningkatkan disiplin, sahsiah, kepimpinan serta minat dan bakat murid",
+            "Mengehadkan penyertaan murid dalam pertandingan"
+          ],
+          "a": 2,
+          "x": "Matlamat keempat ialah meningkatkan disiplin, sahsiah, kepimpinan, serta minat dan bakat murid."
+        },
+        {
+          "q": "Strategi pelaksanaan kokurikulum 'Penyertaan Beramai-Ramai (Massa)' juga dikenali sebagai...",
+          "o": [
+            "Sukan untuk Elit",
+            "Latihan Berfokus",
+            "Kerjasama NGO",
+            "Sukan untuk Semua"
+          ],
+          "a": 3,
+          "x": "Strategi massa dikenali sebagai Sukan untuk Semua, iaitu penyertaan semua murid."
+        },
+        {
+          "q": "Strategi massa memastikan setiap murid menyertai...",
+          "o": [
+            "Sekurang-kurangnya satu aktiviti bagi setiap komponen kokurikulum",
+            "Hanya satu aktiviti sukan sepanjang persekolahan",
+            "Semua pertandingan peringkat kebangsaan",
+            "Aktiviti yang dipilih oleh ibu bapa sahaja"
+          ],
+          "a": 0,
+          "x": "Strategi massa memastikan semua murid menyertai sekurang-kurangnya satu aktiviti bagi setiap komponen kokurikulum."
+        },
+        {
+          "q": "Strategi 'Peningkatan Kecemerlangan' dilaksanakan melalui...",
+          "o": [
+            "Sukan untuk Semua",
+            "Latihan berfokus / sukan untuk elit",
+            "Kerjasama dengan NGO",
+            "Pertandingan dalaman sahaja"
+          ],
+          "a": 1,
+          "x": "Strategi ini melatih murid yang berpotensi ke peringkat lebih tinggi melalui latihan berfokus (Sukan untuk Elit)."
+        },
+        {
+          "q": "Strategi 'Penglibatan Komuniti' menjalinkan kerjasama dengan...",
+          "o": [
+            "Murid tingkatan enam sahaja",
+            "Syarikat swasta asing sahaja",
+            "Ibu bapa, agensi kerajaan dan pertubuhan bukan kerajaan (NGO)",
+            "Guru dan pentadbir sekolah sahaja"
+          ],
+          "a": 2,
+          "x": "Penglibatan Komuniti menjalinkan kerjasama dengan ibu bapa, agensi kerajaan dan pertubuhan bukan kerajaan (NGO)."
+        },
+        {
+          "q": "Tiga strategi pelaksanaan kokurikulum dalam Topik 1.0 ialah...",
+          "o": [
+            "Ceramah, hafalan dan peperiksaan",
+            "Kelab, rumah sukan dan asrama",
+            "Pengawasan, hukuman dan ganjaran",
+            "Penyertaan Beramai-Ramai, Peningkatan Kecemerlangan dan Penglibatan Komuniti"
+          ],
+          "a": 3,
+          "x": "Tiga strategi pelaksanaan ialah Penyertaan Beramai-Ramai (Massa), Peningkatan Kecemerlangan dan Penglibatan Komuniti."
+        },
+        {
+          "q": "Sekolah melatih murid yang berpotensi ke peringkat lebih tinggi melalui latihan berfokus. Strategi ini ialah...",
+          "o": [
+            "Peningkatan Kecemerlangan (Sukan untuk Elit)",
+            "Penyertaan Beramai-Ramai (Massa)",
+            "Penglibatan Komuniti",
+            "Pentaksiran Berasaskan Sekolah"
+          ],
+          "a": 0,
+          "x": "Latihan berfokus untuk murid berpotensi ialah strategi Peningkatan Kecemerlangan / Sukan untuk Elit."
+        },
+        {
+          "q": "Komponen yang menekankan disiplin kendiri, ketahanan fizikal dan mental, semangat patriotisme, kerja berpasukan serta kemahiran ikhtiar hidup ialah...",
+          "o": [
+            "Sukan dan Permainan",
+            "Unit Beruniform",
+            "Kelab dan Persatuan",
+            "Kelab STEM"
+          ],
+          "a": 1,
+          "x": "Unit Beruniform menekankan disiplin kendiri, ketahanan fizikal dan mental, patriotisme, kerja berpasukan serta kemahiran ikhtiar hidup."
+        },
+        {
+          "q": "Antara berikut, yang manakah contoh Unit Beruniform?",
+          "o": [
+            "Bola Sepak, Bola Jaring, Badminton dan Olahraga",
+            "Persatuan Bahasa Melayu, Kelab Pengguna dan Kelab Kebudayaan",
+            "Pengakap, Kadet Remaja Sekolah (KRS), Bulan Sabit Merah Malaysia (BSMM) dan Pandu Puteri",
+            "Bahas, kuiz dan pameran"
+          ],
+          "a": 2,
+          "x": "Contoh Unit Beruniform termasuk Pengakap, KRS, BSMM dan Pandu Puteri."
+        },
+        {
+          "q": "Yang manakah BUKAN contoh Unit Beruniform?",
+          "o": [
+            "Pengakap",
+            "Pandu Puteri",
+            "Bulan Sabit Merah Malaysia (BSMM)",
+            "Kelab STEM"
+          ],
+          "a": 3,
+          "x": "Kelab STEM ialah contoh Kelab dan Persatuan, bukan Unit Beruniform."
+        },
+        {
+          "q": "Komponen Sukan dan Permainan bertujuan meningkatkan...",
+          "o": [
+            "Kecergasan fizikal, kemahiran psikomotor dan semangat kesukanan (sportsmanship)",
+            "Kemahiran berpidato dan berbahas",
+            "Pengetahuan sejarah dan tamadun",
+            "Kemahiran kawad kaki dan ujian lencana"
+          ],
+          "a": 0,
+          "x": "Sukan dan Permainan meningkatkan kecergasan fizikal, kemahiran psikomotor serta semangat kesukanan."
+        },
+        {
+          "q": "Dasar yang disokong oleh komponen Sukan dan Permainan ialah...",
+          "o": [
+            "Dasar 1Murid 1Buku",
+            "Dasar 1Murid 1Sukan (1M1S)",
+            "Dasar 1Murid 1Komputer",
+            "Dasar 1Murid 1Bahasa"
+          ],
+          "a": 1,
+          "x": "Komponen Sukan dan Permainan menyokong Dasar 1Murid 1Sukan (1M1S)."
+        },
+        {
+          "q": "Antara berikut, yang manakah contoh aktiviti Sukan dan Permainan?",
+          "o": [
+            "Pengakap, KRS, BSMM dan Pandu Puteri",
+            "Persatuan Bahasa Melayu, Kelab STEM dan Kelab Pengguna",
+            "Bola Sepak, Bola Jaring, Badminton, Olahraga dan Catur",
+            "Kawad kaki, ujian lencana dan perkhemahan"
+          ],
+          "a": 2,
+          "x": "Contoh Sukan dan Permainan ialah Bola Sepak, Bola Jaring, Badminton, Olahraga dan Catur."
+        },
+        {
+          "q": "Fokus utama komponen Kelab dan Persatuan ialah...",
+          "o": [
+            "Meningkatkan ketahanan fizikal dan kemahiran ikhtiar hidup",
+            "Melatih kecergasan fizikal dan semangat kesukanan",
+            "Memupuk disiplin ketenteraan dan semangat patriotisme",
+            "Mengukuhkan serta mengaplikasikan ilmu akademik, memupuk minat, kreativiti, inovasi dan kemahiran kepimpinan"
+          ],
+          "a": 3,
+          "x": "Kelab dan Persatuan mengukuhkan ilmu akademik serta memupuk minat, kreativiti, inovasi dan kemahiran kepimpinan."
+        },
+        {
+          "q": "Antara berikut, yang manakah contoh Kelab dan Persatuan?",
+          "o": [
+            "Persatuan Bahasa Melayu, Kelab STEM, Kelab Pengguna dan Kelab Kebudayaan",
+            "Bola Sepak, Bola Jaring, Badminton dan Catur",
+            "Pengakap, Pandu Puteri, BSMM dan KRS",
+            "Olahraga, sepak takraw dan pertandingan lari"
+          ],
+          "a": 0,
+          "x": "Contoh Kelab dan Persatuan termasuk Persatuan Bahasa Melayu, Kelab STEM, Kelab Pengguna dan Kelab Kebudayaan."
+        },
+        {
+          "q": "Penyertaan setiap murid dalam ketiga-tiga komponen kokurikulum adalah penting bagi...",
+          "o": [
+            "Mendapat cuti tambahan selepas waktu persekolahan",
+            "Memenuhi dasar pendidikan dan Pentaksiran Aktiviti Jasmani, Sukan dan Kokurikulum (PAJSK)",
+            "Menggantikan pembelajaran di dalam bilik darjah",
+            "Meningkatkan markah mata pelajaran teras sahaja"
+          ],
+          "a": 1,
+          "x": "Ketiga-tiga komponen wajib disertai setiap murid bagi pemenuhan dasar pendidikan dan PAJSK."
+        },
+        {
+          "q": "Seorang murid menghasilkan projek inovasi dan menyertai pertandingan kuiz melalui kelabnya. Komponen kokurikulum yang terlibat ialah...",
+          "o": [
+            "Unit Beruniform",
+            "Sukan dan Permainan",
+            "Kelab dan Persatuan",
+            "Perkhidmatan Komuniti"
+          ],
+          "a": 2,
+          "x": "Projek inovasi dan pertandingan kuiz merupakan aktiviti Kelab dan Persatuan."
+        },
+        {
+          "q": "Akta Pendidikan 1996 (Akta 550) mengiktiraf kegiatan kokurikulum sebagai...",
+          "o": [
+            "Aktiviti pilihan yang hanya diadakan di sekolah berasrama",
+            "Program tambahan yang tidak berkaitan dengan kurikulum",
+            "Aktiviti yang hanya dilaksanakan di peringkat universiti",
+            "Wajib dilaksanakan di semua sekolah kerajaan dan bantuan kerajaan"
+          ],
+          "a": 3,
+          "x": "Akta Pendidikan 1996 (Akta 550) mengiktiraf kegiatan kokurikulum sebagai wajib dilaksanakan di semua sekolah kerajaan dan bantuan kerajaan."
+        },
+        {
+          "q": "[P.U.(A) 531] Peraturan-Peraturan Pendidikan (Kurikulum Kebangsaan) 1997 menetapkan bahawa...",
+          "o": [
+            "Kokurikulum ialah sebahagian daripada Kurikulum Kebangsaan",
+            "Persatuan sekolah ditubuhkan di bawah kuasa ibu bapa",
+            "Kokurikulum hanya dilaksanakan di sekolah menengah",
+            "Peperiksaan awam dijalankan oleh pihak swasta"
+          ],
+          "a": 0,
+          "x": "Peraturan-Peraturan Pendidikan (Kurikulum Kebangsaan) 1997 menetapkan kokurikulum sebagai bahagian daripada Kurikulum Kebangsaan."
+        },
+        {
+          "q": "[P.U.(A) 196] Peraturan-Peraturan Pendidikan (Persatuan Sekolah) 1998 memberi kuasa kepada Pengetua/Guru Besar untuk...",
+          "o": [
+            "Melantik guru penasihat daripada kalangan ibu bapa",
+            "Menubuh, mengurus dan membatalkan persatuan sekolah",
+            "Menukar kurikulum kebangsaan mengikut kehendak sekolah",
+            "Membatalkan pendaftaran semua unit kokurikulum kebangsaan"
+          ],
+          "a": 1,
+          "x": "P.U.(A) 196 memberi kuasa kepada Pengetua/Guru Besar untuk menubuh, mengurus dan membatalkan persatuan sekolah."
+        },
+        {
+          "q": "Dasar 1Murid 1Sukan (1M1S) mewajibkan setiap murid...",
+          "o": [
+            "Menyertai semua pertandingan peringkat kebangsaan",
+            "Menyertai sukan hanya jika dipilih oleh jurulatih",
+            "Menyertai sekurang-kurangnya satu aktiviti sukan",
+            "Menyertai satu unit beruniform sahaja"
+          ],
+          "a": 2,
+          "x": "Dasar 1Murid 1Sukan mewajibkan setiap murid menyertai sekurang-kurangnya satu aktiviti sukan."
+        },
+        {
+          "q": "PAJSK ialah singkatan bagi...",
+          "o": [
+            "Pentaksiran Akademik Jasmani Sekolah Kebangsaan",
+            "Program Aktiviti Jasmani Sekolah dan Komuniti",
+            "Pertandingan Aktiviti Jasmani dan Sukan Kebangsaan",
+            "Pentaksiran Aktiviti Jasmani, Sukan dan Kokurikulum"
+          ],
+          "a": 3,
+          "x": "PAJSK bermaksud Pentaksiran Aktiviti Jasmani, Sukan dan Kokurikulum."
+        },
+        {
+          "q": "Markah kokurikulum melalui PAJSK menjadi syarat kemasukan ke IPTA sebanyak...",
+          "o": [
+            "10%",
+            "5%",
+            "20%",
+            "30%"
+          ],
+          "a": 0,
+          "x": "Dasar PAJSK menyatakan markah kokurikulum menyumbang 10% sebagai syarat kemasukan ke IPTA."
+        },
+        {
+          "q": "SPI Bil. 1/1985 berkaitan dengan...",
+          "o": [
+            "Peruntukan waktu kegiatan kokurikulum",
+            "Penubuhan Jawatankuasa Bimbingan Pelajar Sekolah (JBPS)",
+            "Penubuhan sekolah sebagai institusi masyarakat",
+            "Penubuhan persatuan sekolah"
+          ],
+          "a": 1,
+          "x": "SPI Bil. 1/1985 menyatakan penubuhan Jawatankuasa Bimbingan Pelajar Sekolah (JBPS)."
+        },
+        {
+          "q": "SPI Bil. 4/1985 berkaitan dengan...",
+          "o": [
+            "Penubuhan Jawatankuasa Bimbingan Pelajar Sekolah",
+            "Peruntukan waktu kegiatan kokurikulum",
+            "Penubuhan Sekolah sebagai Institusi Masyarakat",
+            "Pelaksanaan Dasar 1Murid 1Sukan"
+          ],
+          "a": 2,
+          "x": "SPI Bil. 4/1985 menyatakan penubuhan sekolah sebagai Institusi Masyarakat."
+        },
+        {
+          "q": "SPI Bil. 2/2007 berkaitan dengan...",
+          "o": [
+            "Penubuhan Jawatankuasa Bimbingan Pelajar Sekolah",
+            "Penubuhan sekolah sebagai institusi masyarakat",
+            "Pentaksiran Aktiviti Jasmani, Sukan dan Kokurikulum",
+            "Peruntukan waktu untuk kegiatan kokurikulum di sekolah rendah dan menengah"
+          ],
+          "a": 3,
+          "x": "SPI Bil. 2/2007 ialah Peruntukan Waktu untuk Kegiatan Kokurikulum di Sekolah Rendah dan Menengah."
+        },
+        {
+          "q": "Menurut peraturan am kokurikulum, penyertaan dalam aktiviti kokurikulum adalah...",
+          "o": [
+            "Wajib bagi semua murid sekolah",
+            "Pilihan bagi murid tahun satu hingga tiga",
+            "Terhad kepada murid yang cemerlang akademik",
+            "Hanya wajib bagi ahli jawatankuasa persatuan"
+          ],
+          "a": 0,
+          "x": "Peraturan am kewajipan penyertaan menetapkan penyertaan adalah wajib bagi semua murid sekolah."
+        },
+        {
+          "q": "Menurut peraturan am keselamatan dan pengawasan, aktiviti kokurikulum mestilah diselia oleh...",
+          "o": [
+            "Murid senior tanpa kehadiran guru",
+            "Guru penasihat bertauliah dengan mengutamakan keselamatan dan kebajikan murid",
+            "Ibu bapa yang bertugas secara sukarela sahaja",
+            "Pihak luar tanpa pemantauan pihak sekolah"
+          ],
+          "a": 1,
+          "x": "Aktiviti mesti diselia oleh guru penasihat bertauliah yang mengutamakan keselamatan dan kebajikan murid."
+        },
+        {
+          "q": "Antara perkara yang ditekankan dalam peraturan keselamatan dan pengawasan kokurikulum ialah...",
+          "o": [
+            "Yuran keahlian yang tinggi dan pakaian seragam baharu",
+            "Pertandingan yang diadakan tanpa sebarang peraturan",
+            "Surat kebenaran ibu bapa, perlindungan insurans dan nisbah guru-murid yang sesuai",
+            "Penyertaan murid tanpa pengetahuan ibu bapa"
+          ],
+          "a": 2,
+          "x": "Keselamatan dan pengawasan menekankan surat kebenaran ibu bapa, perlindungan insurans dan nisbah guru-murid yang sesuai."
+        },
+        {
+          "q": "Seorang guru membawa murid ke pertandingan luar tanpa surat kebenaran ibu bapa dan perlindungan insurans. Tindakan ini...",
+          "o": [
+            "Dibenarkan kerana pertandingan diadakan di luar sekolah",
+            "Dibenarkan selagi murid memberi persetujuan lisan",
+            "Tidak berkaitan dengan peraturan kokurikulum",
+            "Melanggar peraturan keselamatan dan pengawasan kokurikulum"
+          ],
+          "a": 3,
+          "x": "Aktiviti kokurikulum memerlukan surat kebenaran ibu bapa dan perlindungan insurans demi keselamatan murid."
+        },
+        {
+          "q": "Dasar PAJSK menjadikan pencapaian kokurikulum sebagai...",
+          "o": [
+            "Syarat kemasukan ke IPTA dengan 10% markah kokurikulum",
+            "Syarat kemasukan ke IPTA dengan 50% markah kokurikulum",
+            "Ganjaran kewangan kepada murid cemerlang",
+            "Pengganti peperiksaan akhir tahun"
+          ],
+          "a": 0,
+          "x": "PAJSK dikaitkan dengan syarat kemasukan ke IPTA sebanyak 10% markah kokurikulum."
+        },
+        {
+          "q": "Pendaftaran pertubuhan di sekolah tertakluk kepada P.U.(A) 196 di bawah kuasa mutlak...",
+          "o": [
+            "Ketua Murid",
+            "Pengetua atau Guru Besar",
+            "Pengerusi Persatuan",
+            "Ketua Jabatan Pendidikan Daerah"
+          ],
+          "a": 1,
+          "x": "Pendaftaran pertubuhan di sekolah tertakluk kepada P.U.(A) 196 di bawah kuasa mutlak Pengetua atau Guru Besar."
+        },
+        {
+          "q": "Antara berikut, yang manakah contoh unit kokurikulum yang mempunyai badan induk?",
+          "o": [
+            "Kelab Bahasa, Kelab Kerjaya dan Kelab Inovasi",
+            "Kelab Catur, Kelab Debat dan Kelab Alam Sekitar",
+            "Pengakap, BSMM, St. John Ambulans dan KAPA",
+            "Kelab Pengguna, Kelab Seni dan Kelab Muzik"
+          ],
+          "a": 2,
+          "x": "Pengakap, BSMM, St. John Ambulans dan KAPA ialah contoh unit yang mempunyai badan induk."
+        },
+        {
+          "q": "Antara berikut, yang manakah contoh unit kokurikulum yang TIDAK mempunyai badan induk?",
+          "o": [
+            "Pengakap dan Pandu Puteri",
+            "BSMM dan St. John Ambulans",
+            "KAPA dan Kadet Remaja Sekolah",
+            "Kelab Bahasa, Kelab Kerjaya dan Kelab Inovasi"
+          ],
+          "a": 3,
+          "x": "Kelab Bahasa, Kelab Kerjaya dan Kelab Inovasi ialah contoh unit yang tidak mempunyai badan induk."
+        },
+        {
+          "q": "Langkah pertama dalam prosedur penubuhan unit yang mempunyai badan induk ialah...",
+          "o": [
+            "Perbincangan awal dengan pentadbir sekolah (Pengetua/Guru Besar/GPK Kokurikulum)",
+            "Mengadakan Mesyuarat Agung Penaja",
+            "Membayar yuran pendaftaran kepada badan induk",
+            "Menghantar senarai AJK kepada badan induk negeri"
+          ],
+          "a": 0,
+          "x": "Prosedur bermula dengan perbincangan awal bersama pentadbir sekolah."
+        },
+        {
+          "q": "Selepas perbincangan awal, langkah seterusnya bagi penubuhan unit yang mempunyai badan induk ialah...",
+          "o": [
+            "Mengadakan Mesyuarat Agung Penaja",
+            "Memohon borang pendaftaran dan syarat daripada badan induk (daerah/negeri)",
+            "Menghantar permohonan rasmi terus kepada Kementerian",
+            "Melantik AJK murid secara terus tanpa borang"
+          ],
+          "a": 1,
+          "x": "Langkah kedua ialah mendapatkan borang pendaftaran dan syarat daripada badan induk."
+        },
+        {
+          "q": "Dalam prosedur unit yang mempunyai badan induk, mengapakah borang badan induk diisi dan yuran dibayar (jika ada)?",
+          "o": [
+            "Untuk membatalkan pendaftaran unit sedia ada",
+            "Untuk melantik guru penasihat baharu",
+            "Untuk mendapatkan Sijil Tauliah/Pendaftaran rasmi",
+            "Untuk memohon peruntukan kewangan daripada NGO"
+          ],
+          "a": 2,
+          "x": "Borang yang lengkap dan yuran membolehkan unit memperoleh Sijil Tauliah/Pendaftaran rasmi."
+        },
+        {
+          "q": "Langkah terakhir dalam prosedur penubuhan unit yang mempunyai badan induk ialah...",
+          "o": [
+            "Mengisi borang pendaftaran badan induk",
+            "Mendapatkan kelulusan Ketua Murid",
+            "Memohon surat kebenaran ibu bapa",
+            "Mengadakan Mesyuarat Agung Penaja untuk melantik AJK murid dan merancang takwim/aktiviti tahunan"
+          ],
+          "a": 3,
+          "x": "Langkah akhir ialah Mesyuarat Agung Penaja: melantik AJK murid serta merancang takwim dan aktiviti tahunan."
+        },
+        {
+          "q": "Langkah pertama dalam prosedur penubuhan unit yang TIDAK mempunyai badan induk ialah...",
+          "o": [
+            "Jawatankuasa Penaja menghantar surat permohonan berserta draf tujuan dan aktiviti kepada Pengetua/Guru Besar",
+            "Mengadakan Mesyuarat Agung Tahunan",
+            "Membayar yuran pendaftaran kepada badan induk negeri",
+            "Menghantar senarai AJK kepada Ketua Jabatan Pendidikan"
+          ],
+          "a": 0,
+          "x": "Unit tanpa badan induk bermula dengan surat permohonan berserta draf tujuan dan aktiviti daripada Jawatankuasa Penaja."
+        },
+        {
+          "q": "Dalam prosedur unit tanpa badan induk, apakah dokumen yang dikeluarkan oleh Pengetua/Guru Besar selepas meneliti permohonan?",
+          "o": [
+            "Sijil Tauliah Badan Induk",
+            "Surat Kelulusan Penubuhan",
+            "Surat Kebenaran Ibu Bapa",
+            "Sijil Penghargaan Kokurikulum"
+          ],
+          "a": 1,
+          "x": "Selepas meneliti permohonan, Pengetua/Guru Besar mengeluarkan Surat Kelulusan Penubuhan."
+        },
+        {
+          "q": "Apakah tujuan Mesyuarat Agung Penaja bagi unit yang tidak mempunyai badan induk?",
+          "o": [
+            "Menentukan kadar yuran badan induk daerah",
+            "Memohon Sijil Tauliah daripada badan induk negeri",
+            "Melantik AJK dan membentangkan draf perlembagaan serta peraturan",
+            "Menukar sukatan pelajaran sekolah"
+          ],
+          "a": 2,
+          "x": "Mesyuarat Agung Penaja melantik AJK serta membentang draf perlembagaan dan peraturan unit."
+        },
+        {
+          "q": "Selepas Mesyuarat Agung Penaja unit tanpa badan induk, setiausaha perlu menghantar apa kepada Pengetua/Guru Besar?",
+          "o": [
+            "Borang pendaftaran badan induk dan resit yuran",
+            "Surat permohonan cuti persekolahan",
+            "Buku akaun kewangan sekolah",
+            "Surat pengesahan perlembagaan dan senarai AJK"
+          ],
+          "a": 3,
+          "x": "Setiausaha menghantar surat pengesahan perlembagaan dan senarai AJK kepada Pengetua/Guru Besar."
+        },
+        {
+          "q": "Siapakah yang mempunyai kuasa meluluskan dan mengesahkan penubuhan semua unit kokurikulum di sekolah?",
+          "o": [
+            "Pengetua atau Guru Besar",
+            "Guru penasihat unit",
+            "Pengerusi kelab",
+            "Ketua Murid sekolah"
+          ],
+          "a": 0,
+          "x": "Pengetua atau Guru Besar mempunyai kuasa meluluskan dan mengesahkan penubuhan semua unit kokurikulum sekolah."
+        },
+        {
+          "q": "Setiap unit kokurikulum WAJIB mempunyai perlembagaan bertulis yang disahkan oleh...",
+          "o": [
+            "Pengerusi unit",
+            "Pengetua atau Guru Besar",
+            "Ketua Murid",
+            "Setiausaha kokurikulum daerah"
+          ],
+          "a": 1,
+          "x": "Setiap unit kokurikulum wajib mempunyai perlembagaan bertulis yang disahkan oleh Pengetua/Guru Besar."
+        },
+        {
+          "q": "Kandungan perlembagaan 'Nama & Alamat' merujuk kepada...",
+          "o": [
+            "Senarai nama semua ahli dan jawatan mereka",
+            "Alamat rumah guru penasihat dan pengerusi",
+            "Nama rasmi dan alamat berdaftar kelab/persatuan di sekolah",
+            "Nama sekolah dan alamat pejabat pendidikan daerah"
+          ],
+          "a": 2,
+          "x": "Nama & Alamat bermaksud nama rasmi dan alamat berdaftar kelab/persatuan di sekolah."
+        },
+        {
+          "q": "Kandungan perlembagaan 'Matlamat & Objektif' menerangkan...",
+          "o": [
+            "Senarai yuran tahunan dan sumber kewangan",
+            "Tatacara meminda klausa perlembagaan",
+            "Susunan tempat duduk dalam mesyuarat agung",
+            "Tujuan penubuhan serta hala tuju aktiviti unit"
+          ],
+          "a": 3,
+          "x": "Matlamat & Objektif menerangkan tujuan penubuhan serta hala tuju aktiviti unit."
+        },
+        {
+          "q": "Klausa 'Keahlian Murid' dalam perlembagaan merangkumi...",
+          "o": [
+            "Syarat menjadi ahli, hak suara dan tanggungjawab ahli",
+            "Kadar yuran dan had perbelanjaan tahunan",
+            "Nama dan alamat berdaftar persatuan",
+            "Tatacara pembubaran persatuan"
+          ],
+          "a": 0,
+          "x": "Keahlian Murid merangkumi syarat menjadi ahli, hak suara dan tanggungjawab ahli."
+        },
+        {
+          "q": "Antara jawatan yang tersenarai dalam struktur jawatankuasa perlembagaan persatuan sekolah ialah...",
+          "o": [
+            "Pengarah, Timbalan Pengarah dan Pegawai Kewangan",
+            "Pengerusi, Naib Pengerusi, Setiausaha, Bendahari dan AJK",
+            "Ketua Murid, Penolong Ketua Murid dan Pengawas",
+            "Guru Besar, Pengetua dan Penyelia Petang"
+          ],
+          "a": 1,
+          "x": "Struktur jawatankuasa terdiri daripada Pengerusi, Naib Pengerusi, Setiausaha, Bendahari dan AJK."
+        },
+        {
+          "q": "Kandungan perlembagaan 'Bidang Tugas AJK' merujuk kepada...",
+          "o": [
+            "Senarai aktiviti tahunan yang akan dijalankan",
+            "Bilangan murid yang layak menjadi ahli",
+            "Pembahagian tugas dan tanggungjawab setiap pemegang jawatan",
+            "Tarikh dan tempat Mesyuarat Agung Tahunan"
+          ],
+          "a": 2,
+          "x": "Bidang Tugas AJK ialah pembahagian tugas dan tanggungjawab setiap pemegang jawatan."
+        },
+        {
+          "q": "Perkara yang merangkumi sumber kewangan, kadar yuran, had perbelanjaan dan audit dalam perlembagaan ialah...",
+          "o": [
+            "Peraturan Mesyuarat",
+            "Tatacara Pindaan",
+            "Peraturan Am & Disiplin",
+            "Pengurusan Kewangan & Yuran"
+          ],
+          "a": 3,
+          "x": "Pengurusan Kewangan & Yuran merangkumi sumber kewangan, kadar yuran, had perbelanjaan dan audit."
+        },
+        {
+          "q": "Antara berikut, yang manakah termasuk dalam 'Peraturan Mesyuarat' perlembagaan?",
+          "o": [
+            "Mesyuarat Agung Tahunan (AGM), Mesyuarat AJK dan kuorum wajib",
+            "Kadar yuran dan sumber kewangan persatuan",
+            "Nama rasmi dan alamat berdaftar persatuan",
+            "Kuasa dan tatacara pembubaran persatuan"
+          ],
+          "a": 0,
+          "x": "Peraturan Mesyuarat merangkumi Mesyuarat Agung Tahunan (AGM), Mesyuarat AJK dan kuorum wajib."
+        },
+        {
+          "q": "Klausa perlembagaan yang mengatur kuasa, sebab dan tatacara pembubaran persatuan ialah...",
+          "o": [
+            "Bidang Tugas AJK",
+            "Pembubaran Persatuan",
+            "Keahlian Murid",
+            "Matlamat & Objektif"
+          ],
+          "a": 1,
+          "x": "Pembubaran Persatuan mengatur kuasa, sebab dan tatacara pembubaran persatuan."
+        },
+        {
+          "q": "Susunan prosedur pindaan perlembagaan yang betul ialah...",
+          "o": [
+            "Dikemukakan kepada Pengetua/Guru Besar → terus dikuatkuasakan → dibentang dalam Mesyuarat Agung",
+            "Diluluskan oleh Pengerusi → dikuatkuasakan → dimaklumkan kepada ahli",
+            "Cadangan pindaan → dibentang dan diluluskan dalam Mesyuarat Agung → dikemukakan secara bertulis kepada Pengetua/Guru Besar → kelulusan rasmi dan dikuatkuasakan",
+            "Dibentang dalam Mesyuarat AJK → terus dikuatkuasakan tanpa kelulusan Pengetua/Guru Besar"
+          ],
+          "a": 2,
+          "x": "Pindaan perlu dibentang dan diluluskan dalam Mesyuarat Agung, dikemukakan secara bertulis kepada Pengetua/Guru Besar, kemudian dikuatkuasakan setelah kelulusan rasmi."
+        },
+        {
+          "q": "Sebarang pindaan perlembagaan mesti...",
+          "o": [
+            "Diluluskan oleh guru penasihat sahaja tanpa mesyuarat",
+            "Dikuatkuasakan serta-merta selepas cadangan dikemukakan",
+            "Disembunyikan daripada pengetahuan ahli persatuan",
+            "Diluluskan dalam Mesyuarat Agung dan dikemukakan secara bertulis kepada Pengetua/Guru Besar untuk kelulusan rasmi"
+          ],
+          "a": 3,
+          "x": "Sebarang pindaan mesti diluluskan dalam Mesyuarat Agung dan dikemukakan secara bertulis kepada Pengetua/Guru Besar untuk kelulusan rasmi sebelum dikuatkuasakan."
+        },
+        {
+          "q": "Antara berikut, yang manakah BUKAN tugas umum guru penasihat kokurikulum?",
+          "o": [
+            "Mengambil alih sepenuhnya tugas yang diamanahkan kepada murid",
+            "Memastikan mesyuarat agung diadakan",
+            "Membimbing AJK merancang takwim tahunan",
+            "Merekod kehadiran dan markah PAJSK murid"
+          ],
+          "a": 0,
+          "x": "Guru penasihat membimbing dan memantau, bukan mengambil alih sepenuhnya tugas murid."
+        },
+        {
+          "q": "Antara tugas khusus guru penasihat Unit Beruniform ialah...",
+          "o": [
+            "Memilih dan melatih pasukan sekolah untuk kejohanan MSSD/MSSN/MSSM",
+            "Memastikan protokol pemakaian seragam, kawad kaki, silibus ujian kenaikan pangkat badan induk dan pengurusan perkhemahan",
+            "Membimbing projek inovasi dan pertandingan bahas",
+            "Mengurus kantin sekolah dan koperasi murid"
+          ],
+          "a": 1,
+          "x": "Tugas khusus Unit Beruniform meliputi protokol pemakaian seragam, kawad kaki, silibus ujian kenaikan pangkat dan pengurusan perkhemahan."
+        },
+        {
+          "q": "Antara tugas khusus guru penasihat Sukan dan Permainan ialah...",
+          "o": [
+            "Mengurus silibus ujian kenaikan pangkat badan induk",
+            "Membimbing projek inovasi dan pameran kelab",
+            "Pemilihan dan latihan pasukan sekolah serta mengurus penyertaan kejohanan MSSD/MSSN/MSSM",
+            "Menyusun perlembagaan unit beruniform"
+          ],
+          "a": 2,
+          "x": "Guru penasihat Sukan dan Permainan memilih serta melatih pasukan sekolah dan mengurus penyertaan kejohanan MSSD/MSSN/MSSM."
+        },
+        {
+          "q": "Antara tugas khusus guru penasihat Kelab dan Persatuan ialah...",
+          "o": [
+            "Mengurus protokol pemakaian seragam dan kawad kaki",
+            "Melatih pasukan sukan untuk kejohanan peringkat negeri",
+            "Menguruskan perkhemahan tahunan unit beruniform",
+            "Membimbing projek inovasi, pertandingan koakademik seperti bahas, kuiz dan pameran, serta mengukuhkan kemahiran insaniah dan kepimpinan"
+          ],
+          "a": 3,
+          "x": "Tugas khusus Kelab dan Persatuan termasuk membimbing projek inovasi, pertandingan koakademik dan kemahiran insaniah serta kepimpinan."
+        },
+        {
+          "q": "Strategi utama guru penasihat dalam melaksanakan aktiviti kokurikulum ialah...",
+          "o": [
+            "Berpusatkan murid — guru bertindak sebagai fasilitator dan mentor, bukan mengambil alih tugas murid",
+            "Berpusatkan guru — semua keputusan dan tugasan dibuat oleh guru",
+            "Berpusatkan pentadbir — murid hanya menerima arahan",
+            "Berpusatkan ibu bapa — ibu bapa mengurus semua aktiviti"
+          ],
+          "a": 0,
+          "x": "Strategi utama ialah berpusatkan murid: guru sebagai fasilitator dan mentor, bukan mengambil alih tugas murid."
+        },
+        {
+          "q": "Pendekatan yang menekankan latihan berperingkat daripada asas ke lanjutan dalam pelaksanaan kokurikulum ialah...",
+          "o": [
+            "Pengalaman (Experiential)",
+            "Pembangunan Kemahiran",
+            "Kolaboratif",
+            "Berpusatkan Guru"
+          ],
+          "a": 1,
+          "x": "Pendekatan Pembangunan Kemahiran memberi latihan berperingkat daripada asas ke lanjutan."
+        },
+        {
+          "q": "Pendekatan 'Kolaboratif' dalam pelaksanaan kokurikulum menekankan...",
+          "o": [
+            "Latihan berperingkat daripada asas ke lanjutan",
+            "Pembelajaran melalui pengalaman langsung seperti perkhemahan",
+            "Kerjasama dengan komuniti, alumni dan agensi luar",
+            "Pembelajaran secara hafalan dan ceramah sehala"
+          ],
+          "a": 2,
+          "x": "Pendekatan Kolaboratif menekankan kerjasama dengan komuniti, alumni dan agensi luar."
+        },
+        {
+          "q": "Antara berikut, yang manakah kaedah pelaksanaan aktiviti kokurikulum?",
+          "o": [
+            "Ceramah sehala tanpa penglibatan murid",
+            "Hafalan perlembagaan secara berulang",
+            "Penyalinan nota oleh guru untuk murid",
+            "Pembelajaran Berasaskan Projek (PBL), simulasi dan main peranan, bengkel kemahiran, lawatan sambil belajar dan pertandingan dalaman"
+          ],
+          "a": 3,
+          "x": "Kaedah pelaksanaan termasuk PBL, simulasi dan main peranan, bengkel kemahiran, lawatan sambil belajar dan pertandingan dalaman."
+        },
+        {
+          "q": "Kod etika guru penasihat 'Integriti & Akauntabiliti' menekankan...",
+          "o": [
+            "Menguruskan kutipan wang, derma dan harta benda persatuan dengan jujur serta mematuhi tatacara kewangan sekolah",
+            "Mengutamakan keselamatan dan kebajikan murid sepanjang aktiviti",
+            "Menjadi suri teladan dari segi sahsiah dan penampilan",
+            "Memilih pasukan tanpa mengambil kira keupayaan murid"
+          ],
+          "a": 0,
+          "x": "Integriti & Akauntabiliti menekankan pengurusan kutipan wang, derma dan harta benda persatuan dengan jujur serta pematuhan tatacara kewangan sekolah."
+        },
+        {
+          "q": "Kod etika 'Tanggungjawab terhadap Murid' dan 'Profesionalisme' guru penasihat menekankan...",
+          "o": [
+            "Mengutamakan kepentingan peribadi dan memilih murid kegemaran sahaja",
+            "Mengutamakan keselamatan, kebajikan dan kesihatan murid, bersikap adil tanpa pilih kasih, mematuhi jadual perjumpaan dan menjadi suri teladan",
+            "Membenarkan murid menguruskan kewangan tanpa rekod",
+            "Mengabaikan jadual perjumpaan jika tiada guru lain hadir"
+          ],
+          "a": 1,
+          "x": "Guru penasihat perlu adil tanpa pilih kasih, mengutamakan keselamatan dan kebajikan murid, mematuhi jadual perjumpaan serta menjadi suri teladan."
         }
       ]
     },

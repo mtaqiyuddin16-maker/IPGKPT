@@ -192,6 +192,7 @@
     weekQuizQuestionScreen: document.getElementById("week-quiz-question-screen"),
     weekQuizResultScreen: document.getElementById("week-quiz-result-screen"),
     weekQuizQNum: document.getElementById("week-quiz-qcur"),
+    weekQuizQTotal: document.getElementById("week-quiz-qtotal"),
     weekQuizQuestion: document.getElementById("week-quiz-question"),
     weekQuizOptions: document.getElementById("week-quiz-options"),
     weekQuizTime: document.getElementById("week-quiz-time"),
@@ -1686,7 +1687,7 @@
     }
   }
 
-  const weekQuizState = { pool: [], currentSet: [], current: 0, score: 0, timeLeft: 20, timer: null, answered: false, bound: false };
+  const weekQuizState = { pool: [], count: 10, remaining: [], currentSet: [], current: 0, score: 0, timeLeft: 20, timer: null, answered: false, bound: false };
 
   function weekQuizShuffle(array) {
     const shuffled = array.slice();
@@ -1811,7 +1812,7 @@
   function weekQuizShowResult() {
     weekQuizStopTimer();
     weekQuizShowScreen("result");
-    const total = weekQuizState.currentSet.length || 10;
+    const total = weekQuizState.currentSet.length || weekQuizState.count || 10;
     if (els.weekQuizScore) els.weekQuizScore.textContent = weekQuizState.score + " / " + total;
     const pct = Math.round((weekQuizState.score / total) * 100);
     if (els.weekQuizResultTitle && els.weekQuizResultMsg) {
@@ -1828,9 +1829,26 @@
     }
   }
 
+  function weekQuizPickSet() {
+    const pool = weekQuizState.pool;
+    const count = Math.min(Math.max(1, weekQuizState.count || 10), pool.length);
+    let remaining = weekQuizState.remaining;
+    if (remaining.length < count) {
+      // Bina semula bakti daripada soalan yang belum digunakan; elak set sebelumnya jika boleh.
+      const previous = new Set(weekQuizState.currentSet);
+      const fresh = pool.filter((item) => !previous.has(item));
+      remaining = weekQuizShuffle(fresh.length >= count ? fresh : pool);
+    }
+    const picked = remaining.slice(0, count);
+    weekQuizState.remaining = remaining.slice(count);
+    return picked;
+  }
+
   function weekQuizBegin() {
     if (!weekQuizState.pool.length) return;
-    weekQuizState.currentSet = weekQuizShuffle(weekQuizState.pool).slice(0, 10);
+    const picked = weekQuizPickSet();
+    weekQuizState.currentSet = picked;
+    if (els.weekQuizQTotal) els.weekQuizQTotal.textContent = picked.length;
     weekQuizState.current = 0;
     weekQuizState.score = 0;
     weekQuizState.timeLeft = 20;
@@ -1844,15 +1862,20 @@
     const pool = (Array.isArray(week.quiz) ? week.quiz : []).filter(
       (item) => item && item.q && Array.isArray(item.o) && item.o.length >= 2
     );
+    const requested = Math.round(Number(week.quizCount));
+    const count = pool.length ? Math.min(Math.max(1, Number.isFinite(requested) && requested > 0 ? requested : 10), pool.length) : 0;
     weekQuizState.pool = pool;
+    weekQuizState.count = count || 10;
+    weekQuizState.remaining = [];
     weekQuizState.currentSet = [];
     weekQuizState.current = 0;
     weekQuizState.score = 0;
+    if (els.weekQuizQTotal) els.weekQuizQTotal.textContent = count || 10;
     if (els.weekQuiz) els.weekQuiz.hidden = !pool.length;
     if (!pool.length) return;
     if (els.weekQuizTitle) els.weekQuizTitle.textContent = `Kuiz Minggu ${num}: ${week.title || ""}`;
     if (els.weekQuizText) {
-      els.weekQuizText.textContent = `10 soalan dipilih secara rawak daripada bank ${pool.length} soalan minggu ini. Setiap soalan diberi masa 20 saat. Klik Jawab Semula selepas tamat untuk set soalan rawak yang baharu.`;
+      els.weekQuizText.textContent = `${count} soalan dipilih secara rawak daripada bank ${pool.length} soalan minggu ini. Setiap soalan diberi masa 20 saat. Klik Jawab Semula selepas tamat untuk set baharu daripada baki bank.`;
     }
     weekQuizShowScreen("intro");
     if (!weekQuizState.bound) {

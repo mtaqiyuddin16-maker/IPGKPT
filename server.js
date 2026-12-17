@@ -326,6 +326,7 @@ function cleanWeeks(value) {
       mindmapCaption: text(week && week.mindmapCaption, 200),
       video: imageUrl(week && week.video),
       slides: imageUrl(week && week.slides),
+      quizCount: Math.min(100, Math.max(1, Math.round(Number(week && week.quizCount) || 10))),
       galleryTitle: text(week && week.galleryTitle, 200),
       gallery: (Array.isArray(week && week.gallery) ? week.gallery : [])
         .slice(0, 12)
@@ -339,7 +340,7 @@ function cleanWeeks(value) {
         heading: text(item && item.heading, 200),
         body: text(item && item.body, 1500),
       })),
-      quiz: (Array.isArray(week && week.quiz) ? week.quiz : []).slice(0, 60).map((item) => {
+      quiz: (Array.isArray(week && week.quiz) ? week.quiz : []).slice(0, 100).map((item) => {
         const opts = (Array.isArray(item && item.o) ? item.o : []).slice(0, 4).map((opt) => text(opt, 200));
         const rawAnswer = Number(item && item.a);
         const answer = Number.isFinite(rawAnswer) ? Math.min(3, Math.max(0, Math.round(rawAnswer))) : 0;
