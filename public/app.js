@@ -15,7 +15,7 @@
   const SITE_PREFIX = PUBLIC_IDX >= 0 ? RAW_PATH.slice(0, PUBLIC_IDX + 7) : "";
   const PATH = (PUBLIC_IDX >= 0 ? RAW_PATH.slice(PUBLIC_IDX + 7) : RAW_PATH).replace(/\/+$/, "") || "/";
   const WEEK_MATCH = PATH.match(
-    /^\/kursus\/(pedagogi-sekolah-rendah|pengajian-pendidikan-inklusif|kurikulum-sekolah-rendah|psikologi-pendidikan)\/minggu-(\d{1,2})$/
+    /^\/kursus\/(pedagogi-sekolah-rendah|pengajian-pendidikan-inklusif|kurikulum-sekolah-rendah|psikologi-pendidikan|pengurusan-kokurikulum)\/minggu-(\d{1,2})$/
   );
   const WEEK_COURSE = WEEK_MATCH
     ? WEEK_MATCH[1].startsWith("pengajian")
@@ -24,11 +24,21 @@
         ? "kurikulum"
         : WEEK_MATCH[1].startsWith("psikologi")
           ? "psikologi"
-          : "pedagogi"
+          : WEEK_MATCH[1].startsWith("pengurusan")
+            ? "kokurikulum"
+            : "pedagogi"
     : null;
   const WEEK = WEEK_MATCH ? Number(WEEK_MATCH[2]) : null;
   const WEEK_CFG =
-    WEEK_COURSE === "psikologi"
+    WEEK_COURSE === "kokurikulum"
+      ? {
+          key: "kokurikulumWeeks",
+          base: "/kursus/pengurusan-kokurikulum",
+          name: "Pengurusan Kokurikulum",
+          code: "MPU7011",
+          anchor: "minggu-kokurikulum",
+        }
+      : WEEK_COURSE === "psikologi"
       ? {
           key: "psikologiWeeks",
           base: "/kursus/psikologi-pendidikan",
@@ -75,7 +85,9 @@
             ? "kurikulum"
             : PATH.startsWith("/kursus/psikologi-pendidikan")
               ? "psikologi"
-              : PATH.startsWith("/kursus/sejarah-pendidikan-malaysia")
+              : PATH.startsWith("/kursus/pengurusan-kokurikulum")
+                ? "kokurikulum"
+                : PATH.startsWith("/kursus/sejarah-pendidikan-malaysia")
             ? "sejarah"
             : PATH.startsWith("/game")
               ? "game"
@@ -88,7 +100,7 @@
                 : "home";
 
   function courseOf(item) {
-    return item && (item.course === "pedagogi" || item.course === "kurikulum" || item.course === "psikologi") ? item.course : "sejarah";
+    return item && (item.course === "pedagogi" || item.course === "kurikulum" || item.course === "psikologi" || item.course === "kokurikulum") ? item.course : "sejarah";
   }
 
   function readEditorName() {
@@ -138,6 +150,7 @@
     pedagogiArticles: document.getElementById("pedagogi-articles"),
     kurikulumArticles: document.getElementById("kurikulum-articles"),
     psikologiArticles: document.getElementById("psikologi-articles"),
+    kokurikulumArticles: document.getElementById("kokurikulum-articles"),
     weekMenuList: document.getElementById("kursus-minggu-list"),
     calendar2027: document.getElementById("calendar-2027"),
     calPrev: document.getElementById("cal-prev"),
@@ -156,6 +169,7 @@
     weekMediaActions: document.getElementById("week-media-actions"),
     weekSlidesLink: document.getElementById("week-slides-link"),
     psikologiWeekMenuList: document.getElementById("psikologi-minggu-list"),
+    kokurikulumWeekMenuList: document.getElementById("kokurikulum-minggu-list"),
     weekBreadcrumb: document.getElementById("week-breadcrumb"),
     weekAll: document.getElementById("week-all"),
     weekEyebrow: document.getElementById("week-eyebrow"),
@@ -641,6 +655,9 @@
     if (PAGE === "psikologi" && els.psikologiArticles) {
       renderArticles(content, "psikologi", els.psikologiArticles);
     }
+    if (PAGE === "kokurikulum" && els.kokurikulumArticles) {
+      renderArticles(content, "kokurikulum", els.kokurikulumArticles);
+    }
     if (PAGE === "minggu") renderWeekDetail(content);
     renderWeekMenu(content);
     renderPageTexts(content);
@@ -676,7 +693,7 @@
     if (drop)
       drop.classList.toggle(
         "active",
-        ["courses", "sejarah", "pedagogi", "inklusif", "kurikulum", "psikologi", "minggu"].includes(PAGE)
+        ["courses", "sejarah", "pedagogi", "inklusif", "kurikulum", "psikologi", "kokurikulum", "minggu"].includes(PAGE)
       );
 
     const takwimDrop = document.getElementById("takwim-drop");
@@ -1133,6 +1150,14 @@
     ["psik-ref1-title", "psikologiRefs", "card1Title"], ["psik-ref1-desc", "psikologiRefs", "card1Desc"],
     ["psik-ref2-title", "psikologiRefs", "card2Title"], ["psik-ref2-desc", "psikologiRefs", "card2Desc"],
     ["psik-ref3-title", "psikologiRefs", "card3Title"], ["psik-ref3-desc", "psikologiRefs", "card3Desc"],
+    ["kokurikulum-eyebrow", "kokurikulumBanner", "eyebrow"], ["kokurikulum-heading", "kokurikulumBanner", "title"], ["kokurikulum-lead", "kokurikulumBanner", "lead"],
+    ["kokurikulum-panel-eyebrow", "kokurikulumPanel", "eyebrow"], ["kokurikulum-minggu-heading", "kokurikulumPanel", "title"], ["kokurikulum-panel-lead", "kokurikulumPanel", "lead"],
+    ["kokurikulum-doc-eyebrow", "kokurikulumPanel", "docEyebrow"], ["kokurikulum-doc-title", "kokurikulumPanel", "docTitle"], ["kokurikulum-doc-text", "kokurikulumPanel", "docText"],
+    ["kokurikulum-topik-eyebrow", "kokurikulumTopik", "eyebrow"], ["kokurikulum-topik-heading", "kokurikulumTopik", "title"], ["kokurikulum-topik-lead", "kokurikulumTopik", "lead"],
+    ["kokurikulum-ref-eyebrow", "kokurikulumRefs", "eyebrow"], ["kokurikulum-ref-heading", "kokurikulumRefs", "title"], ["kokurikulum-ref-lead", "kokurikulumRefs", "lead"],
+    ["kok-ref1-title", "kokurikulumRefs", "card1Title"], ["kok-ref1-desc", "kokurikulumRefs", "card1Desc"],
+    ["kok-ref2-title", "kokurikulumRefs", "card2Title"], ["kok-ref2-desc", "kokurikulumRefs", "card2Desc"],
+    ["kok-ref3-title", "kokurikulumRefs", "card3Title"], ["kok-ref3-desc", "kokurikulumRefs", "card3Desc"],
     ["takwim-eyebrow", "takwimBanner", "eyebrow"], ["takwim-heading", "takwimBanner", "title"], ["takwim-lead", "takwimBanner", "lead"],
     ["cal-eyebrow", "takwimCal", "eyebrow"], ["kalender-heading", "takwimCal", "title"], ["cal-lead", "takwimCal", "lead"],
     ["biodata-eyebrow", "biodataHead", "eyebrow"], ["biodata-heading", "biodataHead", "title"], ["biodata-lead", "biodataHead", "lead"],
@@ -1181,7 +1206,7 @@
     add("Pengajian Pendidikan Inklusif (PKUK7043)", "Kursus 03 Inklusif 14 minggu kod PKUK7043 kredit 3 murid berkeperluan khas kelas arus perdana", "/kursus/pengajian-pendidikan-inklusif", "Kursus 03 · Inklusif");
     add("Psikologi Pendidikan (EDUP7023)", "Kursus 04 Psikologi Pendidikan 14 minggu kod EDUP7023 kredit 3 perkembangan murid perbezaan individu personaliti konsep kendiri teori pembelajaran motivasi emosi sosial", "/kursus/psikologi-pendidikan", "Kursus 04 · Psikologi");
     add("Kurikulum Sekolah Rendah (PSRK7013)", "Kursus 05 Kurikulum Sekolah Rendah 14 minggu kod PSRK7013 kredit 3 konsep reka bentuk kurikulum perancangan pengurusan kurikulum bahasa STEM kemanusiaan psikomotor isu cabaran pentaksiran", "/kursus/kurikulum-sekolah-rendah", "Kursus 05 · Kurikulum");
-    add("Pengurusan Kokurikulum (MPU7011)", "Kursus 06 Pengurusan Kokurikulum 14 minggu kod MPU7011 kredit 3 kokurikulum sahsiah bakat kepimpinan akan datang", "/kursus#kursus-kokurikulum", "Kursus 06 · Kokurikulum");
+    add("Pengurusan Kokurikulum (MPU7011)", "Kursus 06 Pengurusan Kokurikulum MPU7011 kredit 3 kokurikulum unit beruniform sukan permainan kelab persatuan guru penasihat pengurusan pentadbiran kewangan PAJSK protokol majlis pertandingan penilaian", "/kursus/pengurusan-kokurikulum", "Kursus 06 · Kokurikulum");
     add("Takwim 2027", "Kalendar Disember 2026 hingga Disember 2027 cuti peristiwa peperiksaan PBS kuliah", "/takwim", "Takwim");
     add("Game Space Shooter", "Permainan game arcade kapal tembak kapal alien level 1 hingga 10 boss mothership power-up shield rapid fire", "/game", "Game");
     const fal = content && content.meta && content.meta.pages ? content.meta.pages.falsafah : null;
@@ -1199,11 +1224,13 @@
             ? "/kursus/kurikulum-sekolah-rendah#kursus-kurikulum-topik"
             : courseOf(article) === "psikologi"
               ? "/kursus/psikologi-pendidikan#kursus-psikologi-topik"
-              : "/kursus/sejarah-pendidikan-malaysia#artikel";
-      add(article.title, `${article.category || ""} ${article.excerpt || ""} ${article.body || ""}`, href, courseOf(article) === "pedagogi" ? "Pedagogi · Topik" : courseOf(article) === "kurikulum" ? "Kurikulum · Topik" : courseOf(article) === "psikologi" ? "Psikologi · Topik" : "Sejarah · Artikel");
+              : courseOf(article) === "kokurikulum"
+                ? "/kursus/pengurusan-kokurikulum#kursus-kokurikulum-topik"
+                : "/kursus/sejarah-pendidikan-malaysia#artikel";
+      add(article.title, `${article.category || ""} ${article.excerpt || ""} ${article.body || ""}`, href, courseOf(article) === "pedagogi" ? "Pedagogi · Topik" : courseOf(article) === "kurikulum" ? "Kurikulum · Topik" : courseOf(article) === "psikologi" ? "Psikologi · Topik" : courseOf(article) === "kokurikulum" ? "Kokurikulum · Topik" : "Sejarah · Artikel");
     });
 
-    const weekBase = { pedagogiWeeks: "/kursus/pedagogi-sekolah-rendah", inklusifWeeks: "/kursus/pengajian-pendidikan-inklusif", kurikulumWeeks: "/kursus/kurikulum-sekolah-rendah", psikologiWeeks: "/kursus/psikologi-pendidikan" };
+    const weekBase = { pedagogiWeeks: "/kursus/pedagogi-sekolah-rendah", inklusifWeeks: "/kursus/pengajian-pendidikan-inklusif", kurikulumWeeks: "/kursus/kurikulum-sekolah-rendah", psikologiWeeks: "/kursus/psikologi-pendidikan", kokurikulumWeeks: "/kursus/pengurusan-kokurikulum" };
     Object.entries(weekBase).forEach(([key, base]) => {
       const list = Array.isArray(content[key]) ? content[key] : [];
       list.forEach((week) => {
@@ -1212,7 +1239,7 @@
           `Minggu ${week.week}: ${week.title || ""}`,
           `${week.details || ""} ${expl}`,
           `${base}/minggu-${week.week}`,
-          key === "pedagogiWeeks" ? "Pedagogi · Minggu" : key === "kurikulumWeeks" ? "Kurikulum · Minggu" : key === "psikologiWeeks" ? "Psikologi · Minggu" : "Inklusif · Minggu"
+          key === "pedagogiWeeks" ? "Pedagogi · Minggu" : key === "kurikulumWeeks" ? "Kurikulum · Minggu" : key === "psikologiWeeks" ? "Psikologi · Minggu" : key === "kokurikulumWeeks" ? "Kokurikulum · Minggu" : "Inklusif · Minggu"
         );
       });
     });
@@ -1410,10 +1437,10 @@
     } else if (nq.includes("log in") || nq.includes("login") || nq.includes("log masuk") || nq.includes("kata laluan") || nq.includes("password")) {
       botWrap.append(el("p", { text: "Untuk menyunting blog ini, anda perlu log masuk dahulu melalui menu Log In. Pembacaan kekal terbuka kepada semua orang." }));
     } else if (nq.includes("kursus") && (nq.includes("senarai") || nq.includes("apa") || nq.includes("semua") || nq.includes("yang ada"))) {
-      botWrap.append(el("p", { text: "Blog ini mempunyai enam kursus — empat terbuka dan dua lagi akan datang:" }));
+      botWrap.append(el("p", { text: "Blog ini mempunyai enam kursus terbuka:" }));
       botWrap.append(
         el("p", {
-          text: "Sejarah Pendidikan di Malaysia, Pedagogi Sekolah Rendah, Pengajian Pendidikan Inklusif, Kurikulum Sekolah Rendah, Psikologi Pendidikan dan Pengurusan Kokurikulum (akan datang).",
+          text: "Sejarah Pendidikan di Malaysia, Pedagogi Sekolah Rendah, Pengajian Pendidikan Inklusif, Psikologi Pendidikan, Kurikulum Sekolah Rendah dan Pengurusan Kokurikulum.",
         })
       );
     } else {
@@ -1855,6 +1882,11 @@
       els.psikologiWeekMenuList,
       content.psikologiWeeks,
       "/kursus/psikologi-pendidikan"
+    );
+    renderWeekList(
+      els.kokurikulumWeekMenuList,
+      content.kokurikulumWeeks,
+      "/kursus/pengurusan-kokurikulum"
     );
   }
 

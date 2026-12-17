@@ -4,13 +4,13 @@
     "title": "TAHU Arkib USJ 7",
     "lead": "Pendidikan ialah asas pembentukan generasi berilmu, berakhlak dan berwawasan. Guru bukan sekadar penyampai ilmu, malah pembimbing serta inspirasi yang membentuk sahsiah dan masa depan demi kemajuan bangsa dan negara.",
     "yearSpan": "1816 — 2035",
-    "updatedAt": "2026-12-16T15:47:51.121Z",
+    "updatedAt": "2026-12-17T14:40:06.241Z",
     "updatedBy": "IPGKPT",
     "pages": {
       "courses": {
         "eyebrow": "KURSUS TERBUKA",
         "title": "Pilih kursus anda",
-        "lead": "Enam kursus dalam satu arkib komuniti — lima kursus terbuka dan satu kursus baharu yang akan datang. Setiap kursus boleh dibaca secara bebas, dan sesiapa yang mempunyai pautan boleh menambah atau membetulkan kandungan."
+        "lead": "Enam kursus dalam satu arkib komuniti. Setiap kursus boleh dibaca secara bebas, dan penyunting yang log masuk boleh menambah atau membetulkan kandungan."
       },
       "cards": {
         "sejarahKicker": "KURSUS TERAS",
@@ -43,9 +43,9 @@
         "kurikulumMinggu": "14",
         "kurikulumKod": "PSRK7013",
         "kurikulumKredit": "3",
-        "kokurikulumKicker": "KURSUS BAHARU",
+        "kokurikulumKicker": "KURSUS KOKURIKULUM",
         "kokurikulumTitle": "Pengurusan Kokurikulum",
-        "kokurikulumText": "Kursus berkaitan pengurusan kokurikulum: memahami perancangan, pelaksanaan dan pentaksiran aktiviti kokurikulum yang menyokong pembangunan sahsiah, bakat dan kepimpinan murid.",
+        "kokurikulumText": "Pengenalan kokurikulum, pengurusan dan pentadbiran, perancangan aktiviti, pengelolaan aktiviti dan pertandingan serta penilaian aktiviti sebagai persediaan menjadi guru penasihat kokurikulum.",
         "kokurikulumMinggu": "14",
         "kokurikulumKod": "MPU7011",
         "kokurikulumKredit": "3"
@@ -233,6 +233,35 @@
         "card2Desc": "Apa yang perlu anda ketahui · Dewan Bahasa dan Pustaka",
         "card3Title": "Kuther, T.L. (2025) — Child and Adolescent Development in Context",
         "card3Desc": "Edisi ke-2 · Sage Publication (rujukan utama MK)"
+      },
+      "kokurikulumBanner": {
+        "eyebrow": "Kursus 06 · Kokurikulum",
+        "title": "Pengurusan Kokurikulum",
+        "lead": "Pengenalan kokurikulum, pengurusan dan pentadbiran, perancangan aktiviti, pengelolaan aktiviti dan pertandingan serta penilaian aktiviti — persediaan menjadi guru penasihat kokurikulum yang kompeten di sekolah."
+      },
+      "kokurikulumPanel": {
+        "eyebrow": "Kursus 06 · Pengurusan Kokurikulum · MPU7011",
+        "title": "Di bawah Kokurikulum: Minggu 1 hingga 14",
+        "lead": "Setiap minggu ialah laman baharu yang berasingan. Pilih minggu untuk membuka laman minggu tersebut — borang maklumat kursus (MK) disertakan di bawah dan pada Minggu 1.",
+        "docEyebrow": "Dokumen kursus (MK)",
+        "docTitle": "Borang Maklumat Kursus MPU7011",
+        "docText": "Kokurikulum-Pengurusan Kokurikulum (Cocurriculum-Cocurriculum Management) · Kod MPU7011 · Nilai kredit 3 · Berkuat kuasa Julai 2026"
+      },
+      "kokurikulumTopik": {
+        "eyebrow": "Topik kursus",
+        "title": "Terokai pengurusan kokurikulum",
+        "lead": "Lima topik mengikut kerangka kandungan kursus. Klik mana-mana kad untuk membaca nota penuh."
+      },
+      "kokurikulumRefs": {
+        "eyebrow": "Untuk dipercayai",
+        "title": "Rujukan kokurikulum",
+        "lead": "Rujukan asas kursus Pengurusan Kokurikulum (MPU7011).",
+        "card1Title": "Buku Panduan Pelaksanaan Kokurikulum (2007)",
+        "card1Desc": "Kementerian Pelajaran Malaysia · Rujukan utama MK",
+        "card2Title": "Jaffry Zakaria, Mohd Taib Harun & Norlena Salamuddin (2018)",
+        "card2Desc": "Amalan Pengurusan Sukan dan Rekreasi · Simplandin Resources",
+        "card3Title": "Kementerian Pendidikan Malaysia (2025)",
+        "card3Desc": "Panduan Pengurusan Pentaksiran Berasaskan Sekolah (PBS)"
       }
     }
   },
@@ -821,6 +850,71 @@
       "title": "Motivasi dalam pembelajaran",
       "excerpt": "Motivasi ialah enjin pembelajaran — daripada peneguhan Skinner kepada atribusi Weiner, guru boleh memupuknya melalui matlamat jelas, cabaran sesuai dan maklum balas membina.",
       "body": "Motivasi ialah dorongan yang menggerakkan murid untuk belajar dan gigih menghadapi cabaran. Perspektif behaviouris melihat motivasi melalui peneguhan Skinner, manakala perspektif kognitivis melalui keperluan pencapaian McClelland dan atribusi Weiner tentang sebab kejayaan atau kegagalan.\n\nMurid yang mengaitkan kejayaan dengan usaha dan strategi cenderung lebih bermotivasi berbanding yang mengaitkannya dengan nasib atau keupayaan semata-mata. Guru boleh memupuk atribusi yang sihat ini melalui maklum balas yang menekankan proses.\n\nSecara praktikal, implikasi motivasi ialah matlamat yang jelas boleh dicapai, tugasan mencabar tetapi menyokong, pengiktirafan usaha dan suasana kelas yang selamat untuk mencuba — termasuk penyesuaian berterusan untuk murid berkeperluan khas.",
+      "image": "",
+      "imageAlt": "",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": "art-kok-01",
+      "course": "kokurikulum",
+      "category": "KONSEP ASAS",
+      "year": "2026",
+      "title": "Pengenalan kepada kokurikulum",
+      "excerpt": "Definisi, matlamat, strategi pelaksanaan dan komponen kokurikulum: Unit Beruniform, Sukan dan Permainan serta Kelab dan Persatuan.",
+      "body": "Kokurikulum ialah aktiviti pendidikan yang dirancang dan dilaksanakan di luar waktu pembelajaran bilik darjah untuk melengkapkan kurikulum kebangsaan. Ia merangkumi tiga komponen utama: Unit Beruniform, Sukan dan Permainan, serta Kelab dan Persatuan.\n\nMatlamat kokurikulum adalah membangunkan murid secara menyeluruh dari segi intelek, rohani, emosi, jasmani dan sosial. Melalui penyertaan aktif, murid memupuk sahsiah, disiplin, bakat, kepimpinan, kerjasama dan semangat kesukarelawanan.\n\nStrategi pelaksanaan kokurikulum menekankan penyertaan semua murid, bimbingan guru penasihat, perancangan yang teratur serta pentaksiran berterusan. Pelaksanaannya berpandukan akta, dasar pendidikan, Surat Pekeliling Ikhtisas dan peraturan am yang ditetapkan oleh pihak berkuasa pendidikan.",
+      "image": "",
+      "imageAlt": "",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": "art-kok-02",
+      "course": "kokurikulum",
+      "category": "PENGURUSAN",
+      "year": "2026",
+      "title": "Pengurusan dan pentadbiran kokurikulum",
+      "excerpt": "Penubuhan unit, peranan guru penasihat, pengurusan mesyuarat, fail, kewangan, integriti, TMK dan PAJSK dalam kokurikulum.",
+      "body": "Pengurusan dan pentadbiran kokurikulum merangkumi perancangan, penyusunan dan pemantauan semua sumber serta aktiviti kokurikulum di sekolah. Ia melibatkan penubuhan unit kokurikulum, penyediaan perlembagaan, pelantikan guru penasihat dan pengurusan mesyuarat, fail serta dokumen.\n\nGuru penasihat memainkan peranan penting sebagai pembimbing, pemudah cara dan model kepada murid. Guru perlu memahami tugas, strategi pelaksanaan dan kod etika bagi memastikan aktiviti berjalan dengan selamat, adil dan menepati peraturan.\n\nPengurusan kewangan yang teliti serta budaya integriti dan tadbir urus insan memastikan sumber digunakan secara amanah. Penggunaan TMK dan aplikasi digital meningkatkan kecekapan perancangan, dokumentasi dan pelaporan, manakala pengurusan PAJSK merekodkan penglibatan murid dalam SEGAK, kokurikulum dan ekstra kurikulum.",
+      "image": "",
+      "imageAlt": "",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": "art-kok-03",
+      "course": "kokurikulum",
+      "category": "PERANCANGAN",
+      "year": "2026",
+      "title": "Perancangan aktiviti dan protokol majlis",
+      "excerpt": "Takwim tahunan, semester dan mingguan, kertas cadangan, surat menyurat, jawatankuasa pengelola, protokol dan etiket majlis rasmi.",
+      "body": "Perancangan aktiviti kokurikulum bermula dengan takwim tahunan yang menjadi perancangan induk sepanjang tahun. Takwim semester dan mingguan memperincikan pelaksanaan aktiviti supaya tiada pertindihan program dan setiap aktiviti mempunyai tarikh, tempat serta guru yang bertanggungjawab.\n\nKertas cadangan aktiviti mengandungi latar belakang, objektif, tarikh, tempat, kumpulan sasaran, senarai jawatankuasa, jadual tugasan dan anggaran perbelanjaan. Surat menyurat rasmi digunakan untuk memohon kelulusan, kebenaran ibu bapa dan kerjasama pihak luar.\n\nMajlis rasmi di sekolah memerlukan pemahaman tentang protokol dan etiket sosial. Susunan tempat duduk, keutamaan tetamu, pakaian, masa, pengendalian juruacara dan penyediaan teks ucapan hendaklah disusun dengan teliti supaya majlis perasmian, penutupan, keraian atau perpisahan berjalan dengan tertib dan berkesan.",
+      "image": "",
+      "imageAlt": "",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": "art-kok-04",
+      "course": "kokurikulum",
+      "category": "PELAKSANAAN",
+      "year": "2026",
+      "title": "Pengelolaan aktiviti dan pertandingan",
+      "excerpt": "Garis panduan pelaksanaan, POS Keselamatan, jenis aktiviti, sistem pertandingan, undang-undang dan pertandingan murid berkeperluan khas.",
+      "body": "Pengelolaan aktiviti kokurikulum menekankan perancangan yang rapi dan pematuhan kepada garis panduan keselamatan. POS Keselamatan (Prosedur Operasi Standard) menjadi rujukan langkah demi langkah sebelum, semasa dan selepas aktiviti bagi mengurangkan risiko kemalangan.\n\nAktiviti kokurikulum merangkumi latihan mingguan, perkhemahan, projek komuniti, pameran dan pertandingan. Sistem pertandingan seperti liga, kalah mati dan campuran dipilih mengikut bilangan peserta, masa dan tujuan kejohanan. Peraturan, pengadilan dan pengiraan mata hendaklah diumumkan serta dilaksanakan secara adil.\n\nPertandingan murid berkeperluan khas perlu memberi peluang penyertaan yang sama melalui penyesuaian aktiviti, peraturan, peralatan dan sokongan. Kokurikulum yang inklusif menyokong keyakinan diri, kemahiran sosial dan potensi setiap murid.",
+      "image": "",
+      "imageAlt": "",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": "art-kok-05",
+      "course": "kokurikulum",
+      "category": "PENILAIAN",
+      "year": "2026",
+      "title": "Penilaian aktiviti kokurikulum",
+      "excerpt": "Pentaksiran, penilaian dan laporan kokurikulum, rekod pelaksanaan, mesyuarat pasca nilai dan maklum balas aktiviti.",
+      "body": "Penilaian aktiviti kokurikulum merangkumi pentaksiran pencapaian murid dan penilaian keberkesanan sesuatu aktiviti. Pentaksiran menilai penglibatan dan pencapaian murid, manakala penilaian aktiviti melihat sejauh mana objektif program tercapai dari segi perancangan, pelaksanaan dan hasil.\n\nLaporan aktiviti yang lengkap mengandungi objektif, tarikh, tempat, pelaksanaan, pencapaian, masalah dan cadangan penambahbaikan. Rekod seperti kehadiran, gambar dan penyata kewangan disimpan sebagai bukti dan rujukan.\n\nMesyuarat pasca nilai serta maklum balas daripada murid, guru, ibu bapa dan tetamu membantu mengenal pasti kekuatan dan kelemahan program. Refleksi ini menjadi asas kepada perancangan yang lebih baik pada masa hadapan dan membina budaya penambahbaikan berterusan dalam pengurusan kokurikulum.",
       "image": "",
       "imageAlt": "",
       "imageCredit": "",
@@ -3062,6 +3156,220 @@
         {
           "heading": "Motivasi murid berkeperluan khas",
           "body": "Bagi murid berkeperluan khas, motivasi perlu disokong melalui penyesuaian tugasan mengikut keupayaan, kejayaan kecil yang beransur-ansur dibina serta pengiktirafan usaha. Penekanan kepada proses dan kemajuan peribadi — bukan perbandingan dengan rakan — membina keyakinan diri dan kesediaan murid untuk terus belajar sehingga tamat kursus ini."
+        }
+      ]
+    }
+  ],
+  "kokurikulumWeeks": [
+    {
+      "week": 1,
+      "title": "Pengenalan kepada Kokurikulum",
+      "details": "Konsep asas kokurikulum: definisi, matlamat dan strategi pelaksanaan; kepentingan kokurikulum dalam pembangunan menyeluruh murid. HPK1. Borang Maklumat Kursus (MK) MPU7011 disertakan.",
+      "file": "/docs/mk-mpu7011-kokurikulum.pdf",
+      "fileLabel": "Borang Maklumat Kursus MPU7011",
+      "explain": [
+        {
+          "heading": "Apa itu kokurikulum?",
+          "body": "Kokurikulum ialah aktiviti pendidikan yang dirancang dan dilaksanakan di luar waktu pembelajaran bilik darjah untuk melengkapkan kurikulum kebangsaan. Ia merangkumi tiga komponen utama, iaitu Unit Beruniform, Sukan dan Permainan, serta Kelab dan Persatuan. Aktiviti kokurikulum bukan sekadar kegiatan sampingan, tetapi sebahagian daripada proses pendidikan yang menyumbang kepada pembangunan murid secara menyeluruh.\n\nMatlamat kokurikulum termasuk membangunkan murid dari segi intelek, rohani, emosi, jasmani dan sosial, memupuk sahsiah dan disiplin, mencungkil bakat serta melahirkan murid yang berkemahiran kepimpinan, bekerjasama dan bersemangat kesukarelawanan. Strategi pelaksanaannya menekankan penyertaan semua murid, bimbingan guru penasihat, perancangan aktiviti yang teratur serta pentaksiran yang berterusan."
+        },
+        {
+          "heading": "Mengapa kokurikulum penting di sekolah?",
+          "body": "Kokurikulum melengkapkan pembelajaran bilik darjah dengan memberi murid pengalaman sebenar dalam kepimpinan, komunikasi, kerja berpasukan dan pengurusan diri. Melalui aktiviti seperti perkhemahan, pertandingan sukan dan projek kelab, murid belajar membuat keputusan, menghadapi cabaran dan bekerjasama dengan rakan sebaya.\n\nDalam konteks Falsafah Pendidikan Kebangsaan, kokurikulum menyokong usaha melahirkan insan yang seimbang dan harmonis. Oleh itu, seorang guru perlu memahami konsep, matlamat dan strategi pelaksanaan kokurikulum sebelum merancang dan mengurus aktiviti di sekolah."
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "title": "Komponen Kokurikulum",
+      "details": "Tiga komponen kokurikulum: Unit Beruniform, Sukan dan Permainan serta Kelab dan Persatuan — peranan, contoh aktiviti dan kepentingan setiap komponen. HPK1.",
+      "explain": [
+        {
+          "heading": "Tiga komponen kokurikulum",
+          "body": "Unit Beruniform ialah komponen yang menekankan disiplin, kesetiaan kepada negara, kepimpinan dan kemahiran survival. Contohnya Pengakap, Kadet Remaja Sekolah, Pandu Puteri, Kadet Polis, St. John Ambulans dan Puteri Islam. Aktiviti lazimnya termasuk kawad kaki, perkhemahan, ujian lencana dan khidmat komuniti.\n\nSukan dan Permainan menekankan kecergasan fizikal, kemahiran sukan, semangat kesukanan dan kerja berpasukan. Contohnya bola sepak, badminton, bola jaring, olahraga dan sepak takraw. Kelab dan Persatuan pula memberi ruang kepada murid mendalami minat dan pengetahuan dalam bidang tertentu, seperti Kelab Sains, Kelab Bahasa Melayu, Persatuan Sejarah, Kelab Alam Sekitar dan Kelab Kemahiran Hidup."
+        },
+        {
+          "heading": "Perbezaan dan perkaitan antara komponen",
+          "body": "Setiap komponen mempunyai penekanan yang berbeza: Unit Beruniform lebih menumpukan disiplin dan kepimpinan; Sukan dan Permainan menumpukan kecergasan dan kesukanan; Kelab dan Persatuan menumpukan ilmu, kreativiti dan minat. Walaupun berbeza, ketiga-tiganya saling melengkapi dalam pembentukan sahsiah murid.\n\nMurid digalakkan menyertai sekurang-kurangnya satu aktiviti bagi setiap komponen supaya memperoleh pengalaman yang seimbang. Guru penasihat pula perlu merancang aktiviti yang sesuai dengan peringkat umur, minat dan keupayaan murid serta memastikan setiap komponen berjalan dengan teratur sepanjang tahun."
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "title": "Akta, Dasar, Surat Pekeliling dan Peraturan Kokurikulum",
+      "details": "Kerangka perundangan dan dasar pelaksanaan kokurikulum: akta pendidikan, dasar pendidikan negara, Surat Pekeliling Ikhtisas (SPI) dan peraturan am kokurikulum di sekolah. HPK1.",
+      "explain": [
+        {
+          "heading": "Dasar dan perundangan kokurikulum",
+          "body": "Pelaksanaan kokurikulum di sekolah berpandukan kerangka perundangan dan dasar pendidikan negara, termasuk Akta Pendidikan 1996 dan Falsafah Pendidikan Kebangsaan. Kokurikulum diiktiraf sebagai sebahagian daripada kurikulum kebangsaan yang perlu dilaksanakan oleh setiap sekolah.\n\nSelain akta dan dasar, pihak Kementerian Pendidikan Malaysia mengeluarkan Surat Pekeliling Ikhtisas (SPI), garis panduan dan peraturan am yang menjadi rujukan sekolah dalam merancang serta melaksanakan aktiviti kokurikulum. Dokumen-dokumen ini merangkumi aspek keselamatan, penyertaan murid, kebenaran ibu bapa, pengurusan kewangan dan pelaporan aktiviti."
+        },
+        {
+          "heading": "Mengapa guru perlu memahami peraturan?",
+          "body": "Pemahaman terhadap akta, dasar dan pekeliling membantu guru memastikan setiap aktiviti kokurikulum dilaksanakan secara sah, selamat dan teratur. Ia juga melindungi keselamatan murid serta mengurangkan risiko kemalangan dan aduan.\n\nDi samping itu, guru dapat merujuk peraturan yang tepat semasa menyediakan kertas cadangan, memohon kebenaran, mengurus kewangan dan menyelesaikan isu disiplin. Pengetahuan ini penting bagi membina tadbir urus kokurikulum yang berintegriti dan dipercayai oleh ibu bapa serta komuniti sekolah."
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "title": "Penubuhan Unit-Unit Kokurikulum",
+      "details": "Penubuhan unit kokurikulum di sekolah: pendaftaran pertubuhan, prosedur penubuhan unit yang mempunyai badan induk dan yang tidak mempunyai badan induk, serta perlembagaan dan peraturan. HPK1, HPK2.",
+      "explain": [
+        {
+          "heading": "Prosedur penubuhan unit kokurikulum",
+          "body": "Unit kokurikulum yang mempunyai badan induk, seperti Unit Beruniform dan persatuan sukan kebangsaan, ditubuhkan melalui permohonan pihak sekolah kepada badan induk berkenaan. Prosesnya melibatkan pendaftaran cawangan, pelantikan guru penasihat, penyediaan senarai ahli dan pematuhan syarat badan induk.\n\nBagi unit yang tidak mempunyai badan induk, seperti kelab dan persatuan sekolah, penubuhan bermula dengan mesyuarat penubuhan, penyediaan draf perlembagaan, pemilihan jawatankuasa dan kelulusan pengetua atau guru besar. Unit tersebut kemudiannya didaftarkan dengan pihak sekolah dan rekod penubuhannya disimpan dalam fail kokurikulum."
+        },
+        {
+          "heading": "Perlembagaan dan peraturan unit",
+          "body": "Perlembagaan unit kokurikulum mengandungi perkara asas seperti nama unit, matlamat, syarat keahlian, struktur jawatankuasa, perjalanan mesyuarat, pengurusan kewangan dan peraturan am. Perlembagaan menjadi panduan kepada jawatankuasa dan ahli dalam menjalankan aktiviti.\n\nSetiap unit perlu mematuhi peraturan sekolah, arahan pihak berkuasa pendidikan dan undang-undang yang berkaitan. Guru penasihat bertanggungjawab memastikan perlembagaan dikemas kini, mesyuarat dijalankan dengan teratur dan segala keputusan direkodkan dengan baik."
+        }
+      ]
+    },
+    {
+      "week": 5,
+      "title": "Peranan Guru Penasihat",
+      "details": "Peranan dan tugas guru penasihat Unit Beruniform, Sukan dan Permainan, Kelab dan Persatuan; strategi, pendekatan dan kaedah pelaksanaan; kod etika guru penasihat. HPK1, HPK2.",
+      "explain": [
+        {
+          "heading": "Tugas guru penasihat",
+          "body": "Guru penasihat kokurikulum bertanggungjawab merancang, membimbing, memantau dan menilai aktiviti unit yang dibimbing. Tugas ini merangkumi penyediaan takwim, pengurusan pendaftaran ahli, penganjuran latihan dan pertandingan, perekodan kehadiran serta penyediaan laporan aktiviti.\n\nSelain itu, guru penasihat berperanan sebagai pembimbing dan model kepada murid. Guru perlu memotivasikan murid untuk menyertai aktiviti, membina keyakinan diri mereka, berkomunikasi dengan ibu bapa dan pihak sekolah, serta memastikan keselamatan murid sentiasa terjamin semasa aktiviti dijalankan."
+        },
+        {
+          "heading": "Kod etika dan kemahiran guru penasihat",
+          "body": "Kod etika guru penasihat menuntut sikap adil, tidak pilih kasih, penyayang dan konsisten dalam mendidik murid. Guru hendaklah menjaga maruah diri dan profesion, menghormati perbezaan individu serta mengelakkan sebarang bentuk diskriminasi, penderaan atau salah guna kuasa.\n\nGuru penasihat juga memerlukan kemahiran kepimpinan, komunikasi berkesan, pengurusan masa, pengurusan risiko dan penyelesaian masalah. Strategi dan pendekatan yang sesuai, seperti bimbingan berperingkat, pemberian tanggungjawab kepada murid dan pengiktirafan pencapaian, dapat meningkatkan penglibatan serta komitmen murid dalam aktiviti kokurikulum."
+        }
+      ]
+    },
+    {
+      "week": 6,
+      "title": "Pengurusan Mesyuarat, Fail dan Dokumen",
+      "details": "Pengurusan mesyuarat kokurikulum (agenda, notulen dan tindakan susulan), pengurusan fail dan dokumen berkaitan secara sistematik. HPK2.",
+      "explain": [
+        {
+          "heading": "Pengurusan mesyuarat",
+          "body": "Mesyuarat ialah saluran utama perancangan dan pemantauan kokurikulum di sekolah. Mesyuarat yang berkesan memerlukan persediaan agenda, surat panggilan mesyuarat, catatan notulen, senarai tindakan dan tempoh pelaksanaan yang jelas.\n\nDi sekolah, mesyuarat kokurikulum lazimnya merangkumi mesyuarat agung unit, mesyuarat jawatankuasa, mesyuarat penyelaras kokurikulum dan mesyuarat pasca aktiviti. Setiap keputusan mesyuarat hendaklah direkodkan dan ditindaklanjuti supaya perancangan serta pelaksanaan aktiviti berjalan lancar."
+        },
+        {
+          "heading": "Pengurusan fail dan dokumen kokurikulum",
+          "body": "Fail kokurikulum perlu disusun secara sistematik dan dikemas kini dari semasa ke semasa. Antara dokumen penting termasuk fail induk kokurikulum, fail setiap unit, kertas cadangan aktiviti, surat menyurat, rekod kehadiran, laporan aktiviti, gambar, sijil dan penyata kewangan.\n\nDokumentasi yang lengkap berfungsi sebagai bukti pelaksanaan, rujukan pada masa hadapan dan bahan sokongan untuk pentaksiran serta pengiktirafan. Guru penasihat hendaklah menyimpan dokumen dalam bentuk fizikal dan digital yang selamat serta mudah diakses oleh pihak yang bertanggungjawab."
+        }
+      ]
+    },
+    {
+      "week": 7,
+      "title": "Pengurusan Kewangan dan Tadbir Urus Insan",
+      "details": "Pengurusan kewangan kokurikulum: sumber kewangan, anggaran belanjawan, perbelanjaan dan pelaporan; akta berkaitan integriti serta tadbir urus insan (human governance). HPK2.",
+      "explain": [
+        {
+          "heading": "Pengurusan kewangan kokurikulum",
+          "body": "Kewangan kokurikulum diuruskan berdasarkan prinsip akauntabiliti dan ketelusan. Sumber kewangan boleh datang daripada peruntukan sekolah, yuran keahlian, sumbangan ibu bapa, geran atau kutipan aktiviti yang diluluskan. Semua kutipan hendaklah direkodkan dengan resit yang sah.\n\nSetiap aktiviti memerlukan anggaran perbelanjaan yang munasabah dan diluluskan oleh pihak sekolah sebelum perbelanjaan dibuat. Guru penasihat dan bendahari unit perlu menyimpan buku akaun, resit, pesanan belian dan penyata kewangan bagi memastikan wang digunakan untuk tujuan yang bermanfaat kepada murid."
+        },
+        {
+          "heading": "Integriti dan tadbir urus insan",
+          "body": "Tadbir urus insan (human governance) menekankan nilai integriti, amanah, jujur, adil dan bertanggungjawab dalam setiap keputusan serta tindakan. Dalam pengurusan kokurikulum, guru hendaklah mengelakkan konflik kepentingan, penyelewengan, salah guna kuasa dan pembaziran sumber.\n\nPematuhan kepada peraturan kewangan, tatakelakuan dan akta berkaitan integriti akan meningkatkan kepercayaan ibu bapa dan komuniti terhadap sekolah. Budaya integriti yang ditunjukkan oleh guru juga menjadi contoh yang baik kepada murid dalam pembentukan sahsiah mereka."
+        }
+      ]
+    },
+    {
+      "week": 8,
+      "title": "Penggunaan TMK dan Aplikasi Digital",
+      "details": "Penggunaan Teknologi Maklumat dan Komunikasi (TMK) serta aplikasi digital dalam perancangan, pelaksanaan, dokumentasi dan pelaporan kokurikulum. HPK2.",
+      "explain": [
+        {
+          "heading": "TMK dalam pengurusan kokurikulum",
+          "body": "Teknologi Maklumat dan Komunikasi (TMK) menjadikan pengurusan kokurikulum lebih cekap dan sistematik. Aplikasi seperti pemprosesan dokumen, hamparan, borang dalam talian, penyimpanan awan dan sistem PAJSK boleh digunakan untuk merancang aktiviti, merekod kehadiran, mengumpul data serta menyediakan laporan.\n\nMedia sosial dan aplikasi reka bentuk pula membantu hebahan program, dokumentasi bergambar dan penghasilan bahan promosi. Penggunaan aplikasi digital yang sesuai boleh menjimatkan masa, mengurangkan kesilapan merekod dan memudahkan perkongsian maklumat antara guru, murid dan ibu bapa."
+        },
+        {
+          "heading": "Amalan terbaik dan etika digital",
+          "body": "Walaupun teknologi memberi banyak manfaat, guru perlu mematuhi etika digital dan melindungi data peribadi murid. Akses kepada dokumen hendaklah dikawal, maklumat sulit tidak disebarkan dan kandungan yang dimuat naik mestilah tepat serta tidak menyinggung mana-mana pihak.\n\nGuru juga hendaklah memastikan tiada murid terkecuali daripada aktiviti akibat kekurangan akses teknologi. Bimbingan dan sokongan perlu diberikan supaya semua murid dapat memanfaatkan teknologi secara selamat, beretika dan bertanggungjawab."
+        }
+      ]
+    },
+    {
+      "week": 9,
+      "title": "Pengurusan PAJSK",
+      "details": "Pengurusan Pentaksiran Aktiviti Jasmani, Sukan dan Kokurikulum (PAJSK): SEGAK (Kecergasan Fizikal), Kokurikulum (Kelab, Sukan dan Badan Uniform) dan Ekstra Kurikulum. HPK1, HPK3.",
+      "explain": [
+        {
+          "heading": "Apa itu PAJSK?",
+          "body": "PAJSK ialah Pentaksiran Aktiviti Jasmani, Sukan dan Kokurikulum yang dilaksanakan secara berterusan untuk menilai penglibatan dan pencapaian murid. Komponen PAJSK merangkumi SEGAK (kecergasan fizikal), Kokurikulum (Kelab/Persatuan, Sukan/Permainan dan Badan Uniform) serta Ekstra Kurikulum.\n\nMelalui PAJSK, penglibatan murid dalam aktiviti kokurikulum direkodkan secara sistematik. Maklumat ini membantu sekolah memantau perkembangan murid secara menyeluruh dan memberi pengiktirafan kepada usaha serta pencapaian mereka dalam bidang bukan akademik."
+        },
+        {
+          "heading": "Peranan guru dalam PAJSK",
+          "body": "Guru bertanggungjawab merekod penyertaan, jawatan dan pencapaian murid dengan tepat dan adil. Rekod hendaklah dikemas kini mengikut tempoh yang ditetapkan, disokong oleh bukti seperti sijil, gambar atau laporan aktiviti, dan disemak oleh penyelaras kokurikulum.\n\nPenilaian PAJSK perlu dilakukan tanpa berat sebelah dan tidak meminggirkan murid yang kurang menonjol. Maklum balas daripada pentaksiran ini boleh digunakan untuk merancang aktiviti yang lebih sesuai dan menggalakkan penyertaan semua murid dalam kokurikulum."
+        }
+      ]
+    },
+    {
+      "week": 10,
+      "title": "Perancangan Aktiviti dan Takwim Kokurikulum",
+      "details": "Takwim tahunan, semester dan mingguan; kertas cadangan dan surat menyurat; peranan ahli jawatankuasa pengelola; anggaran perbelanjaan dan buku program. HPK2.",
+      "explain": [
+        {
+          "heading": "Takwim dan kertas cadangan",
+          "body": "Takwim kokurikulum ialah perancangan induk yang menyenaraikan aktiviti sepanjang tahun. Takwim boleh disusun pada peringkat tahunan, semester dan mingguan supaya setiap aktiviti mempunyai tarikh, tempat dan guru yang bertanggungjawab. Takwim membantu sekolah mengelakkan pertindihan program dan memastikan aktiviti dirancang lebih awal.\n\nKertas cadangan aktiviti mengandungi maklumat seperti latar belakang, objektif, tarikh, tempat, kumpulan sasaran, senarai jawatankuasa, jadual tugasan dan anggaran perbelanjaan. Surat menyurat rasmi pula digunakan untuk memohon kelulusan, kebenaran ibu bapa, jemputan tetamu dan kerjasama pihak luar."
+        },
+        {
+          "heading": "Peranan jawatankuasa pengelola dan buku program",
+          "body": "Ahli jawatankuasa pengelola aktiviti lazimnya terdiri daripada pengerusi, timbalan pengerusi, setiausaha, bendahari dan ahli jawatankuasa yang bertanggungjawab dalam aspek protokol, logistik, keselamatan, dokumentasi, cenderamata dan makanan. Pembahagian tugas yang jelas memastikan setiap ahli memahami tanggungjawab masing-masing.\n\nBuku program disediakan sebagai panduan majlis dan rekod aktiviti. Ia mengandungi maklumat aktiviti, susunan atur cara, senarai penaja atau tetamu serta nama ahli jawatankuasa. Perancangan yang rapi akan meningkatkan keberkesanan dan imej sekolah."
+        }
+      ]
+    },
+    {
+      "week": 11,
+      "title": "Majlis Rasmi dan Protokol",
+      "details": "Konsep protokol dan etiket sosial; pengendalian majlis rasmi dan juruacara; penyediaan teks ucapan; majlis perasmian/penutupan serta majlis keraian/perpisahan. HPK2.",
+      "explain": [
+        {
+          "heading": "Konsep protokol dan etiket sosial",
+          "body": "Protokol ialah peraturan dan tatacara yang perlu dipatuhi dalam majlis rasmi, termasuk susunan tempat duduk, keutamaan tetamu, pakaian, masa dan susunan acara. Etiket sosial pula merujuk adab dan tingkah laku yang sopan dalam interaksi sosial.\n\nKedua-duanya penting untuk menunjukkan penghormatan kepada tetamu, menjaga maruah institusi dan memastikan majlis berjalan lancar. Dalam majlis rasmi sekolah, guru dan murid hendaklah mematuhi protokol yang ditetapkan serta berkomunikasi dengan sopan sepanjang acara."
+        },
+        {
+          "heading": "Juruacara, teks ucapan dan jenis majlis",
+          "body": "Juruacara yang cekap perlu menyediakan skrip, mengumumkan atur cara dengan jelas, mengawal masa dan menyesuaikan diri dengan situasi. Teks ucapan pula lazimnya mengandungi salam, penghargaan, tujuan majlis, isi utama dan penutup yang sesuai dengan audiens serta konteks majlis.\n\nAntara majlis rasmi di sekolah termasuk majlis perasmian, penutupan, keraian dan perpisahan. Setiap majlis memerlukan susunan acara, protokol dan persediaan yang berbeza. Latihan serta persediaan awal membantu memastikan majlis berlangsung dengan tertib dan berkesan."
+        }
+      ]
+    },
+    {
+      "week": 12,
+      "title": "Pengelolaan Aktiviti dan Pertandingan",
+      "details": "Garis panduan pelaksanaan aktiviti, POS Keselamatan (Prosedur Operasi Standard), jenis-jenis aktiviti kokurikulum dan sistem pertandingan. HPK2, HPK3.",
+      "explain": [
+        {
+          "heading": "Garis panduan dan POS Keselamatan",
+          "body": "Setiap aktiviti kokurikulum hendaklah dirancang dengan mengambil kira keselamatan murid, guru dan persekitaran. Garis panduan pelaksanaan merangkumi penilaian risiko, kebenaran ibu bapa, kehadiran guru, pemeriksaan tempat dan peralatan serta langkah kecemasan.\n\nPOS Keselamatan (Prosedur Operasi Standard) ialah panduan langkah demi langkah yang perlu diikuti sebelum, semasa dan selepas aktiviti. Pematuhan kepada POS membantu mengelakkan kemalangan, memastikan tindakan pantas diambil jika berlaku kecemasan dan memenuhi keperluan peraturan pihak sekolah serta pihak berkuasa."
+        },
+        {
+          "heading": "Jenis aktiviti dan sistem pertandingan",
+          "body": "Aktiviti kokurikulum boleh berbentuk latihan mingguan, perkhemahan, projek komuniti, pameran dan pertandingan. Bagi sukan dan permainan, sistem pertandingan seperti liga, kalah mati dan campuran digunakan mengikut bilangan pasukan, masa dan tujuan kejohanan.\n\nSistem pertandingan yang dipilih perlu adil, telus dan sesuai dengan keupayaan peserta. Peraturan pertandingan, pengadilan dan pengiraan mata hendaklah diumumkan lebih awal. Guru penasihat berperanan memastikan pertandingan berjalan dengan semangat kesukanan dan disiplin yang baik."
+        }
+      ]
+    },
+    {
+      "week": 13,
+      "title": "Undang-undang, Peraturan dan Murid Berkeperluan Khas",
+      "details": "Undang-undang dan peraturan pertandingan; pertandingan murid berkeperluan khas dan prinsip inklusiviti dalam aktiviti kokurikulum. HPK2, HPK3.",
+      "explain": [
+        {
+          "heading": "Undang-undang dan peraturan pertandingan",
+          "body": "Pertandingan kokurikulum di sekolah tertakluk kepada peraturan badan induk, syarat kejohanan dan dasar pendidikan yang berkuat kuasa. Peraturan merangkumi syarat penyertaan, had umur, kesihatan peserta, disiplin, pakaian dan tatacara rayuan.\n\nGuru penasihat hendaklah memahami dan mematuhi peraturan tersebut bagi memastikan pertandingan berlangsung secara adil dan selamat. Pelanggaran peraturan boleh menjejaskan kelayakan peserta dan reputasi sekolah. Ketelusan dalam pengurusan pertandingan juga membentuk nilai integriti dalam kalangan murid."
+        },
+        {
+          "heading": "Pertandingan murid berkeperluan khas",
+          "body": "Murid berkeperluan khas berhak mendapat peluang yang sama untuk menyertai aktiviti dan pertandingan kokurikulum. Penganjur hendaklah menyediakan penyesuaian yang sesuai, seperti kategori pertandingan, peraturan yang diubah suai, sokongan jurulatih, rakan sebaya dan peralatan yang sesuai dengan keperluan mereka.\n\nPenyertaan murid berkeperluan khas dalam kokurikulum menyokong prinsip pendidikan inklusif, meningkatkan keyakinan diri, kemahiran sosial dan rasa diterima dalam komuniti sekolah. Guru hendaklah bekerjasama dengan ibu bapa dan pakar pendidikan khas untuk memastikan pengalaman yang positif dan selamat."
+        }
+      ]
+    },
+    {
+      "week": 14,
+      "title": "Penilaian Aktiviti Kokurikulum",
+      "details": "Pentaksiran, penilaian dan laporan kokurikulum; rekod pelaksanaan (keberkesanan aktiviti, mesyuarat pasca nilai dan laporan aktiviti interaktif) serta maklum balas aktiviti. HPK3.",
+      "explain": [
+        {
+          "heading": "Pentaksiran, penilaian dan pelaporan",
+          "body": "Pentaksiran kokurikulum menilai pencapaian dan penglibatan murid, manakala penilaian aktiviti menilai keberkesanan sesuatu program dari segi perancangan, pelaksanaan dan hasil yang dicapai. Kedua-duanya penting untuk memastikan objektif kokurikulum tercapai.\n\nLaporan aktiviti hendaklah mengandungi objektif, tarikh dan tempat, pelaksanaan, pencapaian, masalah yang dihadapi serta cadangan penambahbaikan. Rekod pelaksanaan yang lengkap termasuk gambar, kehadiran dan penyata kewangan akan memudahkan rujukan serta pentaksiran pada masa hadapan."
+        },
+        {
+          "heading": "Mesyuarat pasca nilai dan maklum balas",
+          "body": "Mesyuarat pasca nilai dijalankan selepas aktiviti untuk menilai kekuatan dan kelemahan pelaksanaan. Maklum balas daripada murid, guru, ibu bapa dan tetamu boleh dikumpul melalui borang atau perbincangan supaya penambahbaikan dapat dirancang dengan lebih tepat.\n\nRefleksi yang berterusan menjadikan pengurusan kokurikulum lebih berkualiti dari semasa ke semasa. Guru juga dapat mengenal pasti aspek yang perlu ditingkatkan dalam perancangan, komunikasi, keselamatan dan penglibatan murid, sekali gus membina budaya penambahbaikan berterusan di sekolah."
         }
       ]
     }

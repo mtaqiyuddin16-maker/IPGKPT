@@ -133,6 +133,7 @@ const EMPTY_CONTENT = {
   inklusifWeeks: [],
   kurikulumWeeks: [],
   psikologiWeeks: [],
+  kokurikulumWeeks: [],
   takwimEvents: [],
   takwimSubEvents: [],
   diaries: { taqi: [], huzaifa: [] },
@@ -211,6 +212,8 @@ const PAGE_ROUTES = new Set([
   "/kursus/kurikulum-sekolah-rendah/",
   "/kursus/psikologi-pendidikan",
   "/kursus/psikologi-pendidikan/",
+  "/kursus/pengurusan-kokurikulum",
+  "/kursus/pengurusan-kokurikulum/",
   "/takwim",
   "/takwim/",
   "/log-in",
@@ -226,7 +229,7 @@ const PAGE_ROUTES = new Set([
 ]);
 
 function courseName(value) {
-  return value === "pedagogi" || value === "kurikulum" || value === "psikologi" ? value : "sejarah";
+  return value === "pedagogi" || value === "kurikulum" || value === "psikologi" || value === "kokurikulum" ? value : "sejarah";
 }
 
 function imageUrl(value) {
@@ -356,6 +359,7 @@ function normalizeContent(input, editor) {
   const inklusifWeeks = cleanWeeks(source.inklusifWeeks);
   const kurikulumWeeks = cleanWeeks(source.kurikulumWeeks);
   const psikologiWeeks = cleanWeeks(source.psikologiWeeks);
+  const kokurikulumWeeks = cleanWeeks(source.kokurikulumWeeks);
   const takwimEvents = cleanEvents(source.takwimEvents);
   const takwimSubEvents = cleanEvents(source.takwimSubEvents);
   const diaries = cleanDiaries(source.diaries);
@@ -419,6 +423,7 @@ function normalizeContent(input, editor) {
     inklusifWeeks,
     kurikulumWeeks,
     psikologiWeeks,
+    kokurikulumWeeks,
     takwimEvents,
     takwimSubEvents,
     diaries,
@@ -511,7 +516,7 @@ function readRequestBody(req) {
 
 async function serveStatic(req, res, pathname) {
   let relative = pathname;
-  const weekRoute = /^\/kursus\/(pedagogi-sekolah-rendah|pengajian-pendidikan-inklusif|kurikulum-sekolah-rendah|psikologi-pendidikan)\/minggu-\d{1,2}\/?$/.test(pathname);
+  const weekRoute = /^\/kursus\/(pedagogi-sekolah-rendah|pengajian-pendidikan-inklusif|kurikulum-sekolah-rendah|psikologi-pendidikan|pengurusan-kokurikulum)\/minggu-\d{1,2}\/?$/.test(pathname);
   const diaryRoute = /^\/(individu|kumpulan)\/[a-z0-9-]+\/?$/.test(pathname);
   if (relative === "/" || PAGE_ROUTES.has(pathname) || weekRoute || diaryRoute) relative = "/index.html";
 
