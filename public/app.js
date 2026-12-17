@@ -168,6 +168,7 @@
     weekVideo: document.getElementById("week-video"),
     weekMediaActions: document.getElementById("week-media-actions"),
     weekSlidesLink: document.getElementById("week-slides-link"),
+    weekGallery: document.getElementById("week-gallery"),
     psikologiWeekMenuList: document.getElementById("psikologi-minggu-list"),
     kokurikulumWeekMenuList: document.getElementById("kokurikulum-minggu-list"),
     weekBreadcrumb: document.getElementById("week-breadcrumb"),
@@ -1235,9 +1236,10 @@
       const list = Array.isArray(content[key]) ? content[key] : [];
       list.forEach((week) => {
         const expl = (Array.isArray(week.explain) ? week.explain : []).map((b) => `${b.heading} ${b.body}`).join(" ");
+        const galleryText = (Array.isArray(week.gallery) ? week.gallery : []).map((g) => `${g.caption || ""} ${g.alt || ""}`).join(" ");
         add(
           `Minggu ${week.week}: ${week.title || ""}`,
-          `${week.details || ""} ${expl}`,
+          `${week.details || ""} ${expl} ${galleryText}`,
           `${base}/minggu-${week.week}`,
           key === "pedagogiWeeks" ? "Pedagogi · Minggu" : key === "kurikulumWeeks" ? "Kurikulum · Minggu" : key === "psikologiWeeks" ? "Psikologi · Minggu" : key === "kokurikulumWeeks" ? "Kokurikulum · Minggu" : "Inklusif · Minggu"
         );
@@ -1912,6 +1914,10 @@
       if (els.weekExplainContent) els.weekExplainContent.hidden = true;
       weekQuizStopTimer();
       if (els.weekQuiz) els.weekQuiz.hidden = true;
+      if (els.weekGallery) {
+        els.weekGallery.hidden = true;
+        els.weekGallery.replaceChildren();
+      }
       if (els.weekPrev) els.weekPrev.hidden = true;
       if (els.weekNext) els.weekNext.hidden = true;
       document.title = `Minggu tidak ditemui — ${content.meta.title}`;
@@ -1952,6 +1958,45 @@
           : cleanSlides.endsWith(".pptx") || cleanSlides.endsWith(".ppt")
             ? "Muat turun slaid (PPTX)"
             : "Muat turun slaid";
+      }
+    }
+
+    if (els.weekGallery) {
+      const gallery = (Array.isArray(week.gallery) ? week.gallery : []).filter((item) => item && item.src);
+      els.weekGallery.hidden = !gallery.length;
+      if (gallery.length) {
+        const galleryFrag = document.createDocumentFragment();
+        galleryFrag.append(
+          el("p", { class: "week-explain-eyebrow", text: `Nota grafik Minggu ${num}` }),
+          el("h2", { text: week.galleryTitle || week.title || `Minggu ${num}` })
+        );
+        const grid = el("div", { class: "week-gallery-grid" });
+        gallery.forEach((item, galleryIndex) => {
+          const label = item.caption || `${week.title || `Minggu ${num}`} — nota ${galleryIndex + 1}`;
+          const figure = el("figure", { class: "week-gallery-item" });
+          const link = el(
+            "a",
+            {
+              class: "week-gallery-link",
+              href: item.src,
+              target: "_blank",
+              rel: "noopener noreferrer",
+              "aria-label": `Buka ${label} dalam tab baharu`,
+            },
+            el("img", {
+              src: item.src,
+              alt: item.alt || label,
+              loading: "lazy",
+              decoding: "async",
+            })
+          );
+          figure.append(link, el("figcaption", { text: label }));
+          grid.append(figure);
+        });
+        galleryFrag.append(grid);
+        els.weekGallery.replaceChildren(galleryFrag);
+      } else {
+        els.weekGallery.replaceChildren();
       }
     }
 

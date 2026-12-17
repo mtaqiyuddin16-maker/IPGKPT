@@ -326,6 +326,15 @@ function cleanWeeks(value) {
       mindmapCaption: text(week && week.mindmapCaption, 200),
       video: imageUrl(week && week.video),
       slides: imageUrl(week && week.slides),
+      galleryTitle: text(week && week.galleryTitle, 200),
+      gallery: (Array.isArray(week && week.gallery) ? week.gallery : [])
+        .slice(0, 12)
+        .map((item) => ({
+          src: imageUrl(item && item.src),
+          caption: text(item && item.caption, 200),
+          alt: text(item && item.alt, 300),
+        }))
+        .filter((item) => item.src),
       explain: (Array.isArray(week && week.explain) ? week.explain : []).slice(0, 6).map((item) => ({
         heading: text(item && item.heading, 200),
         body: text(item && item.body, 1500),
