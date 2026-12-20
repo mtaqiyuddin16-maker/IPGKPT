@@ -4,7 +4,7 @@
     "title": "TAHU Arkib USJ 7",
     "lead": "Pendidikan ialah asas pembentukan generasi berilmu, berakhlak dan berwawasan. Guru bukan sekadar penyampai ilmu, malah pembimbing serta inspirasi yang membentuk sahsiah dan masa depan demi kemajuan bangsa dan negara.",
     "yearSpan": "1816 — 2035",
-    "updatedAt": "2026-12-20T03:37:02.531Z",
+    "updatedAt": "2026-12-20T12:11:09.221Z",
     "updatedBy": "IPGKPT",
     "pages": {
       "courses": {
@@ -2916,7 +2916,780 @@
       "mindmap": "/images/psikologi-m1-peta-minda-2.webp",
       "mindmapCaption": "Peta minda Minggu 1: Psikologi dan Psikologi Pendidikan",
       "video": "/videos/psikologi-m1-kartun.mp4",
-      "slides": "/docs/t1-psikologi-pendidikan-m1.pptx"
+      "slides": "/docs/t1-psikologi-pendidikan-m1.pptx",
+      "quizCount": 20,
+      "quiz": [
+        {
+          "q": "Psikologi ialah kajian saintifik tentang...",
+          "o": [
+            "Tingkah laku dan proses mental manusia",
+            "Bangunan dan kemudahan sekolah",
+            "Kurikulum dan sukatan pelajaran",
+            "Kewangan dan pentadbiran organisasi"
+          ],
+          "a": 0,
+          "x": "Psikologi mengkaji tingkah laku yang boleh diperhatikan serta proses mental yang berlaku dalam diri individu."
+        },
+        {
+          "q": "Psikologi pendidikan ialah...",
+          "o": [
+            "Kajian tentang sejarah bangunan sekolah",
+            "Pengaplikasian pengetahuan dan prinsip psikologi dalam konteks pendidikan",
+            "Pentadbiran kewangan sekolah",
+            "Penyediaan jadual waktu dan cuti persekolahan"
+          ],
+          "a": 1,
+          "x": "Psikologi pendidikan mengaplikasikan pengetahuan dan prinsip psikologi dalam konteks pendidikan."
+        },
+        {
+          "q": "Psikologi pendidikan mengkaji cara individu...",
+          "o": [
+            "Membina bangunan dan menyelenggara kelas",
+            "Mengurus koperasi dan kantin sekolah",
+            "Belajar, berkembang, bermotivasi dan berinteraksi dalam persekitaran pembelajaran",
+            "Menyusun jadual peperiksaan awam"
+          ],
+          "a": 2,
+          "x": "Fokus kajiannya ialah cara individu belajar, berkembang, bermotivasi dan berinteraksi dalam persekitaran pembelajaran."
+        },
+        {
+          "q": "Fokus utama psikologi pendidikan ialah...",
+          "o": [
+            "Bangunan sekolah dan bilik darjah",
+            "Kewangan dan perakaunan sekolah",
+            "Pengangkutan dan keselamatan jalan raya",
+            "Pelajar dan persekitaran pembelajaran"
+          ],
+          "a": 3,
+          "x": "Psikologi pendidikan berfokus kepada pelajar dan persekitaran pembelajaran."
+        },
+        {
+          "q": "Dalam psikologi pendidikan, pendidik berperanan sebagai...",
+          "o": [
+            "Pembuat keputusan pedagogi",
+            "Pegawai kewangan sekolah",
+            "Penyelia bangunan",
+            "Penyimpan rekod peperiksaan sahaja"
+          ],
+          "a": 0,
+          "x": "Pendidik ialah pembuat keputusan pedagogi yang membantu memahami proses pengajaran dan pembelajaran."
+        },
+        {
+          "q": "Psikologi pendidikan menjadi jambatan antara...",
+          "o": [
+            "Sekolah dan pejabat daerah",
+            "Teori dan amalan bilik darjah",
+            "Murid dan kantin",
+            "Ibu bapa dan pengangkutan"
+          ],
+          "a": 1,
+          "x": "Psikologi pendidikan menterjemah teori kepada keputusan harian guru di bilik darjah."
+        },
+        {
+          "q": "Antara tujuan psikologi pendidikan ialah...",
+          "o": [
+            "Menentukan hukuman bagi setiap kesalahan murid",
+            "Mengurangkan bilangan guru di sekolah",
+            "Memahami murid, merancang pengajaran yang sesuai dan menyokong setiap murid",
+            "Menggantikan peranan ibu bapa sepenuhnya"
+          ],
+          "a": 2,
+          "x": "Psikologi pendidikan membantu guru memahami murid, merancang pengajaran sesuai dan menyokong semua murid termasuk yang berkeperluan khas."
+        },
+        {
+          "q": "Psikologi pendidikan membantu guru membuat keputusan tentang...",
+          "o": [
+            "Cara membina bangunan sekolah",
+            "Cara menguruskan kafeteria sekolah",
+            "Cara menyusun laluan bas sekolah",
+            "Cara menerangkan, bertanya, memberi maklum balas dan menilai kemajuan murid"
+          ],
+          "a": 3,
+          "x": "Konsep psikologi pendidikan diterjemahkan kepada cara menerangkan, bertanya, memberi maklum balas dan menilai kemajuan murid."
+        },
+        {
+          "q": "Yang manakah BUKAN fokus psikologi pendidikan?",
+          "o": [
+            "Pengurusan kewangan dan perakaunan sekolah",
+            "Cara murid belajar",
+            "Perkembangan murid",
+            "Motivasi dan interaksi dalam pembelajaran"
+          ],
+          "a": 0,
+          "x": "Pengurusan kewangan sekolah bukan fokus psikologi pendidikan; fokusnya ialah pembelajaran, perkembangan, motivasi dan interaksi."
+        },
+        {
+          "q": "Psikologi pendidikan ialah cabang daripada...",
+          "o": [
+            "Geografi",
+            "Psikologi",
+            "Sastera",
+            "Pendidikan Jasmani"
+          ],
+          "a": 1,
+          "x": "Psikologi pendidikan ialah cabang psikologi yang mengkaji pembelajaran manusia dalam konteks pendidikan."
+        },
+        {
+          "q": "Mengapakah guru perlu memahami psikologi pendidikan?",
+          "o": [
+            "Supaya guru boleh mengelak daripada mengajar",
+            "Supaya semua murid mendapat markah yang sama",
+            "Supaya keputusan pengajaran berdasarkan kefahaman dan bukti, bukan tekaan",
+            "Supaya guru tidak perlu merancang pengajaran"
+          ],
+          "a": 2,
+          "x": "Psikologi pendidikan membantu guru membuat keputusan pengajaran berdasarkan kefahaman tentang pembelajaran murid."
+        },
+        {
+          "q": "Pengetahuan psikologi pendidikan membantu guru memahami...",
+          "o": [
+            "Harga buku teks di pasaran",
+            "Jadual perjalanan bas sekolah",
+            "Kadar cukai pendapatan guru",
+            "Perbezaan individu dan keperluan pembelajaran murid"
+          ],
+          "a": 3,
+          "x": "Guru dapat memahami perbezaan individu serta keperluan pembelajaran yang berbeza antara murid."
+        },
+        {
+          "q": "Psikologi pendidikan mengkaji pembelajaran manusia dalam konteks...",
+          "o": [
+            "Pendidikan",
+            "Perindustrian",
+            "Perubatan",
+            "Pertanian"
+          ],
+          "a": 0,
+          "x": "Psikologi pendidikan mengkaji pembelajaran manusia dalam konteks pendidikan."
+        },
+        {
+          "q": "Adakah psikologi pendidikan hanya berkaitan murid yang bermasalah?",
+          "o": [
+            "Ya, hanya untuk murid yang gagal peperiksaan",
+            "Tidak, ia berkaitan semua murid dan proses pengajaran serta pembelajaran",
+            "Ya, hanya untuk murid yang melanggar disiplin",
+            "Ya, hanya untuk murid berkeperluan khas"
+          ],
+          "a": 1,
+          "x": "Psikologi pendidikan relevan untuk semua murid, bukan hanya murid yang bermasalah."
+        },
+        {
+          "q": "Mengapakah murid dalam kelas yang sama boleh belajar secara berbeza?",
+          "o": [
+            "Kerana semua murid mempunyai tahap yang sama",
+            "Kerana guru tidak perlu mengambil kira perbezaan",
+            "Kerana pengalaman, pengetahuan awal, motivasi dan konteks mereka berbeza",
+            "Kerana pembelajaran hanya bergantung pada buku teks"
+          ],
+          "a": 2,
+          "x": "Pengalaman, pengetahuan awal, motivasi dan konteks yang berbeza mempengaruhi cara murid belajar."
+        },
+        {
+          "q": "Murid A cepat memahami konsep manakala murid B memerlukan contoh tambahan. Ini menunjukkan...",
+          "o": [
+            "Murid B pasti malas",
+            "Murid A tidak perlu latihan",
+            "Kedua-dua murid mempunyai keperluan yang sama",
+            "Perbezaan individu dalam pembelajaran"
+          ],
+          "a": 3,
+          "x": "Perbezaan kadar kefahaman ialah contoh perbezaan individu yang perlu difahami guru."
+        },
+        {
+          "q": "Apakah langkah pertama yang wajar dilakukan guru apabila murid lambat memahami sesuatu konsep?",
+          "o": [
+            "Menyiasat faktor yang mungkin mempengaruhi pembelajaran murid",
+            "Terus melabel murid sebagai malas",
+            "Mengabaikan murid tersebut",
+            "Membandingkan murid dengan rakan secara terbuka"
+          ],
+          "a": 0,
+          "x": "Guru perlu menyiasat faktor seperti pengetahuan awal, motivasi, bahasa atau kaedah pengajaran sebelum membuat kesimpulan."
+        },
+        {
+          "q": "Pengetahuan sedia ada murid mempengaruhi pembelajaran kerana...",
+          "o": [
+            "Ia menghalang murid daripada belajar perkara baharu",
+            "Ia membantu murid menghubungkan idea baharu dengan apa yang sudah diketahui",
+            "Ia hanya penting dalam mata pelajaran sukan",
+            "Ia tidak berkaitan dengan kefahaman murid"
+          ],
+          "a": 1,
+          "x": "Guru boleh mengaitkan idea baharu dengan pengetahuan sedia ada supaya pembelajaran lebih bermakna."
+        },
+        {
+          "q": "Motivasi murid mempengaruhi pembelajaran dari segi...",
+          "o": [
+            "Warna pakaian seragam sekolah",
+            "Bilangan kerusi dalam bilik darjah",
+            "Usaha, tumpuan dan kesediaan murid untuk mencuba",
+            "Jarak rumah murid ke sekolah"
+          ],
+          "a": 2,
+          "x": "Motivasi mempengaruhi usaha, tumpuan dan kesediaan murid untuk terlibat dalam pembelajaran."
+        },
+        {
+          "q": "Konteks keluarga, budaya dan persekitaran murid...",
+          "o": [
+            "Tidak pernah berkaitan dengan pembelajaran",
+            "Hanya penting semasa peperiksaan",
+            "Hanya mempengaruhi mata pelajaran seni",
+            "Boleh mempengaruhi cara dan pengalaman pembelajaran mereka"
+          ],
+          "a": 3,
+          "x": "Konteks sosial dan budaya murid mempengaruhi pengalaman serta cara mereka belajar."
+        },
+        {
+          "q": "Apakah kesan jika guru menganggap semua murid mempunyai tahap dan keperluan yang sama?",
+          "o": [
+            "Sesetengah murid tidak mendapat sokongan yang sesuai dengan keperluan mereka",
+            "Semua murid pasti cemerlang",
+            "Pengajaran menjadi lebih inklusif",
+            "Tiada kesan terhadap pembelajaran murid"
+          ],
+          "a": 0,
+          "x": "Guru perlu mengambil kira perbezaan individu supaya setiap murid memperoleh sokongan yang sesuai."
+        },
+        {
+          "q": "Soalan permulaan yang baik untuk guru apabila murid menghadapi kesukaran ialah...",
+          "o": [
+            "Mengapakah murid ini tidak boleh belajar langsung?",
+            "Apakah faktor yang mungkin mempengaruhi pembelajaran murid ini?",
+            "Siapakah yang patut dipersalahkan?",
+            "Bilakah murid ini akan berhenti sekolah?"
+          ],
+          "a": 1,
+          "x": "Guru wajar menyiasat faktor yang mempengaruhi pembelajaran sebelum merancang bantuan."
+        },
+        {
+          "q": "Antara berikut, yang manakah tingkah laku yang boleh diperhatikan secara langsung?",
+          "o": [
+            "Murid berasa rendah diri",
+            "Murid memikirkan jawapan",
+            "Murid bertanya soalan dan mencatat nota",
+            "Murid bermotivasi untuk belajar"
+          ],
+          "a": 2,
+          "x": "Bertanya dan mencatat ialah tingkah laku yang boleh dilihat; perasaan, pemikiran dan motivasi ialah proses mental."
+        },
+        {
+          "q": "Proses mental seperti pemikiran, emosi, perhatian dan motivasi...",
+          "o": [
+            "Boleh dilihat dengan mata kasar",
+            "Tidak wujud dalam diri murid",
+            "Hanya berlaku di luar bilik darjah",
+            "Tidak dapat diperhatikan secara langsung"
+          ],
+          "a": 3,
+          "x": "Proses mental tidak dapat diperhatikan secara langsung; guru perlu membuat inferens berdasarkan bukti."
+        },
+        {
+          "q": "Adakah pemerhatian tingkah laku sahaja cukup untuk membuktikan sebab sesuatu tingkah laku?",
+          "o": [
+            "Tidak, guru perlu menyiasat proses mental dan konteks yang mungkin terlibat",
+            "Ya, tingkah laku sentiasa mempunyai satu sebab yang jelas",
+            "Ya, pemerhatian sahaja sudah mencukupi",
+            "Tidak, kerana tingkah laku tidak pernah bermakna"
+          ],
+          "a": 0,
+          "x": "Pemerhatian sahaja tidak membuktikan sebab tingkah laku; guru perlu menyiasat apa yang berlaku dalam diri murid."
+        },
+        {
+          "q": "Murid yang diam di dalam kelas mungkin...",
+          "o": [
+            "Pasti tidak berminat langsung",
+            "Malu, tidak memahami, bosan atau kurang keyakinan",
+            "Pasti malas sepanjang masa",
+            "Pasti tidak mempunyai sebarang masalah"
+          ],
+          "a": 1,
+          "x": "Diam boleh disebabkan pelbagai faktor; guru tidak wajar membuat kesimpulan tergesa-gesa."
+        },
+        {
+          "q": "Bagaimanakah guru boleh lebih memahami proses mental murid?",
+          "o": [
+            "Meneka tanpa sebarang bukti",
+            "Mengabaikan respons murid",
+            "Bertanya, berbual dan meminta murid menerangkan pemikiran mereka",
+            "Membandingkan murid dengan rakan secara terbuka"
+          ],
+          "a": 2,
+          "x": "Soalan, perbualan dan penjelasan murid memberi petunjuk tentang pemikiran dan perasaan mereka."
+        },
+        {
+          "q": "Sebelum membuat kesimpulan tentang sikap murid, guru sebaiknya...",
+          "o": [
+            "Terus memberi hukuman",
+            "Menganggap murid itu malas",
+            "Mengabaikan murid tersebut",
+            "Menyiasat beberapa kemungkinan dan mengumpul bukti"
+          ],
+          "a": 3,
+          "x": "Guru perlu menyiasat kemungkinan yang wajar diperiksa sebelum membuat kesimpulan tentang murid."
+        },
+        {
+          "q": "Label 'malas' yang diberikan tanpa siasatan boleh...",
+          "o": [
+            "Tidak adil kepada murid dan menjejaskan keyakinan serta peluang mereka",
+            "Membantu murid belajar lebih baik",
+            "Menjadi bukti yang sah tentang sikap murid",
+            "Menyelesaikan masalah pembelajaran dengan segera"
+          ],
+          "a": 0,
+          "x": "Label tanpa siasatan tidak adil dan boleh menjejaskan keyakinan serta hubungan guru-murid."
+        },
+        {
+          "q": "Guru mendapati murid mengelak tugasan. Apakah tindakan yang paling wajar?",
+          "o": [
+            "Menganggap murid tidak akan berjaya",
+            "Menyiasat sama ada tugasan terlalu sukar, tidak jelas atau murid memerlukan sokongan",
+            "Memberi tugasan yang lebih banyak serta-merta",
+            "Mendedahkan masalah murid kepada seluruh kelas"
+          ],
+          "a": 1,
+          "x": "Guru perlu menyiasat punca sebelum memilih tindakan yang sesuai."
+        },
+        {
+          "q": "Tiga elemen utama dalam psikologi pendidikan ialah...",
+          "o": [
+            "Bangunan, kewangan dan pengangkutan",
+            "Kantin, padang dan bilik guru",
+            "Pelajar, persekitaran pembelajaran dan pendidik",
+            "Buku teks, papan putih dan kerusi"
+          ],
+          "a": 2,
+          "x": "Psikologi pendidikan berfokus kepada pelajar dan persekitaran pembelajaran, dengan pendidik sebagai pembuat keputusan pedagogi."
+        },
+        {
+          "q": "Guru sebagai pembuat keputusan pedagogi bermaksud guru...",
+          "o": [
+            "Mengikut arahan tanpa sebarang pertimbangan",
+            "Menyerahkan semua keputusan kepada murid",
+            "Mengelak daripada membuat sebarang keputusan",
+            "Memilih dan menyesuaikan strategi berdasarkan keperluan serta bukti pembelajaran murid"
+          ],
+          "a": 3,
+          "x": "Guru membuat keputusan tentang kaedah, bahan, soalan dan sokongan berdasarkan keperluan murid."
+        },
+        {
+          "q": "Psikologi pendidikan membantu guru merancang pengajaran yang...",
+          "o": [
+            "Sesuai dengan tahap, keperluan dan konteks murid",
+            "Sama untuk semua murid tanpa penyesuaian",
+            "Hanya berdasarkan buku teks",
+            "Tidak memerlukan objektif"
+          ],
+          "a": 0,
+          "x": "Perancangan pengajaran perlu mengambil kira tahap, keperluan dan konteks murid."
+        },
+        {
+          "q": "Hubungan antara teori psikologi dan amalan bilik darjah ialah...",
+          "o": [
+            "Teori tidak berkaitan dengan amalan",
+            "Teori membantu guru memahami dan memperbaiki amalan pengajaran",
+            "Amalan tidak memerlukan sebarang teori",
+            "Teori hanya untuk penyelidik, bukan guru"
+          ],
+          "a": 1,
+          "x": "Psikologi pendidikan menjadi jambatan antara teori dan amalan harian guru."
+        },
+        {
+          "q": "Peranan guru bukan sekadar menyampaikan kandungan, tetapi juga...",
+          "o": [
+            "Menyimpan semua rekod kewangan sekolah",
+            "Menentukan semua jawapan murid",
+            "Memahami proses pembelajaran dan keperluan murid",
+            "Mengelak daripada berkomunikasi dengan murid"
+          ],
+          "a": 2,
+          "x": "Guru perlu memahami bagaimana murid belajar dan apakah sokongan yang mereka perlukan."
+        },
+        {
+          "q": "Antara berikut, yang manakah termasuk keputusan pedagogi guru?",
+          "o": [
+            "Cara membina jalan raya ke sekolah",
+            "Cara menetapkan harga kantin",
+            "Cara mengurus cukai sekolah",
+            "Cara menerangkan konsep, bertanya soalan dan memberi maklum balas"
+          ],
+          "a": 3,
+          "x": "Keputusan pedagogi merangkumi cara menerangkan, bertanya, memberi maklum balas dan menilai kemajuan."
+        },
+        {
+          "q": "Guru yang reflektif ialah guru yang...",
+          "o": [
+            "Menilai semula pengajaran berdasarkan bukti dan pengalaman",
+            "Tidak pernah mengubah cara mengajarnya",
+            "Mengabaikan maklum balas murid",
+            "Menganggap semua pengajaran sudah sempurna"
+          ],
+          "a": 0,
+          "x": "Refleksi membantu guru memperbaiki amalan berdasarkan bukti pembelajaran murid."
+        },
+        {
+          "q": "Psikologi pendidikan menyokong pengajaran inklusif dengan...",
+          "o": [
+            "Mengasingkan semua murid yang berbeza",
+            "Membantu guru memahami keperluan pelbagai murid dan menyediakan sokongan yang sesuai",
+            "Mengabaikan murid berkeperluan khas",
+            "Menggunakan satu kaedah untuk semua murid"
+          ],
+          "a": 1,
+          "x": "Kefahaman tentang perbezaan individu membantu guru menyokong semua murid termasuk murid berkeperluan khas."
+        },
+        {
+          "q": "Hubungan guru-murid yang positif menyumbang kepada...",
+          "o": [
+            "Ketakutan murid untuk bertanya",
+            "Pengurangan komunikasi dalam kelas",
+            "Rasa selamat, keyakinan dan penglibatan murid dalam pembelajaran",
+            "Penurunan minat murid terhadap sekolah"
+          ],
+          "a": 2,
+          "x": "Suasana yang selamat dan menghormati menggalakkan murid melibatkan diri dan mencuba."
+        },
+        {
+          "q": "Mengapakah guru perlu mengelak andaian bahawa semua tingkah laku murid mempunyai satu sebab yang sama?",
+          "o": [
+            "Kerana tingkah laku murid tidak pernah berubah",
+            "Kerana semua murid mempunyai latar belakang yang sama",
+            "Kerana guru tidak perlu memahami murid",
+            "Kerana tingkah laku boleh dipengaruhi oleh pelbagai faktor dalaman dan luaran"
+          ],
+          "a": 3,
+          "x": "Tingkah laku murid boleh berpunca daripada pelbagai faktor; guru perlu menyiasat sebelum membuat kesimpulan."
+        },
+        {
+          "q": "Antara faktor kognitif yang mempengaruhi pembelajaran ialah...",
+          "o": [
+            "Perhatian, ingatan dan latihan",
+            "Warna pakaian dan kasut",
+            "Jarak rumah ke sekolah",
+            "Bilangan kantin sekolah"
+          ],
+          "a": 0,
+          "x": "Faktor kognitif seperti perhatian, ingatan dan latihan mempengaruhi pembelajaran murid."
+        },
+        {
+          "q": "Motivasi, minat dan matlamat murid tergolong dalam faktor...",
+          "o": [
+            "Fizikal bangunan",
+            "Afektif",
+            "Pentadbiran sekolah",
+            "Geografi kawasan"
+          ],
+          "a": 1,
+          "x": "Motivasi, minat dan matlamat ialah faktor afektif yang mempengaruhi pembelajaran."
+        },
+        {
+          "q": "Bahasa, budaya dan hubungan sosial murid tergolong dalam faktor...",
+          "o": [
+            "Kewangan sekolah",
+            "Seni bina bangunan",
+            "Sosial dan budaya",
+            "Jadual peperiksaan"
+          ],
+          "a": 2,
+          "x": "Faktor sosial dan budaya termasuk bahasa, budaya serta hubungan sosial murid."
+        },
+        {
+          "q": "Mengapakah objektif pengajaran yang jelas penting?",
+          "o": [
+            "Ia menjamin semua murid mendapat markah penuh",
+            "Ia menggantikan keperluan aktiviti pembelajaran",
+            "Ia tidak berkaitan dengan kefahaman murid",
+            "Ia membantu murid memahami hala tuju pembelajaran"
+          ],
+          "a": 3,
+          "x": "Objektif yang jelas memberi hala tuju kepada guru dan murid."
+        },
+        {
+          "q": "Bagaimanakah guru boleh menghubungkan idea baharu dengan pengetahuan sedia ada murid?",
+          "o": [
+            "Mengajukan soalan ringkas tentang apa yang murid sudah tahu sebelum konsep baharu",
+            "Terus mengajar tanpa menyemak pengetahuan murid",
+            "Mengabaikan pengalaman murid",
+            "Memberi tugasan tanpa penjelasan"
+          ],
+          "a": 0,
+          "x": "Soalan ringkas sebelum konsep baharu membantu guru mengaitkan idea baharu dengan pengetahuan sedia ada."
+        },
+        {
+          "q": "Mengapakah guru perlu memecahkan tugasan kompleks kepada bahagian yang lebih kecil?",
+          "o": [
+            "Supaya murid tidak perlu berfikir",
+            "Supaya murid dapat mengikuti langkah pembelajaran dengan lebih teratur",
+            "Supaya tugasan menjadi lebih sukar",
+            "Supaya guru tidak perlu memberi contoh"
+          ],
+          "a": 1,
+          "x": "Pemecahan tugasan membantu murid mengurus beban kognitif dan mengikuti langkah dengan lebih jelas."
+        },
+        {
+          "q": "Pemilihan contoh dan bahan pengajaran sebaiknya berdasarkan...",
+          "o": [
+            "Kemudahan guru semata-mata",
+            "Harga bahan di pasaran",
+            "Tahap, minat dan konteks murid",
+            "Bilangan halaman buku teks"
+          ],
+          "a": 2,
+          "x": "Contoh dan bahan yang sesuai dengan tahap serta konteks murid lebih membantu kefahaman."
+        },
+        {
+          "q": "Latihan dan semakan kefahaman dalam pengajaran bertujuan...",
+          "o": [
+            "Menambah beban murid tanpa tujuan",
+            "Menggantikan peranan guru sepenuhnya",
+            "Menghukum murid yang lambat",
+            "Mengukuhkan pembelajaran dan memastikan murid benar-benar memahami"
+          ],
+          "a": 3,
+          "x": "Latihan serta semakan kefahaman membantu mengukuhkan pembelajaran dan mengenal pasti salah faham."
+        },
+        {
+          "q": "Suasana bilik darjah yang selamat dan menghormati murid...",
+          "o": [
+            "Menggalakkan murid bertanya, mencuba dan melibatkan diri",
+            "Menyebabkan murid takut untuk bersuara",
+            "Menghalang komunikasi antara guru dan murid",
+            "Mengurangkan keyakinan murid"
+          ],
+          "a": 0,
+          "x": "Rasa selamat membolehkan murid mengambil risiko dalam pembelajaran tanpa takut dihukum atau dipermalukan."
+        },
+        {
+          "q": "Maklum balas yang khusus tentang usaha atau strategi murid...",
+          "o": [
+            "Tidak berguna langsung",
+            "Lebih membantu murid memahami cara memperbaiki pembelajaran",
+            "Hanya sesuai untuk murid cemerlang",
+            "Sama dengan pujian umum tanpa maklumat"
+          ],
+          "a": 1,
+          "x": "Maklum balas khusus memberi maklumat tentang apa yang berkesan dan langkah seterusnya."
+        },
+        {
+          "q": "Maklum balas yang berguna sebaiknya menerangkan...",
+          "o": [
+            "Hanya kesilapan murid tanpa cadangan",
+            "Perbandingan dengan murid lain",
+            "Perkara yang telah dilakukan dengan baik dan langkah seterusnya",
+            "Hukuman yang akan dikenakan"
+          ],
+          "a": 2,
+          "x": "Maklum balas berkesan mengenal pasti kekuatan serta memberi hala tuju penambahbaikan."
+        },
+        {
+          "q": "Guru menggunakan soalan dan aktiviti semasa mengajar untuk...",
+          "o": [
+            "Mengisi masa lapang",
+            "Menghukum murid yang tidak menjawab",
+            "Mengurangkan penglibatan murid",
+            "Melihat kefahaman murid dan menyesuaikan sokongan"
+          ],
+          "a": 3,
+          "x": "Soalan dan aktiviti berfungsi sebagai pentaksiran formatif untuk melihat kefahaman murid."
+        },
+        {
+          "q": "Memberi peluang murid menerangkan pemikiran mereka membantu guru...",
+          "o": [
+            "Memahami proses mental dan salah faham murid",
+            "Mengelak daripada mendengar murid",
+            "Menentukan jawapan tanpa bukti",
+            "Mengurangkan interaksi dalam kelas"
+          ],
+          "a": 0,
+          "x": "Penjelasan murid memberi gambaran tentang cara mereka berfikir dan di mana mereka mungkin keliru."
+        },
+        {
+          "q": "Mengubah suai sokongan berdasarkan respons dan bukti murid dipanggil...",
+          "o": [
+            "Pengajaran yang tidak mengambil kira murid",
+            "Pengajaran responsif",
+            "Pengajaran satu hala",
+            "Pengajaran tanpa perancangan"
+          ],
+          "a": 1,
+          "x": "Pengajaran responsif menyesuaikan bantuan dan strategi berdasarkan bukti pembelajaran murid."
+        },
+        {
+          "q": "Perancah (scaffolding) dalam pengajaran bermaksud...",
+          "o": [
+            "Bantuan yang diberi sekali sahaja sepanjang tahun",
+            "Murid dibiarkan tanpa sebarang bimbingan",
+            "Bantuan diberi secara berperingkat dan dikurangkan apabila murid semakin mampu",
+            "Guru menyiapkan semua tugasan murid"
+          ],
+          "a": 2,
+          "x": "Scaffolding menyediakan sokongan sementara yang dikurangkan secara berperingkat apabila murid semakin mahir."
+        },
+        {
+          "q": "Antara berikut, yang manakah BUKAN strategi pengajaran yang disokong oleh psikologi pendidikan?",
+          "o": [
+            "Mengaitkan idea baharu dengan pengetahuan sedia ada",
+            "Memberi maklum balas khusus tentang usaha dan strategi",
+            "Mewujudkan suasana bilik darjah yang selamat",
+            "Melabel murid sebagai malas tanpa menyiasat punca"
+          ],
+          "a": 3,
+          "x": "Melabel murid tanpa siasatan tidak membantu; psikologi pendidikan menggalakkan kefahaman dan sokongan berdasarkan bukti."
+        },
+        {
+          "q": "Pentaksiran dalam pembelajaran membantu guru...",
+          "o": [
+            "Menentukan langkah pengajaran seterusnya berdasarkan bukti",
+            "Menghukum murid yang lemah",
+            "Mengelak daripada mengubah pengajaran",
+            "Mengisi rekod tanpa tujuan"
+          ],
+          "a": 0,
+          "x": "Pentaksiran mengumpul maklumat untuk membantu guru merancang pengajaran susulan."
+        },
+        {
+          "q": "Antara kaedah semakan pembelajaran secara berterusan ialah...",
+          "o": [
+            "Hanya peperiksaan akhir tahun",
+            "Respons lisan, hasil kerja, kuiz dan pemerhatian",
+            "Hanya keputusan ujian bulanan",
+            "Hanya markah buku latihan"
+          ],
+          "a": 1,
+          "x": "Guru boleh menyemak pembelajaran melalui respons lisan, hasil kerja, kuiz dan pemerhatian."
+        },
+        {
+          "q": "Tujuan mengenal pasti apa yang difahami dan apa yang masih mengelirukan ialah...",
+          "o": [
+            "Mengurangkan bilangan murid dalam kelas",
+            "Menentukan hukuman kepada murid",
+            "Merancang pengajaran susulan yang lebih tepat",
+            "Mengelak daripada mengajar semula"
+          ],
+          "a": 2,
+          "x": "Maklumat pentaksiran digunakan untuk merancang pengajaran susulan yang menyasarkan salah faham murid."
+        },
+        {
+          "q": "Hubungan antara pentaksiran dan pengajaran susulan ialah...",
+          "o": [
+            "Pentaksiran dan pengajaran susulan tidak berkaitan",
+            "Pengajaran susulan hanya dilakukan tanpa pentaksiran",
+            "Pentaksiran hanya untuk memberi gred akhir",
+            "Pentaksiran mengumpul maklumat, pengajaran susulan bertindak atas maklumat itu"
+          ],
+          "a": 3,
+          "x": "Pentaksiran mengumpul bukti, manakala pengajaran susulan menggunakan bukti tersebut untuk tindakan."
+        },
+        {
+          "q": "Murid kurang menjawab dan kerap tidak menyiapkan tugasan. Apakah tindakan guru yang paling wajar?",
+          "o": [
+            "Menyiasat beberapa kemungkinan sebelum membuat kesimpulan",
+            "Terus menganggap murid malas",
+            "Mengabaikan murid tersebut",
+            "Memberi hukuman tanpa bertanya"
+          ],
+          "a": 0,
+          "x": "Guru perlu menyiasat kemungkinan seperti pengetahuan asas, kesukaran tugasan, bahasa, keyakinan atau perhatian."
+        },
+        {
+          "q": "Antara kemungkinan yang perlu disiasat apabila murid tidak menyiapkan tugasan ialah...",
+          "o": [
+            "Warna papan putih bilik darjah",
+            "Pengetahuan asas yang belum dikuasai",
+            "Bilangan pokok di luar sekolah",
+            "Jenama kasut murid"
+          ],
+          "a": 1,
+          "x": "Pengetahuan asas yang belum dikuasai boleh menyebabkan murid sukar menyiapkan tugasan."
+        },
+        {
+          "q": "Selain pengetahuan asas, apakah faktor lain yang mungkin menyebabkan murid tidak menyiapkan tugasan?",
+          "o": [
+            "Bilangan tingkap bilik darjah",
+            "Kedudukan meja guru",
+            "Tugasan terlalu sukar, panjang atau tidak jelas",
+            "Warna dinding sekolah"
+          ],
+          "a": 2,
+          "x": "Tugasan yang terlalu sukar, panjang atau tidak jelas boleh menghalang murid daripada menyiapkannya."
+        },
+        {
+          "q": "Faktor bahasa, keyakinan, perhatian dan konteks murid...",
+          "o": [
+            "Tidak berkaitan dengan pembelajaran",
+            "Hanya penting dalam mata pelajaran seni",
+            "Tidak pernah mempengaruhi tingkah laku murid",
+            "Perlu dipertimbangkan sebelum guru membuat kesimpulan"
+          ],
+          "a": 3,
+          "x": "Guru wajar mempertimbangkan pelbagai faktor sebelum membuat kesimpulan tentang murid."
+        },
+        {
+          "q": "Mengapakah guru perlu menyiasat dahulu sebelum membuat kesimpulan tentang murid?",
+          "o": [
+            "Supaya keputusan dan bantuan yang diberikan tepat serta adil",
+            "Supaya guru boleh mengelak daripada mengajar",
+            "Supaya murid tidak perlu belajar",
+            "Supaya semua murid mendapat hukuman yang sama"
+          ],
+          "a": 0,
+          "x": "Siasatan membantu guru memahami punca sebenar dan memilih bantuan yang sesuai."
+        },
+        {
+          "q": "Pentaksiran sebaiknya BUKAN bertujuan untuk...",
+          "o": [
+            "Mengenal pasti keperluan pembelajaran",
+            "Melabel murid secara kekal tanpa peluang penambahbaikan",
+            "Merancang pengajaran susulan",
+            "Membantu murid mengetahui kemajuan mereka"
+          ],
+          "a": 1,
+          "x": "Pentaksiran bertujuan membantu pembelajaran, bukan melabel murid secara kekal."
+        },
+        {
+          "q": "Maklum balas selepas pentaksiran sebaiknya...",
+          "o": [
+            "Hanya menyenaraikan kesilapan tanpa bimbingan",
+            "Membandingkan murid secara terbuka",
+            "Membina keyakinan dan menunjukkan langkah seterusnya",
+            "Mengabaikan usaha murid"
+          ],
+          "a": 2,
+          "x": "Maklum balas yang membina membantu murid mengetahui cara memperbaiki pembelajaran."
+        },
+        {
+          "q": "Refleksi pengajaran membantu guru...",
+          "o": [
+            "Mengekalkan kaedah yang tidak berkesan",
+            "Mengabaikan maklum balas murid",
+            "Mengelak daripada merancang pengajaran",
+            "Memperbaiki amalan berdasarkan pengalaman dan bukti"
+          ],
+          "a": 3,
+          "x": "Refleksi membolehkan guru menilai keberkesanan pengajaran dan membuat penambahbaikan."
+        },
+        {
+          "q": "Pengajaran responsif bermaksud guru...",
+          "o": [
+            "Menyesuaikan pengajaran berdasarkan bukti pembelajaran murid",
+            "Mengajar dengan cara yang sama sepanjang tahun",
+            "Mengabaikan respons murid",
+            "Menyerahkan semua keputusan kepada murid"
+          ],
+          "a": 0,
+          "x": "Guru responsif mengubah suai sokongan dan strategi berdasarkan respons serta bukti pembelajaran."
+        },
+        {
+          "q": "Rumusan Minggu 1 ialah psikologi pendidikan membantu guru...",
+          "o": [
+            "Mengelak daripada memahami murid",
+            "Memahami murid dan membuat keputusan pengajaran berasaskan bukti",
+            "Menentukan semua murid mempunyai keperluan yang sama",
+            "Menggantikan peranan pentadbir sekolah"
+          ],
+          "a": 1,
+          "x": "Psikologi pendidikan membolehkan guru memahami murid dan membuat keputusan pengajaran yang lebih berkesan."
+        }
+      ]
     },
     {
       "week": 2,
@@ -2953,7 +3726,780 @@
       "mindmap": "/images/psikologi-m2-peta-minda.webp",
       "mindmapCaption": "Peta minda Minggu 2: Pertumbuhan dan Perkembangan Individu",
       "video": "/videos/psikologi-m2-kartun.mp4",
-      "slides": "/docs/t1-psikologi-pendidikan-m1.pptx"
+      "slides": "/docs/t1-psikologi-pendidikan-m1.pptx",
+      "quizCount": 20,
+      "quiz": [
+        {
+          "q": "Pertumbuhan ialah perubahan...",
+          "o": [
+            "Kualitatif seperti kemahiran dan kefungsian",
+            "Sosial seperti kemahiran bergaul",
+            "Kuantitatif seperti saiz badan, berat dan tinggi",
+            "Moral seperti memahami betul dan salah"
+          ],
+          "a": 2,
+          "x": "Pertumbuhan ialah perubahan kuantitatif yang boleh diukur seperti saiz badan, berat dan tinggi."
+        },
+        {
+          "q": "Perkembangan ialah perubahan...",
+          "o": [
+            "Kuantitatif seperti berat badan",
+            "Fizikal seperti pertambahan tinggi",
+            "Saiz seperti isi padu badan",
+            "Kualitatif dari segi keupayaan, kemahiran dan kefungsian"
+          ],
+          "a": 3,
+          "x": "Perkembangan ialah perubahan kualitatif dari segi keupayaan, kemahiran dan kefungsian."
+        },
+        {
+          "q": "Pertumbuhan lazimnya diukur dengan...",
+          "o": [
+            "Nombor seperti sentimeter dan kilogram",
+            "Pemerhatian emosi sahaja",
+            "Tahap kerjasama dalam kumpulan",
+            "Kemahiran menyelesaikan masalah"
+          ],
+          "a": 0,
+          "x": "Pertumbuhan boleh diukur dengan unit seperti sentimeter dan kilogram."
+        },
+        {
+          "q": "Perkembangan dinilai melalui...",
+          "o": [
+            "Sentimeter dan kilogram sahaja",
+            "Pemerhatian, prestasi dan tingkah laku",
+            "Suhu badan dan tekanan darah sahaja",
+            "Bilangan buku teks yang dibeli"
+          ],
+          "a": 1,
+          "x": "Perkembangan dinilai melalui pemerhatian, prestasi dan tingkah laku individu."
+        },
+        {
+          "q": "Antara berikut, yang manakah contoh pertumbuhan?",
+          "o": [
+            "Murid mula boleh membaca ayat",
+            "Murid mula mengawal emosi",
+            "Berat murid bertambah 2 kg dan tinggi bertambah 4 cm",
+            "Murid mula bekerjasama dalam kumpulan"
+          ],
+          "a": 2,
+          "x": "Pertambahan berat dan tinggi ialah perubahan kuantitatif yang menunjukkan pertumbuhan."
+        },
+        {
+          "q": "Antara berikut, yang manakah contoh perkembangan?",
+          "o": [
+            "Berat murid bertambah 2 kg",
+            "Tinggi murid bertambah 4 cm",
+            "Saiz badan murid bertambah besar",
+            "Murid mula boleh membaca ayat dan mengawal emosi"
+          ],
+          "a": 3,
+          "x": "Kemampuan membaca dan mengawal emosi ialah perubahan kualitatif yang menunjukkan perkembangan."
+        },
+        {
+          "q": "Pertumbuhan biasanya terhenti apabila individu...",
+          "o": [
+            "Mencapai kematangan fizikal",
+            "Mula masuk sekolah rendah",
+            "Mula belajar membaca",
+            "Mula mengenal rakan sebaya"
+          ],
+          "a": 0,
+          "x": "Pertumbuhan fizikal biasanya terhenti apabila individu mencapai kematangan fizikal."
+        },
+        {
+          "q": "Perkembangan individu...",
+          "o": [
+            "Hanya berlaku semasa bayi",
+            "Berterusan sepanjang hayat",
+            "Berhenti selepas sekolah rendah",
+            "Hanya berlaku semasa akil baligh"
+          ],
+          "a": 1,
+          "x": "Perkembangan berterusan sepanjang hayat dan merangkumi perubahan keupayaan serta kefungsian."
+        },
+        {
+          "q": "Murid berumur 7 tahun memegang pensel dengan lebih kemas berbanding umur 5 tahun. Ini melibatkan...",
+          "o": [
+            "Perkembangan moral sahaja",
+            "Pertumbuhan tinggi badan sahaja",
+            "Pertumbuhan otot dan perkembangan kemahiran motor halus",
+            "Perkembangan sosial sahaja"
+          ],
+          "a": 2,
+          "x": "Kemahiran memegang pensel melibatkan pertumbuhan otot serta perkembangan koordinasi motor halus."
+        },
+        {
+          "q": "Hubungan antara pertumbuhan dan perkembangan ialah...",
+          "o": [
+            "Kedua-duanya tidak pernah berlaku serentak",
+            "Pertumbuhan mesti berhenti sebelum perkembangan bermula",
+            "Perkembangan hanya berlaku selepas pertumbuhan tamat",
+            "Kedua-duanya saling berkaitan dan berlaku serentak"
+          ],
+          "a": 3,
+          "x": "Pertumbuhan dan perkembangan saling berkaitan serta berlaku serentak dalam diri individu."
+        },
+        {
+          "q": "Yang manakah BUKAN contoh pertumbuhan?",
+          "o": [
+            "Kemahiran bekerjasama dalam kumpulan",
+            "Berat badan bertambah",
+            "Tinggi badan bertambah",
+            "Saiz badan bertambah"
+          ],
+          "a": 0,
+          "x": "Kemahiran bekerjasama ialah perkembangan sosioemosi, bukan pertumbuhan fizikal."
+        },
+        {
+          "q": "Yang manakah BUKAN contoh perkembangan?",
+          "o": [
+            "Kemampuan membaca ayat",
+            "Pertambahan tinggi badan",
+            "Kemampuan mengawal emosi",
+            "Kemampuan menyelesaikan masalah"
+          ],
+          "a": 1,
+          "x": "Pertambahan tinggi badan ialah pertumbuhan fizikal, bukan perkembangan."
+        },
+        {
+          "q": "Prinsip 'mengikut urutan' dalam perkembangan bermaksud...",
+          "o": [
+            "Kanak-kanak boleh melompat terus ke peringkat akhir",
+            "Semua kanak-kanak berkembang pada masa yang sama",
+            "Kanak-kanak merangkak sebelum berjalan dan menulis huruf sebelum menulis ayat",
+            "Perkembangan tidak mempunyai sebarang urutan"
+          ],
+          "a": 2,
+          "x": "Perkembangan mengikut urutan tertentu; kemahiran asas biasanya dikuasai sebelum kemahiran yang lebih kompleks."
+        },
+        {
+          "q": "Arah perkembangan cephalocaudal bermaksud...",
+          "o": [
+            "Dari kaki ke kepala",
+            "Dari tengah ke tepi",
+            "Dari tepi ke tengah",
+            "Dari kepala ke kaki"
+          ],
+          "a": 3,
+          "x": "Cephalocaudal ialah arah perkembangan dari kepala ke kaki."
+        },
+        {
+          "q": "Arah perkembangan proximodistal bermaksud...",
+          "o": [
+            "Dari tengah badan ke bahagian tepi",
+            "Dari kepala ke kaki",
+            "Dari kaki ke kepala",
+            "Dari hujung jari ke bahu"
+          ],
+          "a": 0,
+          "x": "Proximodistal ialah arah perkembangan dari tengah badan ke bahagian tepi."
+        },
+        {
+          "q": "Prinsip 'dari umum kepada khusus' contohnya...",
+          "o": [
+            "Kanak-kanak berjalan sebelum merangkak",
+            "Kanak-kanak melukis bulatan besar sebelum dapat melukis bentuk kecil dengan tepat",
+            "Kanak-kanak mengawal kaki sebelum kepala",
+            "Kanak-kanak menulis ayat sebelum menulis huruf"
+          ],
+          "a": 1,
+          "x": "Kemahiran umum dikuasai dahulu sebelum kemahiran yang lebih khusus dan tepat."
+        },
+        {
+          "q": "Perkembangan berlaku secara berterusan tetapi...",
+          "o": [
+            "Sentiasa pada kadar yang sama",
+            "Hanya berlaku pada satu peringkat umur",
+            "Tidak sama kadar antara individu dan peringkat umur",
+            "Tidak pernah berlaku secara berterusan"
+          ],
+          "a": 2,
+          "x": "Perkembangan berterusan tetapi kadarnya berbeza mengikut individu dan peringkat umur."
+        },
+        {
+          "q": "Antara tempoh perkembangan yang pesat ialah...",
+          "o": [
+            "Hanya usia dewasa muda",
+            "Hanya usia warga emas",
+            "Hanya semasa bersekolah menengah",
+            "Awal kanak-kanak dan akil baligh"
+          ],
+          "a": 3,
+          "x": "Awal kanak-kanak dan akil baligh ialah tempoh perkembangan yang pesat."
+        },
+        {
+          "q": "Prinsip 'setiap individu berbeza' bermaksud...",
+          "o": [
+            "Dua murid sebaya boleh berada pada tahap perkembangan yang berbeza",
+            "Semua murid sebaya mempunyai tahap yang sama",
+            "Perbezaan individu tidak perlu diambil kira",
+            "Hanya murid cemerlang yang berkembang"
+          ],
+          "a": 0,
+          "x": "Setiap individu mempunyai kadar dan pola perkembangan tersendiri walaupun umur sama."
+        },
+        {
+          "q": "Mengapakah dua murid yang berumur sama boleh mempunyai tahap perkembangan berbeza?",
+          "o": [
+            "Kerana umur kronologi menentukan segala-galanya",
+            "Kerana kadar kematangan dan pengalaman mereka berbeza",
+            "Kerana semua murid mempunyai baka yang sama",
+            "Kerana perkembangan tidak dipengaruhi sebarang faktor"
+          ],
+          "a": 1,
+          "x": "Kadar kematangan, pengalaman dan persekitaran menyumbang kepada perbezaan perkembangan."
+        },
+        {
+          "q": "Prinsip 'domain saling berkait' bermaksud...",
+          "o": [
+            "Setiap domain berkembang secara berasingan tanpa kaitan",
+            "Hanya domain fizikal yang penting",
+            "Perkembangan fizikal, kognitif, sosial dan emosi saling mempengaruhi",
+            "Domain kognitif tidak berkaitan dengan emosi"
+          ],
+          "a": 2,
+          "x": "Domain-domain perkembangan saling berkait dan mempengaruhi satu sama lain."
+        },
+        {
+          "q": "Contoh arah cephalocaudal ialah...",
+          "o": [
+            "Kanak-kanak mengawal jari sebelum lengan",
+            "Kanak-kanak mengawal kaki sebelum kepala",
+            "Kanak-kanak mengawal hujung jari sebelum bahu",
+            "Kanak-kanak mengawal kepala sebelum mengawal kaki"
+          ],
+          "a": 3,
+          "x": "Cephalocaudal bermula dari kepala dan bergerak ke arah kaki."
+        },
+        {
+          "q": "Contoh arah proximodistal ialah...",
+          "o": [
+            "Kanak-kanak mengawal lengan dan bahu sebelum jari",
+            "Kanak-kanak mengawal jari sebelum bahu",
+            "Kanak-kanak mengawal kaki sebelum kepala",
+            "Kanak-kanak mengawal kepala sebelum badan"
+          ],
+          "a": 0,
+          "x": "Proximodistal bermula dari tengah badan dan bergerak ke bahagian tepi seperti jari."
+        },
+        {
+          "q": "Pernyataan manakah TIDAK benar tentang perkembangan?",
+          "o": [
+            "Perkembangan berlaku mengikut urutan",
+            "Semua kanak-kanak berkembang pada kadar yang sama",
+            "Perkembangan berterusan sepanjang hayat",
+            "Perkembangan dipengaruhi kematangan dan pengalaman"
+          ],
+          "a": 1,
+          "x": "Setiap kanak-kanak mempunyai kadar perkembangan tersendiri; bukan semua berkembang pada kadar yang sama."
+        },
+        {
+          "q": "Kemahiran motor kasar termasuk...",
+          "o": [
+            "Menulis dan memegang gunting",
+            "Membaca dan mengira",
+            "Berlari dan melompat",
+            "Berkongsi mainan dan empati"
+          ],
+          "a": 2,
+          "x": "Motor kasar melibatkan otot besar seperti berlari dan melompat."
+        },
+        {
+          "q": "Kemahiran motor halus termasuk...",
+          "o": [
+            "Berlari dan melompat",
+            "Memanjat dan melompat jauh",
+            "Bermain bola sepak",
+            "Menulis dan memegang gunting"
+          ],
+          "a": 3,
+          "x": "Motor halus melibatkan koordinasi otot kecil seperti menulis dan memegang gunting."
+        },
+        {
+          "q": "Domain kognitif merangkumi...",
+          "o": [
+            "Perhatian, ingatan, bahasa, penaakulan dan penyelesaian masalah",
+            "Pertumbuhan tinggi dan berat badan",
+            "Kemahiran motor kasar sahaja",
+            "Pemakaian seragam sekolah"
+          ],
+          "a": 0,
+          "x": "Domain kognitif merangkumi perhatian, ingatan, bahasa, penaakulan, penyelesaian masalah dan pembentukan konsep."
+        },
+        {
+          "q": "Peralihan daripada pemikiran konkrit kepada pemikiran abstrak berlaku dalam domain...",
+          "o": [
+            "Fizikal",
+            "Kognitif",
+            "Motor kasar",
+            "Moral sahaja"
+          ],
+          "a": 1,
+          "x": "Peralihan pemikiran konkrit kepada abstrak ialah perkembangan kognitif."
+        },
+        {
+          "q": "Domain sosioemosi merangkumi...",
+          "o": [
+            "Tinggi dan berat badan",
+            "Kemahiran motor halus",
+            "Kesedaran diri, pengurusan emosi, empati dan kerjasama",
+            "Pertumbuhan gigi dan tulang"
+          ],
+          "a": 2,
+          "x": "Sosioemosi merangkumi kesedaran diri, pengurusan emosi, kemahiran bergaul, kerjasama, empati dan konsep kendiri."
+        },
+        {
+          "q": "Domain moral dan rohani merangkumi...",
+          "o": [
+            "Pertambahan berat badan",
+            "Kemahiran berlari dan melompat",
+            "Kemahiran memegang pensel",
+            "Keupayaan membezakan betul dan salah serta menghormati peraturan"
+          ],
+          "a": 3,
+          "x": "Domain moral dan rohani merangkumi keupayaan membezakan betul dan salah, menghormati peraturan, tanggungjawab dan kepercayaan."
+        },
+        {
+          "q": "Murid bekerjasama dan berkongsi alatulis dengan rakan. Ini menunjukkan perkembangan...",
+          "o": [
+            "Sosioemosi",
+            "Fizikal",
+            "Motor kasar",
+            "Kognitif sahaja"
+          ],
+          "a": 0,
+          "x": "Kerjasama dan perkongsian ialah kemahiran sosioemosi."
+        },
+        {
+          "q": "Murid menyelesaikan masalah matematik menggunakan strategi baharu. Ini menunjukkan perkembangan...",
+          "o": [
+            "Fizikal",
+            "Kognitif",
+            "Motor kasar",
+            "Moral sahaja"
+          ],
+          "a": 1,
+          "x": "Penyelesaian masalah dan penaakulan ialah sebahagian daripada perkembangan kognitif."
+        },
+        {
+          "q": "Pertambahan tinggi dan berat badan murid menunjukkan perkembangan...",
+          "o": [
+            "Moral",
+            "Sosioemosi",
+            "Fizikal",
+            "Bahasa"
+          ],
+          "a": 2,
+          "x": "Pertumbuhan badan dan kecergasan ialah sebahagian daripada domain fizikal."
+        },
+        {
+          "q": "Murid memahami bahawa menipu adalah salah. Ini berkaitan dengan perkembangan...",
+          "o": [
+            "Motor halus",
+            "Fizikal",
+            "Kognitif sahaja",
+            "Moral"
+          ],
+          "a": 3,
+          "x": "Memahami betul dan salah ialah sebahagian daripada perkembangan moral."
+        },
+        {
+          "q": "Seorang murid yang sakit atau takut mungkin kurang memberi tumpuan dalam kelas. Ini menunjukkan...",
+          "o": [
+            "Domain fizikal dan emosi saling mempengaruhi pembelajaran",
+            "Domain perkembangan tidak berkaitan",
+            "Murid tersebut pasti malas",
+            "Kesihatan tidak mempengaruhi pembelajaran"
+          ],
+          "a": 0,
+          "x": "Domain fizikal, emosi dan kognitif saling berkait; keadaan kesihatan atau emosi boleh mempengaruhi tumpuan."
+        },
+        {
+          "q": "Perkembangan menyeluruh murid merangkumi domain...",
+          "o": [
+            "Fizikal sahaja",
+            "Fizikal, kognitif, sosioemosi dan moral",
+            "Kognitif sahaja",
+            "Sosioemosi sahaja"
+          ],
+          "a": 1,
+          "x": "Perkembangan menyeluruh merangkumi fizikal, kognitif, sosioemosi serta moral dan rohani."
+        },
+        {
+          "q": "Faktor baka (genetik) mempengaruhi...",
+          "o": [
+            "Jadual waktu sekolah",
+            "Bilangan buku di perpustakaan",
+            "Ciri fizikal seperti ketinggian dan warna kulit",
+            "Kaedah pengajaran guru"
+          ],
+          "a": 2,
+          "x": "Baka mempengaruhi ciri fizikal seperti ketinggian, warna kulit dan bakat semula jadi."
+        },
+        {
+          "q": "Antara berikut, yang manakah contoh faktor baka?",
+          "o": [
+            "Pemakanan harian murid",
+            "Iklim bilik darjah",
+            "Hubungan dengan rakan sebaya",
+            "Ketinggian, warna kulit dan bakat semula jadi"
+          ],
+          "a": 3,
+          "x": "Ketinggian, warna kulit dan bakat semula jadi ialah ciri yang dipengaruhi baka."
+        },
+        {
+          "q": "Pemakanan dan kesihatan murid tergolong dalam faktor...",
+          "o": [
+            "Persekitaran",
+            "Baka sahaja",
+            "Keturunan sahaja",
+            "Genetik sahaja"
+          ],
+          "a": 0,
+          "x": "Pemakanan dan kesihatan ialah faktor persekitaran yang mempengaruhi pertumbuhan dan perkembangan."
+        },
+        {
+          "q": "Kekurangan zat makanan boleh...",
+          "o": [
+            "Mempercepatkan kematangan fizikal",
+            "Melambatkan pertumbuhan fizikal dan mengurangkan tumpuan belajar",
+            "Menjamin kesihatan sepanjang hayat",
+            "Tidak memberi sebarang kesan"
+          ],
+          "a": 1,
+          "x": "Kekurangan zat makanan boleh melambatkan pertumbuhan serta menjejaskan tumpuan dan pembelajaran."
+        },
+        {
+          "q": "Keluarga dan corak asuhan mempengaruhi perkembangan murid melalui...",
+          "o": [
+            "Bilangan bilik di rumah sahaja",
+            "Jenama kereta keluarga",
+            "Kasih sayang, komunikasi dan disiplin yang konsisten",
+            "Jarak rumah ke pejabat pos"
+          ],
+          "a": 2,
+          "x": "Kasih sayang, komunikasi dan disiplin konsisten membantu membina keselamatan emosi murid."
+        },
+        {
+          "q": "Pendidikan dan rangsangan di rumah boleh merangsang perkembangan kognitif melalui...",
+          "o": [
+            "Menghadkan semua aktiviti murid",
+            "Mengelakkan komunikasi dengan murid",
+            "Melarang murid bertanya soalan",
+            "Peluang membaca, bermain, berbual dan meneroka"
+          ],
+          "a": 3,
+          "x": "Peluang membaca, bermain, berbual dan meneroka merangsang perkembangan kognitif murid."
+        },
+        {
+          "q": "Budaya dan masyarakat mempengaruhi perkembangan murid melalui...",
+          "o": [
+            "Nilai, bahasa dan jangkaan sosial",
+            "Warna bangunan sekolah",
+            "Bilangan kerusi di kantin",
+            "Jadual perjalanan bas"
+          ],
+          "a": 0,
+          "x": "Nilai, bahasa dan jangkaan sosial dalam masyarakat mempengaruhi tingkah laku dan perkembangan murid."
+        },
+        {
+          "q": "Sekolah dan rakan sebaya mempengaruhi murid melalui...",
+          "o": [
+            "Harga buku teks sahaja",
+            "Iklim bilik darjah, hubungan guru-murid dan interaksi sosial",
+            "Bilangan pokok di sekolah",
+            "Warna cat pagar sekolah"
+          ],
+          "a": 1,
+          "x": "Iklim bilik darjah, hubungan guru-murid dan interaksi dengan rakan sebaya mempengaruhi perkembangan murid."
+        },
+        {
+          "q": "Perkembangan individu ialah hasil...",
+          "o": [
+            "Baka sahaja",
+            "Persekitaran sahaja",
+            "Interaksi antara baka dan persekitaran",
+            "Nasib semata-mata"
+          ],
+          "a": 2,
+          "x": "Perkembangan individu ialah hasil interaksi baka dan persekitaran, bukan salah satu sahaja."
+        },
+        {
+          "q": "Pernyataan manakah paling tepat tentang baka dan persekitaran?",
+          "o": [
+            "Baka menentukan segala-galanya tanpa pengaruh persekitaran",
+            "Persekitaran menentukan segala-galanya tanpa pengaruh baka",
+            "Kedua-duanya tidak berkaitan dengan perkembangan",
+            "Kedua-duanya saling berinteraksi mempengaruhi perkembangan individu"
+          ],
+          "a": 3,
+          "x": "Baka dan persekitaran saling berinteraksi dalam mempengaruhi pertumbuhan dan perkembangan."
+        },
+        {
+          "q": "Murid kurang memberi tumpuan dalam kelas. Apakah pertimbangan yang wajar dibuat guru?",
+          "o": [
+            "Kesihatan, pemakanan, emosi dan konteks murid",
+            "Terus menganggap murid malas",
+            "Mengabaikan murid tersebut",
+            "Menyalahkan ibu bapa tanpa siasatan"
+          ],
+          "a": 0,
+          "x": "Guru wajar mempertimbangkan pelbagai faktor seperti kesihatan, pemakanan, emosi dan konteks sebelum membuat kesimpulan."
+        },
+        {
+          "q": "Disiplin yang konsisten dalam keluarga membantu murid...",
+          "o": [
+            "Menjadi takut sepanjang masa",
+            "Membina keselamatan emosi dan tingkah laku yang teratur",
+            "Mengelak daripada semua peraturan",
+            "Tidak mempercayai orang dewasa"
+          ],
+          "a": 1,
+          "x": "Disiplin yang konsisten dan penyayang membantu murid membina keselamatan emosi."
+        },
+        {
+          "q": "Peluang meneroka dan bermain yang sesuai dengan umur...",
+          "o": [
+            "Tidak memberi manfaat kepada murid",
+            "Hanya membuang masa murid",
+            "Merangsang perkembangan kognitif dan sosial murid",
+            "Menghalang pembelajaran murid"
+          ],
+          "a": 2,
+          "x": "Penerokaan dan permainan yang sesuai merangsang perkembangan kognitif serta sosial murid."
+        },
+        {
+          "q": "Mengapakah guru tidak wajar membandingkan murid secara mutlak antara satu sama lain?",
+          "o": [
+            "Kerana semua murid mempunyai keupayaan yang sama",
+            "Kerana perbandingan sentiasa membantu murid",
+            "Kerana perkembangan tidak dipengaruhi sebarang faktor",
+            "Kerana kadar perkembangan dan faktor yang mempengaruhi setiap murid berbeza"
+          ],
+          "a": 3,
+          "x": "Setiap murid mempunyai kadar dan faktor perkembangan yang berbeza, jadi perbandingan mutlak tidak wajar."
+        },
+        {
+          "q": "Teori Piaget menekankan perkembangan...",
+          "o": [
+            "Kognitif melalui peringkat-peringkat tertentu",
+            "Fizikal melalui senaman",
+            "Moral melalui hukuman",
+            "Sosial melalui ekonomi"
+          ],
+          "a": 0,
+          "x": "Piaget mengemukakan teori perkembangan kognitif yang berlaku secara berperingkat."
+        },
+        {
+          "q": "Urutan peringkat perkembangan kognitif Piaget yang betul ialah...",
+          "o": [
+            "Praoperasi, sensorimotor, operasi formal, operasi konkrit",
+            "Sensorimotor, praoperasi, operasi konkrit, operasi formal",
+            "Operasi konkrit, operasi formal, sensorimotor, praoperasi",
+            "Operasi formal, operasi konkrit, praoperasi, sensorimotor"
+          ],
+          "a": 1,
+          "x": "Urutan Piaget ialah sensorimotor, praoperasi, operasi konkrit dan operasi formal."
+        },
+        {
+          "q": "Murid sekolah rendah lazimnya berada pada peringkat...",
+          "o": [
+            "Sensorimotor",
+            "Praoperasi",
+            "Operasi konkrit",
+            "Operasi formal"
+          ],
+          "a": 2,
+          "x": "Murid sekolah rendah lazimnya berada pada peringkat operasi konkrit."
+        },
+        {
+          "q": "Implikasi peringkat operasi konkrit kepada pengajaran ialah guru perlu...",
+          "o": [
+            "Mengajar hanya secara abstrak",
+            "Mengelak daripada memberi contoh",
+            "Menganggap murid sudah memahami konsep abstrak",
+            "Menggunakan objek, gambar dan pengalaman sebenar"
+          ],
+          "a": 3,
+          "x": "Murid pada peringkat operasi konkrit lebih mudah memahami konsep melalui bahan konkrit dan pengalaman sebenar."
+        },
+        {
+          "q": "Teori Vygotsky menekankan pembelajaran melalui...",
+          "o": [
+            "Interaksi sosial dan bimbingan",
+            "Hukuman dan ganjaran",
+            "Pewarisan baka sahaja",
+            "Latihan fizikal sahaja"
+          ],
+          "a": 0,
+          "x": "Vygotsky menekankan pembelajaran melalui interaksi sosial dan bimbingan."
+        },
+        {
+          "q": "Zon Perkembangan Proksimal (ZPD) merujuk kepada...",
+          "o": [
+            "Kawasan fizikal bilik darjah",
+            "Ruang antara apa yang murid boleh lakukan sendiri dan apa yang boleh dilakukan dengan bimbingan",
+            "Jarak antara rumah dan sekolah",
+            "Bilangan murid dalam kumpulan"
+          ],
+          "a": 1,
+          "x": "ZPD ialah ruang perkembangan antara keupayaan sendiri dan keupayaan dengan bantuan orang yang lebih mahir."
+        },
+        {
+          "q": "Perancah (scaffolding) dalam teori Vygotsky bermaksud...",
+          "o": [
+            "Bantuan yang tidak pernah ditarik balik",
+            "Murid dibiarkan tanpa bimbingan",
+            "Bantuan diberi berperingkat dan dikurangkan apabila murid semakin mampu",
+            "Guru menyiapkan semua kerja murid"
+          ],
+          "a": 2,
+          "x": "Scaffolding ialah sokongan sementara yang dikurangkan secara berperingkat apabila murid semakin mahir."
+        },
+        {
+          "q": "Teori Erikson menekankan perkembangan...",
+          "o": [
+            "Kognitif melalui operasi konkrit",
+            "Moral melalui hukuman",
+            "Fizikal melalui pemakanan",
+            "Psikososial melalui krisis pada setiap peringkat umur"
+          ],
+          "a": 3,
+          "x": "Erikson mengemukakan teori perkembangan psikososial yang melibatkan krisis pada setiap peringkat."
+        },
+        {
+          "q": "Murid sekolah rendah banyak dipengaruhi oleh pencapaian dan penerimaan rakan sebaya. Ini berkaitan dengan peringkat...",
+          "o": [
+            "Industri vs. rasa rendah diri (Erikson)",
+            "Sensorimotor (Piaget)",
+            "Operasi formal (Piaget)",
+            "Pembubaran persatuan (Kohlberg)"
+          ],
+          "a": 0,
+          "x": "Erikson menyatakan murid sekolah rendah berada dalam peringkat industri vs. rasa rendah diri."
+        },
+        {
+          "q": "Teori Kohlberg menekankan perkembangan...",
+          "o": [
+            "Kemahiran motor kasar",
+            "Pertimbangan moral",
+            "Pertumbuhan fizikal",
+            "Kemahiran bahasa sahaja"
+          ],
+          "a": 1,
+          "x": "Kohlberg mengkaji perkembangan pertimbangan moral individu."
+        },
+        {
+          "q": "Menurut Kohlberg, perkembangan moral bergerak daripada...",
+          "o": [
+            "Memahami keadilan kepada takut hukuman",
+            "Kemahiran motor kasar kepada motor halus",
+            "Mematuhi peraturan kerana takut hukuman kepada memahami prinsip keadilan",
+            "Pemikiran abstrak kepada konkrit"
+          ],
+          "a": 2,
+          "x": "Kohlberg mencadangkan perkembangan moral daripada orientasi hukuman kepada prinsip keadilan."
+        },
+        {
+          "q": "Teori Bronfenbrenner menekankan perkembangan individu dalam...",
+          "o": [
+            "Satu sistem tunggal sahaja",
+            "Bilik darjah sahaja",
+            "Keluarga sahaja tanpa pengaruh luar",
+            "Sistem berlapis seperti keluarga, sekolah, komuniti, budaya dan dasar"
+          ],
+          "a": 3,
+          "x": "Bronfenbrenner menekankan sistem ekologi berlapis yang mempengaruhi perkembangan individu."
+        },
+        {
+          "q": "Perbezaan individu merangkumi...",
+          "o": [
+            "Kebolehan, bakat, gaya kognitif, gaya pembelajaran dan kecerdasan",
+            "Hanya warna kulit dan tinggi badan",
+            "Hanya markah peperiksaan",
+            "Hanya bilangan adik-beradik"
+          ],
+          "a": 0,
+          "x": "Perbezaan individu merangkumi kebolehan, bakat, gaya kognitif, gaya pembelajaran, kecerdasan dan kadar kematangan."
+        },
+        {
+          "q": "Gaya pembelajaran visual, auditori dan kinestetik ialah contoh...",
+          "o": [
+            "Peringkat perkembangan Piaget",
+            "Perbezaan gaya pembelajaran individu",
+            "Jenis hukuman sekolah",
+            "Kategori bangunan sekolah"
+          ],
+          "a": 1,
+          "x": "Gaya pembelajaran visual, auditori dan kinestetik ialah contoh perbezaan individu dalam cara belajar."
+        },
+        {
+          "q": "Antara berikut, yang manakah termasuk kecerdasan pelbagai?",
+          "o": [
+            "Tinggi, berat dan isi padu badan",
+            "Merah, biru dan hijau",
+            "Verbal-linguistik, logik-matematik, visual-ruang dan interpersonal",
+            "Pagi, petang dan malam"
+          ],
+          "a": 2,
+          "x": "Kecerdasan pelbagai merangkumi verbal-linguistik, logik-matematik, visual-ruang, muzik, interpersonal, intrapersonal, kinestetik dan naturalis."
+        },
+        {
+          "q": "Umur kronologi murid...",
+          "o": [
+            "Sentiasa sama dengan umur perkembangan",
+            "Tidak berkaitan dengan persekolahan",
+            "Menentukan semua keupayaan murid",
+            "Tidak semestinya sama dengan umur perkembangan mereka"
+          ],
+          "a": 3,
+          "x": "Umur kronologi tidak semestinya sama dengan tahap kematangan atau umur perkembangan murid."
+        },
+        {
+          "q": "Murid berkeperluan khas memerlukan...",
+          "o": [
+            "Penyesuaian dan sokongan tambahan dalam pembelajaran",
+            "Pengasingan sepenuhnya daripada rakan sebaya",
+            "Pengabaian keperluan mereka",
+            "Kaedah yang sama tanpa sebarang penyesuaian"
+          ],
+          "a": 0,
+          "x": "Murid berkeperluan khas memerlukan penyesuaian dan sokongan tambahan untuk mencapai potensi mereka."
+        },
+        {
+          "q": "Bagaimanakah guru boleh mengenali murid dengan lebih baik?",
+          "o": [
+            "Dengan meneka tanpa sebarang bukti",
+            "Melalui pemerhatian, ujian ringkas, perbualan dan rekod prestasi",
+            "Dengan membandingkan murid secara terbuka",
+            "Dengan mengabaikan maklum balas murid"
+          ],
+          "a": 1,
+          "x": "Pemerhatian, ujian ringkas, perbualan dan rekod prestasi membantu guru mengenali murid."
+        },
+        {
+          "q": "Implikasi pemahaman pertumbuhan dan perkembangan kepada guru ialah...",
+          "o": [
+            "Menganggap semua murid mempunyai kesediaan yang sama",
+            "Mengelak daripada memberi sokongan",
+            "Menggunakan pengalaman konkrit dan perancah mengikut kesediaan murid",
+            "Mengabaikan perbezaan individu"
+          ],
+          "a": 2,
+          "x": "Guru perlu menggunakan pengalaman konkrit, perancah dan penyesuaian mengikut kesediaan murid."
+        },
+        {
+          "q": "Rumusan Minggu 2 ialah guru perlu merancang pengajaran mengikut...",
+          "o": [
+            "Kehendak guru semata-mata",
+            "Bilangan halaman buku teks sahaja",
+            "Markah peperiksaan sahaja",
+            "Kesediaan, keperluan dan potensi setiap murid"
+          ],
+          "a": 3,
+          "x": "Guru yang memahami prinsip, domain, faktor dan perbezaan individu akan merancang pengajaran mengikut kesediaan, keperluan dan potensi setiap murid."
+        }
+      ]
     },
     {
       "week": 3,
