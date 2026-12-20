@@ -2911,7 +2911,7 @@
         // Jika snapshot statik (daripada suntingan pelayan lokal) lebih baharu
         // daripada GAS, gunakan snapshot supaya Pages tidak ketinggalan versi.
         try {
-          const snapRes = await fetch(`${SITE_PREFIX}/data/content.json`, { cache: "no-store" });
+          const snapRes = await fetch(`${SITE_PREFIX}/data/content.json?t=${Date.now()}`, { cache: "no-store" });
           if (snapRes.ok) {
             const snap = await snapRes.json();
             const gasAt = (gasData.meta && gasData.meta.updatedAt) || "";
@@ -2941,7 +2941,7 @@
     }
     for (const url of [...new Set(candidates)]) {
       try {
-        const res = await fetch(url, { cache: "no-store", headers: { Accept: "application/json" } });
+        const res = await fetch(`${url}${url.includes("?") ? "&" : "?"}t=${Date.now()}`, { cache: "no-store", headers: { Accept: "application/json" } });
         if (res.ok) return prefixContentUrls(await res.json());
       } catch {
         // cuba URL seterusnya

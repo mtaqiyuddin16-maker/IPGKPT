@@ -4,7 +4,7 @@
     "title": "TAHU Arkib USJ 7",
     "lead": "Pendidikan ialah asas pembentukan generasi berilmu, berakhlak dan berwawasan. Guru bukan sekadar penyampai ilmu, malah pembimbing serta inspirasi yang membentuk sahsiah dan masa depan demi kemajuan bangsa dan negara.",
     "yearSpan": "1816 — 2035",
-    "updatedAt": "2026-12-20T03:02:49.165Z",
+    "updatedAt": "2026-12-20T03:37:02.531Z",
     "updatedBy": "IPGKPT",
     "pages": {
       "courses": {
@@ -2921,17 +2921,33 @@
     {
       "week": 2,
       "title": "Pertumbuhan dan Perkembangan Individu",
-      "details": "Konsep pertumbuhan dan perkembangan; prinsip-prinsip asas pertumbuhan dan perkembangan; faktor-faktor yang mempengaruhi pertumbuhan dan perkembangan individu. HPK1.",
+      "details": "Konsep pertumbuhan dan perkembangan; prinsip-prinsip asas; domain; faktor yang mempengaruhi; teori utama; perbezaan individu dan implikasi kepada guru. HPK1. Penerangan lanjutan disertakan bersama peta minda dan video.",
       "file": "",
       "fileLabel": "",
       "explain": [
         {
-          "heading": "Pertumbuhan dan perkembangan",
-          "body": "Pertumbuhan merujuk perubahan dari segi saiz dan kuantitatif seperti tinggi, berat dan organ badan. Perkembangan pula merujuk perubahan kualitatif dari segi kemahiran, pemikiran dan kematangan berfungsi. Kedua-duanya berjalan bersama: murid yang membesar dari segi fizikal juga berkembang dari segi kognitif, bahasa, emosi dan sosial mengikut peringkat umurnya."
+          "heading": "Pertumbuhan dan perkembangan: apa bezanya?",
+          "body": "Pertumbuhan ialah perubahan kuantitatif seperti saiz badan, berat dan tinggi yang boleh diukur dengan nombor (cm, kg). Perkembangan pula ialah perubahan kualitatif dari segi keupayaan, kemahiran dan kefungsian yang dinilai melalui pemerhatian, prestasi dan tingkah laku.\n\nContoh: apabila murid berumur 7 tahun boleh memegang pensel dengan lebih kemas berbanding umur 5 tahun, pertumbuhan otot dan koordinasi tangan berlaku bersama perkembangan kemahiran motor halus. Pertumbuhan melibatkan saiz dan fizikal serta biasanya terhenti apabila mencapai kematangan fizikal. Perkembangan pula berterusan sepanjang hayat dan merangkumi perubahan keupayaan serta kefungsian."
         },
         {
-          "heading": "Prinsip dan faktor perkembangan",
-          "body": "Antara prinsip asas perkembangan ialah setiap individu adalah unik, perkembangan berlaku mengikut pola dan kadar tersendiri, serta dipengaruhi oleh kematangan dan pengalaman. Faktor-faktor seperti genetik, persekitaran, pemakanan, kesihatan, sosioekonomi dan pendidikan saling berinteraksi membentuk pertumbuhan dan perkembangan seseorang murid — sebab itulah guru tidak seharusnya membandingkan murid secara mutlak antara satu sama lain."
+          "heading": "Prinsip-prinsip perkembangan",
+          "body": "1. Mengikut urutan (sequential): merangkak sebelum berjalan; menulis huruf sebelum menulis ayat.\n2. Arah cephalocaudal (kepala ke kaki): kawal kepala dahulu, kemudian badan, tangan dan kaki.\n3. Arah proximodistal (tengah ke tepi): kawal lengan dan bahu sebelum jari.\n4. Dari umum kepada khusus: melukis bulatan besar sebelum bentuk kecil dengan tepat.\n5. Berterusan dan tidak sama kadar: ada tempoh pesat (awal kanak-kanak, akil baligh) dan tempoh perlahan.\n6. Setiap individu berbeza: dua murid sebaya boleh berada pada tahap berbeza.\n7. Domain saling berkait: fizikal, kognitif, sosial dan emosi mempengaruhi satu sama lain."
+        },
+        {
+          "heading": "Domain-domain perkembangan",
+          "body": "• Fizikal: pertumbuhan badan, kemahiran motor kasar (berlari, melompat) dan motor halus (menulis, memegang gunting), kesihatan serta kecergasan.\n• Kognitif: perhatian, ingatan, bahasa, penaakulan, penyelesaian masalah dan pembentukan konsep. Kanak-kanak beralih daripada berfikir konkrit kepada abstrak.\n• Sosioemosi: kesedaran diri, pengurusan emosi, kemahiran bergaul, kerjasama, empati dan konsep kendiri.\n• Moral dan rohani: keupayaan membezakan betul dan salah, menghormati peraturan, nilai tanggungjawab dan kepercayaan."
+        },
+        {
+          "heading": "Faktor yang mempengaruhi pertumbuhan dan perkembangan",
+          "body": "Faktor baka (genetik): ciri fizikal seperti ketinggian, warna kulit dan bakat semula jadi; kesihatan keturunan dan kadar kematangan.\n\nFaktor persekitaran:\n• Pemakanan dan kesihatan: kekurangan zat makanan melambatkan pertumbuhan fizikal dan tumpuan belajar.\n• Keluarga dan corak asuhan: kasih sayang, komunikasi dan disiplin konsisten membina keselamatan emosi.\n• Pendidikan dan rangsangan: peluang membaca, bermain, berbual dan meneroka merangsang kognitif.\n• Budaya dan masyarakat: nilai, bahasa dan jangkaan sosial mempengaruhi tingkah laku.\n• Sekolah dan rakan sebaya: iklim bilik darjah, hubungan guru-murid dan interaksi sosial.\n\nPerkembangan individu ialah hasil interaksi baka dan persekitaran, bukan ditentukan oleh salah satu sahaja."
+        },
+        {
+          "heading": "Teori-teori utama perkembangan",
+          "body": "• Piaget (kognitif): peringkat sensorimotor, praoperasi, operasi konkrit dan operasi formal. Murid sekolah rendah lazimnya pada peringkat operasi konkrit, jadi mereka lebih mudah memahami konsep melalui objek, gambar dan pengalaman sebenar.\n• Vygotsky (sosiobudaya): pembelajaran melalui interaksi sosial dan bimbingan; konsep Zon Perkembangan Proksimal (ZPD) dan perancah (scaffolding) menekankan bantuan guru yang dikurangkan secara berperingkat.\n• Erikson (psikososial): setiap peringkat umur mempunyai krisis yang perlu diselesaikan; murid sekolah rendah dipengaruhi pencapaian (industri vs. rasa rendah diri) dan penerimaan rakan sebaya.\n• Kohlberg (moral): pertimbangan moral berkembang daripada mematuhi peraturan kerana takut hukuman kepada memahami prinsip keadilan.\n• Bronfenbrenner (ekologi): individu berkembang dalam sistem berlapis — keluarga, sekolah, komuniti, budaya dan dasar."
+        },
+        {
+          "heading": "Perbezaan individu dan implikasi kepada guru",
+          "body": "Perbezaan individu merangkumi kebolehan dan bakat, gaya kognitif dan gaya pembelajaran (visual, auditori, kinestetik), kecerdasan pelbagai (verbal-linguistik, logik-matematik, visual-ruang, muzik, interpersonal, intrapersonal, kinestetik, naturalis), kadar kematangan serta keperluan khas.\n\nImplikasi kepada guru sekolah rendah:\n1. Kenali murid melalui pemerhatian, ujian ringkas, perbualan dan rekod prestasi.\n2. Jangan samakan umur dengan kesediaan belajar.\n3. Gunakan pengalaman konkrit: bahan maujud, gambar, aktiviti hands-on dan contoh harian.\n4. Berikan perancah (scaffolding): tunjuk contoh, beri panduan, kurangkan bantuan berperingkat.\n5. Pelbagaikan kaedah dan pentaksiran.\n6. Pupuk sosioemosi dalam bilik darjah yang selamat dan menggalakkan kerjasama.\n7. Bekerjasama dengan ibu bapa.\n\nRumusan: guru yang memahami prinsip, domain, faktor dan perbezaan individu akan merancang pengajaran mengikut kesediaan, keperluan dan potensi setiap murid."
         }
       ],
       "mindmap": "/images/psikologi-m2-peta-minda.webp",
