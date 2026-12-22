@@ -636,7 +636,7 @@
               <div class="kuiz-card">
                 <div class="kuiz-icon" aria-hidden="true">&#128396;</div>
                 <h3 id="week-quiz-title">Kuiz Minggu Ini</h3>
-                <p id="week-quiz-text">10 soalan dipilih secara rawak daripada bank soalan. Setiap soalan diberi masa 20 saat.</p>
+                <p id="week-quiz-text">10 soalan dipilih secara rawak daripada bank soalan. Setiap soalan diberi masa 40 saat.</p>
                 <button class="btn btn-gold" type="button" id="week-quiz-start-btn">Mula Kuiz</button>
               </div>
             </div>
@@ -646,7 +646,7 @@
                 <div class="kuiz-progress">
                   <span class="kuiz-qnum">Soalan <span id="week-quiz-qcur">1</span> / <span id="week-quiz-qtotal">10</span></span>
                   <div class="kuiz-timer-bar"><div class="kuiz-timer-fill" id="week-quiz-timer-fill"></div></div>
-                  <span class="kuiz-time" id="week-quiz-time">20s</span>
+                  <span class="kuiz-time" id="week-quiz-time">40s</span>
                 </div>
               </div>
               <div class="kuiz-card">
@@ -1244,7 +1244,7 @@
               <p class="eyebrow" id="kuiz-eyebrow">Uji pengetahuan anda</p>
               <h2 id="kuiz-heading">Kuiz Sejarah Pendidikan Malaysia</h2>
               <p class="section-lead" id="kuiz-lead">
-                10 soalan pilihan berganda, 20 saat setiap soalan. Slide akan ketepi secara automatik apabila masa tamat atau anda memilih jawapan.
+                10 soalan pilihan berganda, 40 saat setiap soalan. Slide akan ketepi secara automatik apabila masa tamat atau anda memilih jawapan.
               </p>
             </div>
           </div>
@@ -1253,7 +1253,7 @@
               <div class="kuiz-card">
                 <div class="kuiz-icon" aria-hidden="true">&#128396;</div>
                 <h3 id="kuiz-intro-title">Selamat datang ke Kuiz</h3>
-                <p id="kuiz-intro-text">Sedia uji pengetahuan tentang sejarah pendidikan Malaysia? Anda akan menjawab 10 soalan. Setiap soalan diberi masa 20 saat dan slide akan ketepi secara automatik.</p>
+                <p id="kuiz-intro-text">Sedia uji pengetahuan tentang sejarah pendidikan Malaysia? Anda akan menjawab 10 soalan. Setiap soalan diberi masa 40 saat dan slide akan ketepi secara automatik.</p>
                 <button class="btn btn-gold" type="button" id="kuiz-start-btn">Mula Kuiz</button>
               </div>
             </div>
@@ -1263,7 +1263,7 @@
                 <div class="kuiz-progress">
                   <span class="kuiz-qnum">Soalan <span id="kuiz-qcur">1</span> / 10</span>
                   <div class="kuiz-timer-bar"><div class="kuiz-timer-fill" id="kuiz-timer-fill"></div></div>
-                  <span class="kuiz-time" id="kuiz-time">20s</span>
+                  <span class="kuiz-time" id="kuiz-time">40s</span>
                 </div>
               </div>
               <div class="kuiz-card">
@@ -1541,7 +1541,7 @@
 
     <script src="hero-particles.js" defer></script>
     <script src="game.js" defer></script>
-    <script src="app.js?v=20261220a" defer></script>
+    <script src="app.js?v=20261222a" defer></script>
     <script>
       (function () {
         const QUIZ_MASTER = [
@@ -1738,10 +1738,11 @@
 
         let QUIZ = shuffle(QUIZ_MASTER).slice(0, 10);
 
+        const QUIZ_SECONDS = 40;
         let state = {
           current: 0,
           score: 0,
-          timeLeft: 20,
+          timeLeft: QUIZ_SECONDS,
           timer: null,
           answered: false
         };
@@ -1773,14 +1774,14 @@
         }
 
         function startTimer() {
-          state.timeLeft = 20;
+          state.timeLeft = QUIZ_SECONDS;
           timeDisplay.textContent = state.timeLeft + "s";
           timerFill.style.width = "100%";
           if (state.timer) clearInterval(state.timer);
           state.timer = setInterval(() => {
             state.timeLeft--;
             timeDisplay.textContent = state.timeLeft + "s";
-            timerFill.style.width = (state.timeLeft / 20 * 100) + "%";
+            timerFill.style.width = (state.timeLeft / QUIZ_SECONDS * 100) + "%";
             if (state.timeLeft <= 0) {
               clearInterval(state.timer);
               handleTimeout();
@@ -1880,7 +1881,7 @@
           QUIZ = shuffle(QUIZ_MASTER).slice(0, 10);
           state.current = 0;
           state.score = 0;
-          state.timeLeft = 20;
+          state.timeLeft = QUIZ_SECONDS;
           stopTimer();
         }
 

@@ -4,7 +4,7 @@
     "title": "TAHU Arkib USJ 7",
     "lead": "Pendidikan ialah asas pembentukan generasi berilmu, berakhlak dan berwawasan. Guru bukan sekadar penyampai ilmu, malah pembimbing serta inspirasi yang membentuk sahsiah dan masa depan demi kemajuan bangsa dan negara.",
     "yearSpan": "1816 — 2035",
-    "updatedAt": "2026-12-22T12:48:52.935Z",
+    "updatedAt": "2026-12-22T12:58:56.735Z",
     "updatedBy": "IPGKPT",
     "pages": {
       "courses": {
@@ -142,9 +142,9 @@
       "kuizHead": {
         "eyebrow": "Uji pengetahuan anda",
         "title": "Kuiz Sejarah Pendidikan Malaysia",
-        "lead": "10 soalan pilihan berganda, 20 saat setiap soalan. Slide akan ketepi secara automatik apabila masa tamat atau anda memilih jawapan.",
+        "lead": "10 soalan pilihan berganda, 40 saat setiap soalan. Slide akan ketepi secara automatik apabila masa tamat atau anda memilih jawapan.",
         "introTitle": "Selamat datang ke Kuiz",
-        "introText": "Sedia uji pengetahuan tentang sejarah pendidikan Malaysia? Anda akan menjawab 10 soalan. Setiap soalan diberi masa 20 saat dan slide akan ketepi secara automatik."
+        "introText": "Sedia uji pengetahuan tentang sejarah pendidikan Malaysia? Anda akan menjawab 10 soalan. Setiap soalan diberi masa 40 saat dan slide akan ketepi secara automatik."
       },
       "sejarahRefs": {
         "eyebrow": "Untuk dipercayai",

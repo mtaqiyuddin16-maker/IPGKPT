@@ -1687,7 +1687,8 @@
     }
   }
 
-  const weekQuizState = { pool: [], count: 10, remaining: [], currentSet: [], current: 0, score: 0, timeLeft: 20, timer: null, answered: false, bound: false };
+  const WEEK_QUIZ_SECONDS = 40;
+  const weekQuizState = { pool: [], count: 10, remaining: [], currentSet: [], current: 0, score: 0, timeLeft: WEEK_QUIZ_SECONDS, timer: null, answered: false, bound: false };
 
   function weekQuizShuffle(array) {
     const shuffled = array.slice();
@@ -1718,14 +1719,14 @@
   }
 
   function weekQuizStartTimer() {
-    weekQuizState.timeLeft = 20;
+    weekQuizState.timeLeft = WEEK_QUIZ_SECONDS;
     if (els.weekQuizTime) els.weekQuizTime.textContent = weekQuizState.timeLeft + "s";
     if (els.weekQuizTimerFill) els.weekQuizTimerFill.style.width = "100%";
     weekQuizStopTimer();
     weekQuizState.timer = setInterval(() => {
       weekQuizState.timeLeft -= 1;
       if (els.weekQuizTime) els.weekQuizTime.textContent = weekQuizState.timeLeft + "s";
-      if (els.weekQuizTimerFill) els.weekQuizTimerFill.style.width = Math.max(0, weekQuizState.timeLeft / 20 * 100) + "%";
+      if (els.weekQuizTimerFill) els.weekQuizTimerFill.style.width = Math.max(0, weekQuizState.timeLeft / WEEK_QUIZ_SECONDS * 100) + "%";
       if (weekQuizState.timeLeft <= 0) {
         weekQuizStopTimer();
         weekQuizHandleTimeout();
@@ -1851,7 +1852,7 @@
     if (els.weekQuizQTotal) els.weekQuizQTotal.textContent = picked.length;
     weekQuizState.current = 0;
     weekQuizState.score = 0;
-    weekQuizState.timeLeft = 20;
+    weekQuizState.timeLeft = WEEK_QUIZ_SECONDS;
     weekQuizStopTimer();
     weekQuizShowScreen("question");
     weekQuizRenderQuestion();
@@ -1875,7 +1876,7 @@
     if (!pool.length) return;
     if (els.weekQuizTitle) els.weekQuizTitle.textContent = `Kuiz Minggu ${num}: ${week.title || ""}`;
     if (els.weekQuizText) {
-      els.weekQuizText.textContent = `${count} soalan dipilih secara rawak daripada bank ${pool.length} soalan minggu ini. Setiap soalan diberi masa 20 saat. Klik Jawab Semula selepas tamat untuk set baharu daripada baki bank.`;
+      els.weekQuizText.textContent = `${count} soalan dipilih secara rawak daripada bank ${pool.length} soalan minggu ini. Setiap soalan diberi masa ${WEEK_QUIZ_SECONDS} saat. Klik Jawab Semula selepas tamat untuk set baharu daripada baki bank.`;
     }
     weekQuizShowScreen("intro");
     if (!weekQuizState.bound) {
