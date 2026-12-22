@@ -4,7 +4,7 @@
     "title": "TAHU Arkib USJ 7",
     "lead": "Pendidikan ialah asas pembentukan generasi berilmu, berakhlak dan berwawasan. Guru bukan sekadar penyampai ilmu, malah pembimbing serta inspirasi yang membentuk sahsiah dan masa depan demi kemajuan bangsa dan negara.",
     "yearSpan": "1816 — 2035",
-    "updatedAt": "2026-12-20T13:22:19.955Z",
+    "updatedAt": "2026-12-22T12:48:52.935Z",
     "updatedBy": "IPGKPT",
     "pages": {
       "courses": {
@@ -957,336 +957,777 @@
       "slides": "/docs/evolusi-pedagogi-malaysia.pptx",
       "quiz": [
         {
-          "q": "Perkataan pedagogi berasal daripada perkataan Yunani paedagogia yang berkaitan dengan...",
+          "q": "Murid Tahun 3 boleh menghafal definisi pedagogi tetapi tidak dapat menjelaskan mengapa cara mengajar perlu disesuaikan dengan keperluan murid. Apakah analisis paling tepat tentang kefahaman murid itu?",
           "o": [
-            "Membimbing dan mendidik kanak-kanak",
-            "Menghafal fakta secara mekanis",
-            "Melatih kemahiran tentera",
-            "Mengurus kewangan sekolah"
+            "Murid menghafal istilah tanpa memahami pedagogi sebagai ilmu dan amalan membantu murid belajar",
+            "Murid sudah menguasai pedagogi kerana dapat menghafal definisi",
+            "Murid hanya perlu menambah hafalan definisi yang sama",
+            "Pedagogi memang terhad kepada definisi, bukan amalan"
           ],
           "a": 0,
-          "x": "Paedagogia berasal daripada perkataan Yunani yang berkaitan dengan membimbing dan mendidik kanak-kanak."
+          "x": "[C4] Pedagogi merangkumi ilmu, teori dan amalan; hafalan definisi tanpa kefahaman amalan belum menunjukkan penguasaan."
         },
         {
-          "q": "Pedagogi bukan sekadar teknik mengajar kerana ia juga mempersoalkan...",
+          "q": "Dua guru mengajar topik yang sama. Guru A menerangkan semua kandungan manakala Guru B merancang aktiviti berdasarkan tahap murid dan menyemak kefahaman. Apakah kesimpulan yang paling wajar tentang perbezaan amalan mereka?",
           "o": [
-            "Cara menyampaikan isi kandungan sahaja",
-            "Untuk apa murid belajar dan bagaimana mereka belajar",
-            "Jadual waktu dan cuti sekolah",
-            "Saiz bangunan sekolah"
+            "Guru A lebih berkesan kerana menyampaikan semua kandungan",
+            "Guru B menunjukkan amalan pedagogi yang lebih menyeluruh kerana mengambil kira cara murid belajar",
+            "Kedua-dua guru menggunakan pedagogi yang sama",
+            "Guru B membuang masa kerana tidak menerangkan kandungan"
           ],
           "a": 1,
-          "x": "Pedagogi merangkumi tujuan pembelajaran, cara murid belajar mengikut tahap dan keperluan, serta peranan guru."
+          "x": "[C4] Pedagogi bukan sekadar penyampaian kandungan; ia merangkumi perancangan, sokongan dan pentaksiran pembelajaran murid."
         },
         {
-          "q": "Apakah yang dimaksudkan dengan model pedagogi?",
+          "q": "Mengapakah pedagogi tidak wajar dianggap sekadar teknik menyampaikan isi kandungan?",
           "o": [
-            "Senarai teknik soal jawab yang boleh digunakan guru",
-            "Jadual waktu rasmi kelas",
-            "Kerangka peranan guru, murid, aktiviti serta cara hasil dicapai dan dinilai",
-            "Dokumen perbelanjaan tahunan sekolah"
+            "Kerana teknik mengajar tidak pernah berguna",
+            "Kerana pedagogi hanya berkaitan hafalan",
+            "Kerana pedagogi turut mempersoalkan tujuan, cara murid belajar dan peranan guru",
+            "Kerana pedagogi tidak melibatkan perancangan"
           ],
           "a": 2,
-          "x": "Model pedagogi ialah gambaran menyeluruh tentang bagaimana pembelajaran sepatutnya berlaku."
+          "x": "[C4] Pedagogi merangkumi tujuan, proses pembelajaran, hubungan guru-murid dan penilaian, bukan hanya teknik."
         },
         {
-          "q": "Dalam pedagogi antik, guru dilihat sebagai...",
+          "q": "Seorang guru menggunakan kaedah yang sama untuk semua topik sepanjang tahun kerana ia mudah. Apakah penilaian paling wajar tentang amalan ini?",
           "o": [
-            "Pemudah cara yang hanya membimbing",
-            "Rakan sebaya murid",
-            "Penilai projek murid",
-            "Sumber utama ilmu dan autoriti dalam kelas"
+            "Amalan ini terbaik kerana konsisten",
+            "Amalan ini menjamin semua murid faham",
+            "Amalan ini tidak memberi kesan kepada pembelajaran",
+            "Amalan ini kurang berkesan kerana tidak mengambil kira perbezaan tujuan, tahap murid dan konteks"
           ],
           "a": 3,
-          "x": "Pedagogi antik menempatkan guru sebagai sumber utama ilmu dan autoriti, murid sebagai penerima."
+          "x": "[C5] Keberkesanan pedagogi bergantung pada kesesuaian dengan tujuan, tahap murid, bahan dan konteks."
         },
         {
-          "q": "Dalam pedagogi antik, murid berperanan sebagai...",
+          "q": "Apakah ciri yang membezakan model pedagogi daripada satu aktiviti pengajaran tunggal?",
           "o": [
-            "Penerima yang menurut, mendengar dan menghafal",
-            "Penyelidik bebas yang membina konsep sendiri",
-            "Pencipta tugasan mereka sendiri",
-            "Pengatur kurikulum sekolah"
+            "Model menerangkan keseluruhan peranan guru dan murid, aktiviti, hasil serta pentaksiran",
+            "Model hanya merujuk satu permainan dalam kelas",
+            "Model ialah senarai buku teks yang digunakan",
+            "Model hanya berkaitan jadual waktu sekolah"
           ],
           "a": 0,
-          "x": "Murid dalam kluster antik perlu menurut, mendengar dan menghafal."
+          "x": "[C4] Model pedagogi ialah kerangka menyeluruh tentang bagaimana pembelajaran sepatutnya berlaku dan dinilai."
         },
         {
-          "q": "Pedagogi antik berkait rapat dengan tradisi lama dari...",
+          "q": "Mengapakah tiada satu model pedagogi yang terbaik untuk semua kelas?",
           "o": [
-            "Tradisi pendidikan Mesir moden",
-            "Tradisi lama Yunani dan Romawi",
-            "Sistem persekolahan Jepun",
-            "Pendidikan dewasa Amerika"
+            "Kerana semua model mempunyai kelemahan yang sama",
+            "Kerana tujuan pembelajaran, tahap murid, bahan dan konteks sekolah berbeza",
+            "Kerana guru tidak dibenarkan memilih model",
+            "Kerana murid tidak memerlukan model"
           ],
           "a": 1,
-          "x": "Pedagogi antik berkait dengan tradisi lama Yunani dan Romawi."
+          "x": "[C4] Guru perlu memilih dan menyesuaikan model mengikut tujuan, tahap murid, bahan dan konteks."
         },
         {
-          "q": "Apakah ciri utama pedagogi klasik?",
+          "q": "Apakah yang perlu dianalisis oleh guru sebelum memilih model pedagogi?",
           "o": [
-            "Tiada jadual dan penilaian",
-            "Murid menentukan kurikulum sendiri",
-            "Persekolahan formal yang tersusun dengan kurikulum, jadual dan pentaksiran yang sistematik",
-            "Pembelajaran sepenuhnya melalui permainan bebas"
+            "Warna bilik darjah dan jenama perabot",
+            "Bilangan guru lain di sekolah",
+            "Tujuan pembelajaran, tahap murid, bahan tersedia dan konteks kelas",
+            "Harga buku teks di pasaran"
           ],
           "a": 2,
-          "x": "Pedagogi klasik berkembang dalam persekolahan formal yang lebih tersusun dan sistematik."
+          "x": "[C4] Pemilihan model perlu selaras dengan tujuan, tahap murid, bahan dan konteks pengajaran."
         },
         {
-          "q": "Tumpuan pedagogi klasik ialah...",
+          "q": "Seorang guru memilih model berpusatkan guru untuk memperkenalkan konsep baharu yang kompleks, kemudian beralih kepada aktiviti kumpulan selepas murid memahami asas. Apakah justifikasi terbaik bagi pemilihan ini?",
           "o": [
-            "Hafalan tanpa pemahaman guru",
-            "Kebebasan murid tanpa bimbingan",
-            "Teknologi digital semata-mata",
-            "Penguasaan pengetahuan dan kemahiran asas secara berperingkat"
+            "Guru tidak konsisten dan patut menggunakan satu model sahaja",
+            "Aktiviti kumpulan tidak pernah sesuai untuk konsep baharu",
+            "Model berpusatkan guru sentiasa lebih baik daripada model lain",
+            "Model disesuaikan dengan tujuan dan peringkat pembelajaran murid"
           ],
           "a": 3,
-          "x": "Walaupun masih banyak berpustakan guru, tumpuannya ialah penguasaan asas secara berperingkat."
+          "x": "[C5] Guru boleh menyesuaikan model mengikut keperluan; tiada satu model yang sesuai untuk semua peringkat."
         },
         {
-          "q": "Pedagogi kontemporari ialah pedagogi abad kini yang...",
+          "q": "Seorang guru mendapati murid bosan semasa penerangan panjang. Berdasarkan prinsip pedagogi, apakah tindakan yang paling wajar dianalisis?",
           "o": [
-            "Berpusatkan murid dan pembelajaran aktif",
-            "Berpusatkan guru dan hafalan",
-            "Berpusatkan disiplin dan hukuman",
-            "Berpusatkan peperiksaan akhir sahaja"
+            "Mempelbagaikan aktiviti dan penglibatan murid supaya pembelajaran lebih bermakna",
+            "Memanjangkan penerangan supaya semua kandungan habis",
+            "Mengurangkan bilangan murid dalam kelas",
+            "Mengabaikan reaksi murid kerana kandungan lebih penting"
           ],
           "a": 0,
-          "x": "Pedagogi kontemporari berpusatkan murid dan menekankan pembelajaran aktif."
+          "x": "[C4] Pedagogi menekankan penglibatan aktif murid dan pembelajaran bermakna, bukan penerangan sehala berpanjangan."
         },
         {
-          "q": "Dalam pedagogi kontemporari, guru bertindak sebagai...",
+          "q": "Dalam pedagogi antik, murid diminta menghafal teks dan menerima kata guru tanpa soal. Apakah kesan yang paling mungkin terhadap pembelajaran mendalam?",
           "o": [
-            "Sumber mutlak yang tidak boleh dicabar",
-            "Fasilitator dan pembimbing pembelajaran murid",
-            "Pemerhati pasif yang tidak membantu",
-            "Pentadbir sekolah sahaja"
+            "Murid pasti lebih kreatif",
+            "Kefahaman konsep mungkin cetek kerana pembelajaran tertumpu pada ingatan",
+            "Murid lebih mudah membuat generalisasi",
+            "Murid lebih berani mencuba idea baharu"
           ],
           "a": 1,
-          "x": "Guru kontemporari bertindak sebagai fasilitator dan pembimbing, bukan sumber mutlak."
+          "x": "[C4] Pembelajaran yang hanya menekankan hafalan dan kepatuhan kurang menyokong kefahaman mendalam."
         },
         {
-          "q": "Antara komponen penting pedagogi kontemporari ialah...",
+          "q": "Mengapakah pedagogi antik kurang menyokong pemikiran kritis?",
           "o": [
-            "Hafalan, hukuman dan ceramah panjang",
-            "Jadual padat tanpa aktiviti murid",
-            "Teknologi digital, pembelajaran bersepadu, pembelajaran bermakna dan pentaksiran berterusan",
-            "Satu buku teks untuk semua subjek"
+            "Kerana guru tidak mempunyai pengetahuan",
+            "Kerana murid tidak dibenarkan masuk kelas",
+            "Kerana murid ditempatkan sebagai penerima pasif yang hanya mendengar dan menghafal",
+            "Kerana tiada buku teks digunakan"
           ],
           "a": 2,
-          "x": "Komponen kontemporari termasuk teknologi digital, pembelajaran bersepadu dan bermakna serta pentaksiran berterusan."
+          "x": "[C4] Pemikiran kritis memerlukan peluang menyoal, berbincang dan menilai idea, bukan hanya menerima maklumat."
         },
         {
-          "q": "Sebagai implikasi kepada guru sekolah rendah, langkah pertama sebelum memilih cara mengajar ialah...",
+          "q": "Seorang guru mengajar secara kuliah sehala sepanjang tahun tanpa perbincangan atau penerokaan. Amalan ini paling menyerupai kluster pedagogi yang mana?",
           "o": [
-            "Terus mengajar tanpa menyemak tahap murid",
-            "Mengasingkan murid mengikut keputusan peperiksaan sahaja",
-            "Membandingkan murid setiap hari",
-            "Kenal pasti tahap perkembangan dan keperluan murid"
+            "Pedagogi kontemporari",
+            "Pembelajaran berasaskan projek",
+            "Pembelajaran terbeza",
+            "Pedagogi antik"
           ],
           "a": 3,
-          "x": "Guru perlu mengenal pasti tahap perkembangan dan keperluan murid sebelum memilih cara mengajar."
+          "x": "[C4] Kuliah sehala dengan murid sebagai penerima pasif ialah ciri pedagogi antik."
         },
         {
-          "q": "Guru menerangkan konsep baharu, membimbing latihan murid, kemudian menyediakan aktiviti penerokaan kendiri. Ini menunjukkan guru...",
+          "q": "Apakah andaian utama tentang murid dalam pedagogi antik?",
           "o": [
-            "Mengimbangkan peranan sebagai penyampai, pembimbing dan pemudah cara mengikut situasi",
-            "Hanya berperanan sebagai penyampai pada semua masa",
-            "Hanya berperanan sebagai pemudah cara walau murid perlukan penerangan",
-            "Bersikap pasif sebagai pemerhati"
+            "Murid perlu menurut dan menerima ilmu daripada guru sebagai autoriti",
+            "Murid perlu meneroka dan membina pengetahuan sendiri",
+            "Murid perlu bekerjasama dalam kumpulan",
+            "Murid perlu menilai keberkesanan guru"
           ],
           "a": 0,
-          "x": "Peranan guru perlu diseimbangkan mengikut situasi pembelajaran."
+          "x": "[C4] Pedagogi antik meletakkan guru sebagai sumber utama ilmu dan murid sebagai penerima."
         },
         {
-          "q": "Adakah satu model pedagogi paling sesuai untuk semua keadaan?",
+          "q": "Dalam situasi tertentu, latihan berulang daripada pedagogi antik masih berguna. Apakah justifikasi yang paling wajar?",
           "o": [
-            "Ya, satu model terbaik untuk semua kelas",
-            "Tidak, ia bergantung pada tujuan pembelajaran, tahap murid, bahan dan konteks",
-            "Bergantung pada pilihan guru tanpa mengambil kira murid",
-            "Bergantung pada buku teks sahaja"
+            "Latihan berulang patut menggantikan semua aktiviti lain",
+            "Latihan berulang membantu automasi kemahiran asas jika digunakan secara terhad dan disertai kefahaman",
+            "Latihan berulang menjamin pemikiran kritis",
+            "Latihan berulang tidak pernah berguna dalam pembelajaran"
           ],
           "a": 1,
-          "x": "Tiada satu model yang paling sesuai untuk semua keadaan."
+          "x": "[C5] Latihan berulang boleh membantu automasi, tetapi perlu seimbang dengan aktiviti yang membina kefahaman."
         },
         {
-          "q": "Pedagogi merangkumi semua aspek berikut kecuali...",
+          "q": "Mengapakah autoriti guru yang terlalu tinggi dalam pedagogi antik boleh menghalang murid daripada bertanya?",
           "o": [
-            "Hubungan guru dengan murid",
-            "Cara pengetahuan disampaikan dan dibina",
-            "Jadual waktu dan cuti sekolah",
-            "Perancangan, pelaksanaan dan penilaian pembelajaran"
+            "Murid tidak mempunyai soalan langsung",
+            "Murid sudah mengetahui semua jawapan",
+            "Murid mungkin takut dianggap mempersoalkan guru dan memilih diam",
+            "Guru tidak membenarkan buku digunakan"
           ],
           "a": 2,
-          "x": "Pedagogi merangkumi hubungan, penyampaian dan pembinaan pengetahuan, perancangan, pelaksanaan dan penilaian; jadual waktu bukan teras pedagogi."
+          "x": "[C4] Hubungan yang terlalu berautoriti boleh mengekang keberanian murid untuk bertanya dan menyuarakan idea."
         },
         {
-          "q": "Seorang guru mahir bercakap di kelas tetapi tidak memahami tahap dan cara murid belajar. Kelemahannya ialah...",
+          "q": "Apakah perbezaan utama peranan guru dalam pedagogi antik berbanding pedagogi kontemporari?",
           "o": [
-            "Dia tidak pandai bercakap",
-            "Dia tidak menggunakan buku teks",
-            "Dia terlalu banyak memberi tugasan",
-            "Dia kurang memahami pedagogi secara menyeluruh kerana pedagogi bukan sekadar penyampaian"
+            "Kedua-duanya menolak peranan guru",
+            "Guru antik sebagai fasilitator, guru kontemporari sebagai pensyarah",
+            "Kedua-duanya hanya memberi ujian",
+            "Guru antik sebagai sumber dan autoriti, guru kontemporari sebagai fasilitator dan pembimbing"
           ],
           "a": 3,
-          "x": "Pedagogi bukan sekadar teknik menyampaikan, tetapi memahami bagaimana murid belajar."
+          "x": "[C4] Pedagogi antik berpusatkan guru, manakala pedagogi kontemporari berpusatkan murid dengan guru sebagai fasilitator."
         },
         {
-          "q": "Pembelajaran dalam pedagogi antik lebih banyak bergantung kepada...",
+          "q": "Seorang guru mengekalkan hafalan dan disiplin ketat kerana ingin murid lulus peperiksaan. Apakah risiko yang paling wajar dipertimbangkan?",
           "o": [
-            "Ingatan, disiplin dan latihan berulang",
-            "Penerokaan dan projek kumpulan",
-            "Pembelajaran kendiri digital",
-            "Perbincangan dan refleksi murid"
+            "Murid mungkin lulus tetapi kurang kemahiran berfikir dan belajar secara bermakna",
+            "Murid pasti gagal dalam semua peperiksaan",
+            "Murid tidak akan mematuhi sebarang peraturan",
+            "Tiada risiko kerana peperiksaan ialah matlamat tunggal"
           ],
           "a": 0,
-          "x": "Pedagogi antik bergantung pada ingatan, disiplin dan latihan berulang."
+          "x": "[C5] Kejayaan peperiksaan tanpa kefahaman dan kemahiran berfikir boleh menjejaskan pembelajaran jangka panjang."
         },
         {
-          "q": "Bagaimanakah pedagogi klasik berbeza daripada pedagogi antik?",
+          "q": "Bagaimanakah guru boleh mengekalkan manfaat latihan berulang tanpa mengulang kelemahan pedagogi antik?",
           "o": [
-            "Klasik lebih bebas daripada antik",
-            "Klasik lebih tersusun dan sistematik walaupun masih banyak berpusatkan guru",
-            "Klasik sama sekali tidak menilai murid",
-            "Klasik menolak kurikulum"
+            "Menambah bilangan latihan tanpa penjelasan",
+            "Menggabungkan latihan berulang dengan penjelasan konsep, contoh dan peluang murid bertanya",
+            "Melarang murid bertanya semasa latihan",
+            "Menggantikan semua latihan dengan hafalan"
           ],
           "a": 1,
-          "x": "Klasik lebih tersusun dengan kurikulum, jadual dan pentaksiran sistematik."
+          "x": "[C5] Latihan berulang perlu disertai kefahaman dan interaksi supaya tidak menjadi hafalan semata-mata."
         },
         {
-          "q": "Dalam pedagogi kontemporari, murid digalakkan untuk...",
+          "q": "Apakah ciri yang membezakan pedagogi klasik daripada pedagogi antik?",
           "o": [
-            "Menghafal sahaja sepanjang masa",
-            "Menyalin nota guru",
-            "Meneroka, berbincang, bekerjasama dan menyelesaikan masalah",
-            "Menunggu arahan pada setiap masa"
+            "Murid sepenuhnya menentukan kurikulum",
+            "Tiada pentaksiran langsung",
+            "Kurikulum, jadual dan pentaksiran lebih sistematik serta guru merupakan pendidik terlatih",
+            "Guru tidak memerlukan latihan"
           ],
           "a": 2,
-          "x": "Murid kontemporari digalakkan meneroka, berbincang, bekerjasama dan menyelesaikan masalah."
+          "x": "[C4] Pedagogi klasik berkembang dalam persekolahan formal yang lebih tersusun berbanding pedagogi antik."
         },
         {
-          "q": "Pentaksiran dalam implikasi pedagogi kepada guru sekolah rendah berfungsi untuk...",
+          "q": "Mengapakah pedagogi klasik dianggap lebih tersusun daripada pedagogi antik?",
           "o": [
-            "Menghukum murid yang lemah sahaja",
-            "Mengasingkan murid mengikut pencapaian",
-            "Mengisi rekod pentadbiran sahaja",
-            "Memahami kemajuan murid dan memperbaiki pengajaran"
+            "Kerana murid bebas memilih semua aktiviti",
+            "Kerana tiada peranan guru",
+            "Kerana pembelajaran hanya melalui permainan",
+            "Kerana terdapat kurikulum, jadual waktu dan pentaksiran yang sistematik"
           ],
           "a": 3,
-          "x": "Pentaksiran digunakan untuk memahami kemajuan murid dan memperbaiki pengajaran."
+          "x": "[C4] Struktur kurikulum, jadual dan pentaksiran menjadikan pedagogi klasik lebih terancang."
         },
         {
-          "q": "Di sekolah rendah, persoalan pedagogi penting kerana...",
+          "q": "Dalam pedagogi klasik, pembelajaran masih berpusatkan guru tetapi tumpuan diberi kepada penguasaan asas secara berperingkat. Apakah implikasi kepada murid yang lambat menguasai?",
           "o": [
-            "Murid berada pada tahap perkembangan yang berbeza dan memerlukan sokongan yang sesuai",
-            "Semua murid belajar pada kadar yang sama",
-            "Tahap perkembangan tidak mempengaruhi pembelajaran",
-            "Guru tidak perlu mengambil kira keperluan murid"
+            "Murid mungkin ketinggalan jika tiada sokongan tambahan dan penyesuaian",
+            "Murid pasti menguasai semua kemahiran",
+            "Murid tidak memerlukan bantuan",
+            "Guru tidak perlu memantau kemajuan"
           ],
           "a": 0,
-          "x": "Murid sekolah rendah berbeza tahap perkembangan dan memerlukan sokongan pembelajaran yang sesuai."
+          "x": "[C4] Pembelajaran berperingkat memerlukan sokongan tambahan bagi murid yang memerlukan lebih masa."
         },
         {
-          "q": "Antara pernyataan berikut, yang manakah benar tentang model pedagogi?",
+          "q": "Apakah kekuatan utama pedagogi klasik dalam memastikan kesinambungan pembelajaran?",
           "o": [
-            "Semua model menekankan penerokaan oleh murid",
-            "Ada model menekankan penerangan dan latihan oleh guru, ada yang menekankan penerokaan dan pembinaan pengetahuan oleh murid",
-            "Model hanya berbeza pada namanya sahaja",
-            "Model tidak mempengaruhi jenis aktiviti kelas"
+            "Kebebasan murid sepenuhnya",
+            "Struktur kurikulum dan pentaksiran yang sistematik",
+            "Ketidakgunaan bahan pembelajaran",
+            "Penghapusan peranan guru"
           ],
           "a": 1,
-          "x": "Model yang berbeza menekankan pendekatan yang berbeza, daripada penerangan guru hingga penerokaan murid."
+          "x": "[C4] Kurikulum dan pentaksiran sistematik membantu memastikan pembelajaran berterusan dan teratur."
         },
         {
-          "q": "Peranan teknologi digital dalam pedagogi kontemporari ialah sebagai...",
+          "q": "Apakah batasan pedagogi klasik dari sudut penglibatan murid?",
           "o": [
-            "Pengganti guru sepenuhnya",
-            "Alat hiburan murid sahaja",
-            "Sokongan kepada pembelajaran aktif dan bermakna bersama komponen pedagogi lain",
-            "Medium peperiksaan dalam talian sahaja"
+            "Murid terlalu banyak meneroka",
+            "Murid tidak mempunyai guru",
+            "Murid kurang diberi ruang meneroka dan membina pengetahuan sendiri",
+            "Murid tidak menerima sebarang pentaksiran"
           ],
           "a": 2,
-          "x": "Teknologi ialah komponen sokongan kepada pembelajaran aktif dan bermakna, bukan pengganti guru."
+          "x": "[C4] Walaupun tersusun, pedagogi klasik masih berpusatkan guru dan kurang menekankan penerokaan murid."
         },
         {
-          "q": "Situasi manakah menunjukkan kluster pedagogi antik?",
+          "q": "Seorang guru mengikut sukatan, jadual dan ujian dengan teliti tetapi jarang memberi ruang penerokaan. Amalan ini paling hampir dengan kluster pedagogi yang mana?",
           "o": [
-            "Murid menjalankan projek digital secara berkumpulan",
-            "Murid berbincang menyelesaikan masalah sebenar",
-            "Murid meneroka bahan alam untuk membina konsep",
-            "Guru berceramah, murid duduk mendengar, menyalin dan menghafal"
+            "Pedagogi kontemporari",
+            "Pembelajaran berasaskan inkuiri",
+            "Pembelajaran terbeza",
+            "Pedagogi klasik"
           ],
           "a": 3,
-          "x": "Duduk mendengar, menyalin dan menghafal dengan guru sebagai sumber mutlak ialah ciri antik."
+          "x": "[C4] Kepatuhan pada sukatan, jadual dan ujian yang tersusun ialah ciri pedagogi klasik."
         },
         {
-          "q": "Situasi manakah menunjukkan kluster pedagogi klasik?",
+          "q": "Bagaimanakah pentaksiran dalam pedagogi klasik berbeza daripada pedagogi kontemporari dari sudut tujuan?",
           "o": [
-            "Kurikulum berperingkat, jadual tersusun dan pentaksiran sistematik oleh guru terlatih",
-            "Murid bebas tanpa jadual dan kurikulum",
-            "Guru tidak merancang sebarang aktiviti",
-            "Pembelajaran hanya melalui permainan bebas"
+            "Klasik lebih berfokus pada penguasaan kandungan, kontemporari menekankan pentaksiran berterusan untuk penambahbaikan",
+            "Klasik tidak menggunakan pentaksiran langsung",
+            "Kontemporari menolak semua bentuk pentaksiran",
+            "Kedua-duanya hanya menggunakan peperiksaan akhir tahun"
           ],
           "a": 0,
-          "x": "Ciri klasik ialah persekolahan formal yang tersusun dan sistematik."
+          "x": "[C5] Pentaksiran klasik lebih berorientasikan kandungan, manakala kontemporari menekankan maklum balas dan penambahbaikan."
         },
         {
-          "q": "Situasi manakah menunjukkan kluster pedagogi kontemporari?",
+          "q": "Apakah kesan pentaksiran yang terlalu berfokuskan markah dalam pedagogi klasik?",
           "o": [
-            "Guru syarahan dua jam tanpa murid bergerak",
-            "Projek berkumpulan menggunakan teknologi menyelesaikan masalah sebenar dengan guru sebagai fasilitator",
-            "Latihan hafalan fakta secara berulang sahaja",
-            "Hukuman diberikan kepada murid yang bertanya"
+            "Murid pasti lebih kreatif",
+            "Murid mungkin belajar untuk peperiksaan dan kurang menumpukan kefahaman mendalam",
+            "Murid tidak memerlukan maklum balas",
+            "Guru tidak perlu merancang pengajaran"
           ],
           "a": 1,
-          "x": "Projek berkumpulan berfasilitator untuk menyelesaikan masalah sebenar ialah ciri kontemporari."
+          "x": "[C4] Tumpuan berlebihan pada markah boleh mengalihkan perhatian daripada kefahaman dan pembelajaran bermakna."
         },
         {
-          "q": "Hubungan guru dengan murid dalam pedagogi bermaksud...",
+          "q": "Mengapakah pedagogi klasik masih relevan dalam sesetengah konteks?",
           "o": [
-            "Guru sentiasa mengarah tanpa mendengar murid",
-            "Murid sentiasa mengarah guru",
-            "Peranan berubah antara penyampai, pembimbing dan pemudah cara mengikut keperluan pembelajaran",
-            "Tiada hubungan diperlukan untuk murid belajar"
+            "Ia menjamin semua murid berfikir kritis",
+            "Ia tidak memerlukan guru terlatih",
+            "Ia menyediakan struktur dan asas pengetahuan yang tersusun untuk pembelajaran lanjutan",
+            "Ia menolak semua bentuk pentaksiran"
           ],
           "a": 2,
-          "x": "Peranan guru berubah mengikut situasi: penyampai, pembimbing atau pemudah cara."
+          "x": "[C4] Struktur dan asas pengetahuan yang kukuh masih berguna dalam konteks tertentu."
         },
         {
-          "q": "Guru menggunakan hasil kerja murid hari ini untuk menyesuaikan semula pengajarannya esok hari. Ini menunjukkan pedagogi merangkumi...",
+          "q": "Apakah yang perlu ditambah pada pedagogi klasik supaya lebih selaras dengan keperluan murid hari ini?",
           "o": [
-            "Pentaksiran hanya untuk gred akhir",
-            "Pengabaian hasil pentaksiran",
-            "Penilaian yang tidak berkaitan dengan pengajaran",
-            "Penilaian untuk memperbaiki pembelajaran"
+            "Lebih banyak hafalan tanpa perbincangan",
+            "Pengurangan semua bentuk struktur",
+            "Penghapusan peranan guru",
+            "Peluang penerokaan, perbincangan dan pentaksiran yang menyokong kefahaman"
           ],
           "a": 3,
-          "x": "Pedagogi merangkumi penilaian yang digunakan untuk memperbaiki pengajaran."
+          "x": "[C5] Pedagogi klasik boleh diperkaya dengan elemen aktif dan pentaksiran formatif tanpa kehilangan struktur."
         },
         {
-          "q": "Rumusan guru sekolah rendah hari ini berdasarkan Minggu 1 ialah guru perlu...",
+          "q": "Apakah ciri utama yang membezakan pedagogi kontemporari daripada pedagogi klasik?",
           "o": [
-            "Memahami bagaimana murid belajar supaya pembelajaran menjadi bermakna, bersepadu dan menyeronokkan",
-            "Hanya menyampaikan isi kandungan di hadapan kelas",
-            "Hanya menghabiskan buku teks mengikut jadual",
-            "Hanya menyediakan murid untuk peperiksaan"
+            "Pembelajaran berpusatkan murid dengan aktiviti aktif, kolaboratif dan bermakna",
+            "Penekanan pada hafalan dan kepatuhan",
+            "Penghapusan penggunaan teknologi",
+            "Guru sebagai satu-satunya sumber ilmu"
           ],
           "a": 0,
-          "x": "Guru hari ini perlu memahami cara murid belajar, bukan sekadar menyampaikan kandungan."
+          "x": "[C4] Pedagogi kontemporari menekankan penglibatan aktif, kerjasama dan pembelajaran bermakna."
         },
         {
-          "q": "Hubungan Minggu 1 dengan Minggu 2 ialah...",
+          "q": "Mengapakah guru dalam pedagogi kontemporari lebih bersifat fasilitator?",
           "o": [
-            "Minggu 1 telah membincangkan semua model pengajaran secara terperinci",
-            "Minggu 1 ialah asas konsep dan kluster pedagogi sebelum model pengajaran diperincikan pada Minggu 2",
-            "Minggu 1 hanya tentang sejarah bangunan sekolah",
-            "Minggu 1 tidak berkaitan dengan Minggu 2"
+            "Kerana guru tidak mempunyai pengetahuan kandungan",
+            "Kerana murid digalakkan meneroka dan membina pengetahuan dengan bimbingan guru",
+            "Kerana murid tidak memerlukan bimbingan",
+            "Kerana semua jawapan mesti datang daripada murid"
           ],
           "a": 1,
-          "x": "Minggu 1 mengasas konsep dan kluster pedagogi; model pengajaran diperincikan pada Minggu 2."
+          "x": "[C4] Fasilitator membimbing dan menyokong pembelajaran murid, bukan sekadar menyampaikan maklumat."
+        },
+        {
+          "q": "Dalam pembelajaran berpusatkan murid, apakah peranan guru yang paling tepat?",
+          "o": [
+            "Menyampaikan semua jawapan tanpa membenarkan perbincangan",
+            "Mengawal setiap langkah murid tanpa memberi ruang",
+            "Membimbing, memudah cara dan menyediakan sokongan pembelajaran",
+            "Membiarkan murid tanpa sebarang panduan"
+          ],
+          "a": 2,
+          "x": "[C4] Guru berperanan sebagai pembimbing dan pemudah cara yang menyediakan struktur serta sokongan."
+        },
+        {
+          "q": "Apakah risiko jika guru menggelar dirinya fasilitator tetapi tidak merancang struktur aktiviti?",
+          "o": [
+            "Murid pasti lebih berdikari",
+            "Aktiviti kumpulan pasti berjalan lancar",
+            "Tiada risiko kerana fasilitator tidak perlu merancang",
+            "Pembelajaran boleh hilang arah dan murid tidak mencapai objektif"
+          ],
+          "a": 3,
+          "x": "[C5] Fasilitasi yang berkesan memerlukan objektif, struktur dan pemantauan yang jelas."
+        },
+        {
+          "q": "Seorang guru menggunakan projek kumpulan, teknologi digital dan pentaksiran berterusan. Amalan ini paling mencerminkan kluster pedagogi yang mana?",
+          "o": [
+            "Pedagogi kontemporari",
+            "Pedagogi antik",
+            "Pedagogi klasik",
+            "Pendekatan hafalan tradisional"
+          ],
+          "a": 0,
+          "x": "[C4] Projek, teknologi dan pentaksiran berterusan ialah ciri pedagogi kontemporari."
+        },
+        {
+          "q": "Mengapakah teknologi dalam pedagogi kontemporari perlu digunakan sebagai alat dan bukan matlamat?",
+          "o": [
+            "Kerana teknologi tidak pernah berguna",
+            "Kerana teknologi perlu menyokong pembelajaran, bukan menggantikan objektif pengajaran",
+            "Kerana murid tidak boleh menggunakan teknologi",
+            "Kerana teknologi menjamin semua murid faham"
+          ],
+          "a": 1,
+          "x": "[C4] Teknologi ialah alat bantu; keberkesanannya bergantung pada keselarasan dengan objektif pembelajaran."
+        },
+        {
+          "q": "Apakah kesan penggunaan teknologi tanpa objektif pembelajaran yang jelas?",
+          "o": [
+            "Murid pasti lebih faham",
+            "Guru tidak perlu merancang",
+            "Aktiviti mungkin menarik tetapi tidak menyumbang kepada pencapaian objektif",
+            "Semua murid akan aktif secara bermakna"
+          ],
+          "a": 2,
+          "x": "[C4] Teknologi tanpa hala tuju boleh menjadi gangguan dan tidak menyokong pembelajaran."
+        },
+        {
+          "q": "Bagaimanakah pedagogi kontemporari menyokong pembelajaran bermakna?",
+          "o": [
+            "Dengan menambah bilangan hafalan",
+            "Dengan mengurangkan interaksi murid",
+            "Dengan menolak pentaksiran",
+            "Dengan mengaitkan pembelajaran dengan pengalaman murid melalui aktiviti aktif dan reflektif"
+          ],
+          "a": 3,
+          "x": "[C4] Pembelajaran bermakna berlaku apabila murid mengaitkan idea baharu dengan pengalaman dan kefahaman sedia ada."
+        },
+        {
+          "q": "Apakah cabaran utama melaksanakan pedagogi kontemporari dalam kelas besar?",
+          "o": [
+            "Memastikan setiap murid terlibat aktif dan mendapat bimbingan yang mencukupi",
+            "Tiada cabaran langsung",
+            "Murid tidak memerlukan bimbingan",
+            "Guru tidak perlu merancang aktiviti"
+          ],
+          "a": 0,
+          "x": "[C4] Kelas besar menyukarkan pemantauan dan penglibatan menyeluruh, jadi strategi pengurusan perlu dirancang."
+        },
+        {
+          "q": "Bagaimanakah guru boleh mengatasi cabaran penglibatan aktif dalam kelas besar?",
+          "o": [
+            "Mengurangkan semua aktiviti kepada kuliah",
+            "Menggunakan aktiviti berpasangan, stesen pembelajaran dan pemantauan berkumpulan yang terancang",
+            "Mengabaikan murid yang pasif",
+            "Menambah penerangan tanpa semakan kefahaman"
+          ],
+          "a": 1,
+          "x": "[C5] Struktur aktiviti kecil dan pemantauan terancang boleh meningkatkan penglibatan dalam kelas besar."
+        },
+        {
+          "q": "Seorang guru beralih daripada kuliah sehala kepada perbincangan kumpulan selepas murid menguasai fakta asas. Apakah analisis terbaik tentang perubahan ini?",
+          "o": [
+            "Guru telah meninggalkan semua prinsip pedagogi",
+            "Guru tidak lagi mengajar kandungan",
+            "Guru menggabungkan kekuatan pedagogi klasik dan kontemporari mengikut tujuan pembelajaran",
+            "Guru sepatutnya kekal dengan kuliah sepanjang tahun"
+          ],
+          "a": 2,
+          "x": "[C5] Guru profesional boleh menggabungkan pendekatan mengikut keperluan dan peringkat pembelajaran."
+        },
+        {
+          "q": "Antara berikut, yang manakah paling menunjukkan pedagogi kontemporari yang berkesan dan bukan sekadar aktiviti meriah?",
+          "o": [
+            "Bilik darjah bising sepanjang masa",
+            "Murid menyalin nota tanpa semakan",
+            "Guru memberi banyak ganjaran tanpa pembelajaran",
+            "Murid meneroka, berbincang dan dapat menerangkan kefahaman mereka"
+          ],
+          "a": 3,
+          "x": "[C5] Keberkesanan pedagogi dinilai melalui kefahaman dan penglibatan bermakna, bukan sekadar keriuhan aktiviti."
+        },
+        {
+          "q": "Mengapakah guru perlu mengenal pasti tahap perkembangan murid sebelum memilih pedagogi?",
+          "o": [
+            "Supaya aktiviti dan sokongan sesuai dengan kesediaan murid",
+            "Supaya guru boleh menggunakan satu kaedah untuk semua",
+            "Supaya murid tidak perlu terlibat",
+            "Supaya pentaksiran boleh dihapuskan"
+          ],
+          "a": 0,
+          "x": "[C4] Kesediaan murid mempengaruhi keberkesanan sesuatu pendekatan pengajaran."
+        },
+        {
+          "q": "Apakah kesan jika guru menggunakan pedagogi kontemporari tanpa pentaksiran berterusan?",
+          "o": [
+            "Murid pasti cemerlang dalam peperiksaan",
+            "Guru sukar mengetahui sama ada murid benar-benar memahami dan memerlukan bantuan",
+            "Guru tidak perlu menyesuaikan pengajaran",
+            "Pembelajaran akan berjalan tanpa sebarang masalah"
+          ],
+          "a": 1,
+          "x": "[C5] Pentaksiran berterusan membolehkan guru menyesuaikan sokongan berdasarkan bukti pembelajaran."
+        },
+        {
+          "q": "Bagaimanakah pentaksiran boleh digunakan untuk memperbaiki pedagogi, bukan sekadar memberi gred?",
+          "o": [
+            "Menyimpan markah tanpa tindakan",
+            "Membandingkan murid secara terbuka",
+            "Menggunakan maklum balas dan bukti pembelajaran untuk merancang pengajaran susulan",
+            "Menggunakan gred sebagai satu-satunya matlamat"
+          ],
+          "a": 2,
+          "x": "[C5] Pentaksiran formatif menyokong penambahbaikan pengajaran apabila maklum balasnya digunakan."
+        },
+        {
+          "q": "Seorang guru menilai keberkesanan pengajarannya berdasarkan markah ujian sahaja. Apakah kelemahan analisis ini?",
+          "o": [
+            "Markah sentiasa salah",
+            "Ujian tidak pernah berguna",
+            "Murid tidak perlu dinilai",
+            "Markah tidak menggambarkan sepenuhnya proses pembelajaran dan kemahiran lain murid"
+          ],
+          "a": 3,
+          "x": "[C5] Penilaian keberkesanan perlu mengambil kira bukti proses, kemahiran dan maklum balas murid."
+        },
+        {
+          "q": "Apakah keseimbangan peranan guru yang disarankan dalam pedagogi moden?",
+          "o": [
+            "Penyampai, pembimbing dan pemudah cara mengikut situasi pembelajaran",
+            "Hanya penyampai sepanjang masa",
+            "Hanya pemerhati tanpa penglibatan",
+            "Hanya pemberi hukuman"
+          ],
+          "a": 0,
+          "x": "[C4] Guru perlu menyesuaikan peranan mengikut keperluan dan tujuan pembelajaran."
+        },
+        {
+          "q": "Mengapakah penglibatan aktif murid penting dalam pembelajaran?",
+          "o": [
+            "Ia menjadikan kelas lebih bising tanpa manfaat",
+            "Ia membantu murid memproses, mengaitkan dan mengingati idea dengan lebih baik",
+            "Ia menggantikan peranan guru sepenuhnya",
+            "Ia mengurangkan kefahaman murid"
+          ],
+          "a": 1,
+          "x": "[C4] Penglibatan aktif menyokong pemprosesan maklumat dan pembelajaran bermakna."
+        },
+        {
+          "q": "Seorang murid pasif dalam kuliah tetapi aktif dalam projek. Apakah tafsiran yang paling wajar?",
+          "o": [
+            "Murid pasti malas sepanjang masa",
+            "Murid tidak mempunyai potensi",
+            "Murid mungkin memerlukan pengalaman pembelajaran yang lebih aktif dan bermakna",
+            "Murid hanya sesuai dengan kuliah"
+          ],
+          "a": 2,
+          "x": "[C4] Perbezaan respons menunjukkan keperluan pembelajaran murid berbeza dan perlu difahami."
+        },
+        {
+          "q": "Guru A menerangkan semua kandungan dan murid menyalin nota. Guru B memberi masalah harian dan murid berbincang sebelum guru menjelaskan. Perbandingan yang paling tepat ialah...",
+          "o": [
+            "Kedua-duanya berpusatkan murid",
+            "Guru A lebih berpusatkan murid",
+            "Guru B tidak mengajar langsung",
+            "Guru A lebih berpusatkan guru, Guru B lebih berpusatkan murid"
+          ],
+          "a": 3,
+          "x": "[C4] Perbezaan utama ialah tahap penglibatan murid dan pusat kawalan pembelajaran."
+        },
+        {
+          "q": "Mengapakah pedagogi perlu mengambil kira konteks sekolah dan komuniti?",
+          "o": [
+            "Kerana sumber, budaya dan keperluan murid berbeza antara sekolah",
+            "Kerana semua sekolah mempunyai konteks yang sama",
+            "Kerana konteks tidak mempengaruhi pembelajaran",
+            "Kerana guru tidak boleh menyesuaikan pengajaran"
+          ],
+          "a": 0,
+          "x": "[C4] Konteks mempengaruhi pilihan bahan, aktiviti dan pendekatan yang sesuai."
+        },
+        {
+          "q": "Apakah kesan jika guru mengabaikan perbezaan tahap murid semasa memilih pedagogi?",
+          "o": [
+            "Semua murid pasti mencapai objektif",
+            "Sebahagian murid mungkin ketinggalan atau tidak dicabar dengan sesuai",
+            "Tiada kesan kepada pembelajaran",
+            "Guru tidak perlu membuat penyesuaian"
+          ],
+          "a": 1,
+          "x": "[C5] Pengabaian perbezaan individu boleh menyebabkan jurang pembelajaran semakin luas."
+        },
+        {
+          "q": "Seorang guru menggunakan ceramah untuk semua topik kerana mudah. Apakah penilaian paling wajar tentang keberkesanan amalan ini?",
+          "o": [
+            "Ia pasti berkesan untuk semua topik",
+            "Ia menjamin pembelajaran aktif",
+            "Ia mungkin tidak berkesan untuk topik yang memerlukan kemahiran dan penerokaan murid",
+            "Ia tidak perlu diubah dalam apa jua keadaan"
+          ],
+          "a": 2,
+          "x": "[C5] Kesesuaian kaedah bergantung pada jenis objektif dan keperluan pembelajaran."
+        },
+        {
+          "q": "Apakah maksud pedagogi sebagai amalan refleksi?",
+          "o": [
+            "Guru mengulang pengajaran yang sama tanpa perubahan",
+            "Guru mengabaikan maklum balas murid",
+            "Guru menyalin amalan guru lain tanpa pertimbangan",
+            "Guru menilai semula keberkesanan pengajaran dan menyesuaikannya berdasarkan bukti"
+          ],
+          "a": 3,
+          "x": "[C4] Refleksi membantu guru memperbaiki amalan berdasarkan pengalaman dan bukti pembelajaran."
+        },
+        {
+          "q": "Bagaimanakah guru boleh menilai sama ada pedagogi yang digunakan berkesan?",
+          "o": [
+            "Dengan memerhati penglibatan murid, menyemak kefahaman dan menganalisis hasil pembelajaran",
+            "Dengan mengira bilangan aktiviti sahaja",
+            "Dengan menganggap kelas yang senyap sentiasa berkesan",
+            "Dengan melihat markah sekali sahaja"
+          ],
+          "a": 0,
+          "x": "[C5] Keberkesanan pedagogi dinilai melalui bukti pembelajaran yang pelbagai, bukan satu petunjuk sahaja."
+        },
+        {
+          "q": "Antara berikut, yang manakah BUKAN ciri pedagogi kontemporari?",
+          "o": [
+            "Pembelajaran berpusatkan murid",
+            "Murid menghafal tanpa perbincangan atau penerokaan",
+            "Guru sebagai fasilitator",
+            "Pentaksiran berterusan"
+          ],
+          "a": 1,
+          "x": "[C4] Hafalan tanpa penerokaan bercanggah dengan ciri pedagogi kontemporari."
+        },
+        {
+          "q": "Antara berikut, yang manakah BUKAN ciri pedagogi antik?",
+          "o": [
+            "Guru sebagai autoriti",
+            "Murid sebagai penerima ilmu",
+            "Murid meneroka dan membina pengetahuan secara aktif",
+            "Pembelajaran berasaskan hafalan"
+          ],
+          "a": 2,
+          "x": "[C4] Penerokaan aktif bukan ciri pedagogi antik yang berpusatkan guru."
+        },
+        {
+          "q": "Apakah persamaan utama pedagogi antik dan pedagogi klasik?",
+          "o": [
+            "Kedua-duanya berpusatkan murid",
+            "Kedua-duanya menolak pentaksiran",
+            "Kedua-duanya menggunakan projek sepenuhnya",
+            "Kedua-duanya berpusatkan guru dan menekankan penguasaan kandungan"
+          ],
+          "a": 3,
+          "x": "[C4] Walaupun berbeza dari segi struktur, kedua-duanya masih berpusatkan guru."
+        },
+        {
+          "q": "Apakah perbezaan pedagogi klasik dan kontemporari dari segi peranan murid?",
+          "o": [
+            "Klasik melihat murid sebagai penerima, kontemporari melihat murid sebagai pelaku aktif",
+            "Kedua-duanya melihat murid sebagai penerima pasif",
+            "Kontemporari menolak peranan murid",
+            "Klasik memberi murid sepenuhnya kuasa"
+          ],
+          "a": 0,
+          "x": "[C4] Peralihan daripada penerima pasif kepada pelaku aktif ialah perbezaan utama."
+        },
+        {
+          "q": "Seorang guru mendapati murid bosan dengan kuliah panjang. Apakah tindakan yang paling wajar berdasarkan prinsip pedagogi?",
+          "o": [
+            "Meneruskan kuliah kerana kandungan mesti dihabiskan",
+            "Mempelbagaikan kaedah dan memberi peluang murid terlibat secara aktif",
+            "Menambah hukuman kepada murid yang bosan",
+            "Mengurangkan interaksi murid"
+          ],
+          "a": 1,
+          "x": "[C5] Pedagogi yang berkesan menyesuaikan kaedah dengan keperluan dan reaksi murid."
+        },
+        {
+          "q": "Mengapakah guru perlu menyesuaikan pedagogi mengikut jenis kemahiran yang diajar?",
+          "o": [
+            "Kerana semua kemahiran diajar dengan cara yang sama",
+            "Kerana penyesuaian menyusahkan guru",
+            "Kerana kemahiran asas, konsep dan sikap memerlukan pendekatan yang berbeza",
+            "Kerana murid tidak memerlukan kepelbagaian"
+          ],
+          "a": 2,
+          "x": "[C4] Jenis hasil pembelajaran menentukan pendekatan yang paling sesuai."
+        },
+        {
+          "q": "Apakah risiko menggunakan aktiviti kumpulan tanpa objektif yang jelas?",
+          "o": [
+            "Murid pasti lebih faham",
+            "Aktiviti kumpulan tidak memerlukan perancangan",
+            "Guru tidak perlu memantau",
+            "Murid mungkin sibuk tetapi tidak mencapai hasil pembelajaran yang disasarkan"
+          ],
+          "a": 3,
+          "x": "[C4] Aktiviti perlu selaras dengan objektif supaya penglibatan menyumbang kepada pembelajaran."
+        },
+        {
+          "q": "Bagaimanakah guru boleh memastikan aktiviti aktif tidak mengorbankan penguasaan pengetahuan asas?",
+          "o": [
+            "Menggabungkan aktiviti aktif dengan penjelasan, latihan dan semakan kefahaman yang mencukupi",
+            "Menggantikan semua pengetahuan asas dengan permainan",
+            "Mengabaikan semakan kefahaman",
+            "Menolak latihan sepenuhnya"
+          ],
+          "a": 0,
+          "x": "[C5] Keseimbangan antara aktiviti dan pengukuhan asas menyokong pembelajaran menyeluruh."
+        },
+        {
+          "q": "Apakah maksud pembelajaran bermakna dalam konteks pedagogi kontemporari?",
+          "o": [
+            "Murid menghafal tanpa kaitan",
+            "Murid mengaitkan idea baharu dengan pengalaman dan kefahaman sedia ada",
+            "Murid belajar tanpa bimbingan",
+            "Murid hanya mendengar penerangan"
+          ],
+          "a": 1,
+          "x": "[C4] Pembelajaran bermakna berlaku apabila maklumat baharu disambungkan kepada struktur pengetahuan sedia ada."
+        },
+        {
+          "q": "Seorang guru menggunakan teknologi untuk menayangkan slaid kuliah sahaja. Adakah ini mencerminkan pedagogi kontemporari? Apakah justifikasi terbaik?",
+          "o": [
+            "Ya, kerana penggunaan teknologi sudah cukup",
+            "Ya, kerana slaid lebih menarik",
+            "Tidak sepenuhnya, kerana teknologi perlu menyokong pembelajaran aktif dan bermakna",
+            "Tidak, kerana teknologi tidak boleh digunakan langsung"
+          ],
+          "a": 2,
+          "x": "[C5] Penggunaan teknologi sahaja tidak menjadikan pedagogi kontemporari tanpa penglibatan dan kefahaman murid."
+        },
+        {
+          "q": "Apakah peranan pentaksiran dalam pedagogi kontemporari?",
+          "o": [
+            "Hanya untuk memberi gred akhir",
+            "Untuk menghukum murid yang lemah",
+            "Untuk mengurangkan penglibatan murid",
+            "Membantu guru memahami kemajuan murid dan menyesuaikan pengajaran"
+          ],
+          "a": 3,
+          "x": "[C4] Pentaksiran dalam pedagogi kontemporari bersifat menyokong pembelajaran dan penambahbaikan."
+        },
+        {
+          "q": "Bagaimana guru boleh mengimbangi autoriti dan kebebasan murid dalam bilik darjah?",
+          "o": [
+            "Menetapkan norma dan objektif yang jelas sambil memberi ruang murid membuat pilihan dan bertanya",
+            "Mengawal semua keputusan murid",
+            "Membiarkan murid tanpa sebarang panduan",
+            "Menghapuskan peraturan sepenuhnya"
+          ],
+          "a": 0,
+          "x": "[C5] Keseimbangan antara struktur dan kebebasan menyokong pembelajaran yang selamat dan bermakna."
+        },
+        {
+          "q": "Mengapakah pedagogi kontemporari menekankan pembelajaran kolaboratif?",
+          "o": [
+            "Kerana murid tidak perlu berfikir sendiri",
+            "Kerana interaksi sosial membantu murid membina kefahaman dan kemahiran komunikasi",
+            "Kerana guru tidak perlu mengajar",
+            "Kerana kolaborasi menjamin markah tinggi"
+          ],
+          "a": 1,
+          "x": "[C4] Kolaborasi menyokong pembelajaran sosial dan pembinaan kefahaman bersama."
+        },
+        {
+          "q": "Apakah ciri guru yang mengamalkan pedagogi secara profesional?",
+          "o": [
+            "Menggunakan satu kaedah tanpa refleksi",
+            "Mengabaikan keperluan murid",
+            "Merancang, melaksana, menilai dan memperbaiki pengajaran berdasarkan bukti",
+            "Menolak pentaksiran dan maklum balas"
+          ],
+          "a": 2,
+          "x": "[C4] Profesionalisme pedagogi merangkumi kitaran perancangan, pelaksanaan, penilaian dan refleksi."
+        },
+        {
+          "q": "Seorang guru ingin meningkatkan kefahaman murid tentang konsep baharu. Apakah gabungan tindakan yang paling wajar?",
+          "o": [
+            "Terus memberi definisi dan latihan tanpa contoh",
+            "Menguji murid sebelum mengajar",
+            "Mengabaikan pengetahuan awal murid",
+            "Menyemak pengetahuan awal, memberi contoh dan membimbing murid membina konsep"
+          ],
+          "a": 3,
+          "x": "[C5] Pembinaan konsep yang berkesan bermula dengan pengetahuan awal dan disokong contoh serta bimbingan."
+        },
+        {
+          "q": "Seorang guru mendapati pendekatan kontemporari kurang berkesan untuk satu topik. Apakah tindakan paling wajar?",
+          "o": [
+            "Menganalisis punca dan menyesuaikan pendekatan dengan objektif serta keperluan murid",
+            "Menolak semua pendekatan kontemporari",
+            "Meneruskan tanpa penilaian",
+            "Menyalahkan murid sepenuhnya"
+          ],
+          "a": 0,
+          "x": "[C5] Guru profesional menilai keberkesanan dan membuat penyesuaian berdasarkan bukti."
+        },
+        {
+          "q": "Apakah prinsip utama yang menghubungkan pedagogi antik, klasik dan kontemporari?",
+          "o": [
+            "Pedagogi antik sentiasa terbaik",
+            "Setiap pendekatan perlu dinilai dari segi kesesuaiannya dengan tujuan dan keperluan murid",
+            "Pedagogi kontemporari tidak memerlukan struktur",
+            "Semua pedagogi memberi hasil yang sama"
+          ],
+          "a": 1,
+          "x": "[C5] Tiada pendekatan yang unggul dalam semua keadaan; kesesuaian dengan konteks dan tujuan ialah prinsip utama."
         }
-      ]
+      ],
+      "quizCount": 30
     },
     {
       "week": 2,
@@ -1325,336 +1766,777 @@
       "video": "/videos/pedagogi-m2-kartun.mp4",
       "quiz": [
         {
-          "q": "Model pengajaran ialah...",
+          "q": "Apakah yang membezakan model pengajaran daripada satu teknik mengajar?",
           "o": [
-            "Kerangka menyeluruh tentang cara pembelajaran dirancang dan dilaksanakan dari awal hingga akhir",
-            "Satu aktiviti permainan di dalam kelas",
-            "Senarai alat tulis guru",
-            "Jadual waktu rehat murid"
+            "Model mempunyai kerangka menyeluruh termasuk sintaks, sistem sosial, sokongan dan hasil",
+            "Model hanya merujuk satu soalan yang diajukan",
+            "Model ialah senarai bahan yang digunakan",
+            "Model hanya berkaitan hukuman"
           ],
           "a": 0,
-          "x": "Model pengajaran ialah kerangka menyeluruh, bukan satu aktiviti tunggal."
+          "x": "[C4] Model pengajaran ialah kerangka menyeluruh, manakala teknik ialah langkah kecil dalam aktiviti."
         },
         {
-          "q": "Dalam satu model pengajaran, guru boleh menggabungkan...",
+          "q": "Mengapakah model pengajaran perlu mempunyai sintaks yang jelas?",
           "o": [
-            "Satu teknik sahaja sepanjang masa",
-            "Beberapa strategi, kaedah dan teknik mengajar",
-            "Tiada aktiviti langsung",
-            "Hanya bahan buku teks"
+            "Supaya guru boleh mengubah semua langkah secara rawak",
+            "Supaya langkah pengajaran tersusun dan dapat dilaksanakan secara konsisten",
+            "Supaya murid tidak perlu memahami objektif",
+            "Supaya pentaksiran boleh diabaikan"
           ],
           "a": 1,
-          "x": "Satu model boleh mengandungi beberapa strategi, kaedah dan teknik."
+          "x": "[C4] Sintaks menyediakan urutan langkah yang membantu guru melaksanakan model secara teratur."
         },
         {
-          "q": "Sintaks sesuatu model pengajaran merujuk kepada...",
+          "q": "Apakah fungsi sistem sosial dalam sesuatu model pengajaran?",
           "o": [
-            "Warna papan hitam kelas",
-            "Jadual guru bertugas",
-            "Langkah atau pola pembelajaran model itu",
-            "Nama bilik darjah"
+            "Menyenaraikan harga bahan pembelajaran",
+            "Menetapkan jadual peperiksaan sekolah",
+            "Menerangkan peranan dan hubungan guru dengan murid semasa pembelajaran",
+            "Menentukan warna bilik darjah"
           ],
           "a": 2,
-          "x": "Sintaks ialah langkah atau pola pembelajaran sesuatu model."
+          "x": "[C4] Sistem sosial menerangkan corak interaksi dan peranan antara guru dan murid."
         },
         {
-          "q": "Sistem sosial dalam model pengajaran menerangkan...",
+          "q": "Seorang guru menyusun langkah pengajaran, bahan sokongan dan cara menilai hasil. Apakah yang sedang dibina?",
           "o": [
-            "Saiz kelas dan bilangan kerusi",
-            "Warna dinding sekolah",
-            "Harga buku teks",
-            "Peranan dan hubungan guru dengan murid"
+            "Jadual waktu sekolah",
+            "Senarai tugasan murid",
+            "Pelan keselamatan sekolah",
+            "Model pengajaran"
           ],
           "a": 3,
-          "x": "Sistem sosial menerangkan peranan dan hubungan guru serta murid."
+          "x": "[C4] Gabungan langkah, sokongan dan pentaksiran membentuk model pengajaran."
         },
         {
-          "q": "Sistem sokongan dalam model pengajaran merangkumi...",
+          "q": "Mengapakah model pengajaran perlu selaras dengan objektif pembelajaran?",
           "o": [
-            "Bahan dan sumber yang diperlukan untuk melaksanakan model",
-            "Ujian hari jadi murid",
-            "Kedudukan meja guru",
-            "Warna pakaian seragam"
+            "Supaya aktiviti dan pentaksiran menyumbang kepada hasil yang disasarkan",
+            "Supaya guru boleh menggunakan aktiviti kegemaran sahaja",
+            "Supaya murid tidak perlu dinilai",
+            "Supaya model tidak perlu diubah"
           ],
           "a": 0,
-          "x": "Sistem sokongan ialah bahan dan sumber yang menyokong pelaksanaan model."
+          "x": "[C5] Keselarasan model dengan objektif memastikan pembelajaran mempunyai hala tuju."
         },
         {
-          "q": "Prinsip tindak balas guru dalam model pengajaran merujuk kepada...",
+          "q": "Apakah kesan jika model pengajaran tidak mempunyai hasil pembelajaran yang jelas?",
           "o": [
-            "Kelajuan guru berjalan di kelas",
-            "Cara dan masa guru bertindak balas apabila murid memberi respons",
-            "Jumlah murid dalam kelas",
-            "Nama sekolah"
+            "Pembelajaran pasti lebih berkesan",
+            "Guru dan murid sukar mengetahui sama ada pembelajaran telah berjaya",
+            "Murid tidak memerlukan hala tuju",
+            "Pentaksiran menjadi lebih tepat"
           ],
           "a": 1,
-          "x": "Prinsip tindak balas ialah cara guru bertindak balas terhadap respons murid."
+          "x": "[C5] Hasil pembelajaran yang jelas menjadi asas kepada perancangan dan pentaksiran."
         },
         {
-          "q": "Model kognitif berfokus kepada...",
+          "q": "Dalam satu model, guru boleh menggunakan pelbagai strategi dan teknik. Apakah tafsiran yang paling tepat?",
           "o": [
-            "Hukuman dan ganjaran semata-mata",
-            "Tingkah laku yang boleh diperhatikan sahaja",
-            "Proses mental murid seperti menerima, menyusun dan menyimpan maklumat",
-            "Perhiasan kelas"
+            "Model hanya membenarkan satu teknik sahaja",
+            "Strategi dan teknik tidak berkaitan dengan model",
+            "Model ialah kerangka besar yang boleh menggabungkan pelbagai strategi dan teknik",
+            "Model menolak penggunaan bahan"
           ],
           "a": 2,
-          "x": "Model kognitif berfokus pada proses mental pembelajaran."
+          "x": "[C4] Model berfungsi sebagai kerangka menyeluruh yang boleh disesuaikan dengan pelbagai strategi dan teknik."
         },
         {
-          "q": "Model behavioral berfokus kepada...",
+          "q": "Mengapakah tiada model pengajaran terbaik untuk semua situasi?",
           "o": [
-            "Perasaan dan nilai diri murid",
-            "Perbincangan bebas tanpa struktur",
-            "Kerja kumpulan semata-mata",
-            "Tingkah laku yang boleh diperhatikan melalui latihan, maklum balas dan pengukuhan"
+            "Kerana semua model sama sahaja",
+            "Kerana guru tidak dibenarkan memilih",
+            "Kerana murid tidak memerlukan model",
+            "Kerana objektif, tahap murid, bahan dan konteks berbeza"
           ],
           "a": 3,
-          "x": "Model behavioral menekankan perubahan tingkah laku yang boleh diperhatikan."
+          "x": "[C4] Pemilihan model perlu mengambil kira kepelbagaian objektif dan konteks pembelajaran."
         },
         {
-          "q": "Guru memperkenalkan pecahan menggunakan pengatur awal dan pengalaman berkongsi pizza, kemudian murid mengkategorikan maklumat. Model yang paling sesuai ialah model...",
+          "q": "Apakah pertimbangan utama semasa memilih model pengajaran?",
           "o": [
-            "Kognitif",
-            "Behavioral",
-            "Sosial",
-            "Humanistik"
+            "Keselarasan objektif, tahap murid, aktiviti dan pentaksiran",
+            "Kemudahan guru semata-mata",
+            "Harga bahan di pasaran",
+            "Bilangan halaman buku teks"
           ],
           "a": 0,
-          "x": "Pengatur awal dan penyusunan maklumat ialah ciri model kognitif."
+          "x": "[C4] Model yang sesuai menyelaraskan objektif, keperluan murid, aktiviti dan pentaksiran."
         },
         {
-          "q": "Murid Tahun 1 berlatih bunyi fonik melalui latih tubi dengan pujian segera setiap jawapan betul. Model yang digunakan ialah model...",
+          "q": "Seorang guru memilih model yang sangat kompleks untuk murid Tahun 1. Apakah risiko utama?",
           "o": [
-            "Kognitif",
-            "Behavioral",
-            "Sosial",
-            "Humanistik"
+            "Murid pasti lebih matang",
+            "Murid mungkin keliru dan pembelajaran tidak berjalan lancar",
+            "Model kompleks sentiasa lebih berkesan",
+            "Guru tidak perlu menyediakan sokongan"
           ],
           "a": 1,
-          "x": "Latih tubi dengan pengukuhan segera ialah ciri model behavioral."
+          "x": "[C5] Model perlu sepadan dengan tahap murid supaya tidak membebankan atau mengelirukan."
         },
         {
-          "q": "Model sosial menekankan pembelajaran melalui...",
+          "q": "Apakah yang dimaksudkan dengan sistem sokongan dalam model pengajaran?",
           "o": [
-            "Interaksi dengan orang lain seperti perbincangan dan kerja kumpulan",
-            "Hafalan bersendirian sahaja",
-            "Ceramah guru yang panjang sahaja",
-            "Ujian bertulis sahaja"
+            "Hukuman yang dikenakan kepada murid",
+            "Jadual cuti sekolah",
+            "Bahan, sumber, masa dan bantuan yang diperlukan untuk melaksanakan model",
+            "Senarai nama murid"
           ],
           "a": 2,
-          "x": "Model sosial menekankan pembelajaran melalui interaksi."
+          "x": "[C4] Sistem sokongan merangkumi sumber dan bantuan yang menyokong pelaksanaan model."
         },
         {
-          "q": "Model humanistik berpusatkan...",
+          "q": "Bagaimanakah guru boleh menilai keberkesanan sesuatu model pengajaran?",
           "o": [
-            "Guru sebagai sumber mutlak",
-            "Buku teks sahaja",
-            "Peperiksaan sahaja",
-            "Murid, diri, perasaan dan perkembangan afektif mereka"
+            "Dengan mengira bilangan aktiviti sahaja",
+            "Dengan melihat keriuhan kelas",
+            "Dengan menganggap model sentiasa berkesan",
+            "Dengan membandingkan bukti pembelajaran murid dengan hasil yang disasarkan"
           ],
           "a": 3,
-          "x": "Model humanistik berpusatkan murid dan perkembangan diri."
+          "x": "[C5] Keberkesanan model dinilai melalui bukti pencapaian hasil pembelajaran."
         },
         {
-          "q": "Situasi manakah menunjukkan model sosial?",
+          "q": "Apakah ciri model pengajaran yang berpusatkan murid?",
           "o": [
-            "Murid membahagikan tugas dan berbahas kelebihan kitar semula dalam kumpulan",
-            "Murid menghafal fakta secara bersendirian",
-            "Guru memberi ceramah tanpa aktiviti murid",
-            "Murid menulis refleksi perasaan sahaja"
+            "Murid terlibat aktif manakala guru membimbing dan menyediakan struktur",
+            "Guru menerangkan tanpa interaksi",
+            "Murid hanya menyalin nota",
+            "Tiada objektif pembelajaran"
           ],
           "a": 0,
-          "x": "Pembahagian tugas dan perbincangan kumpulan ialah ciri model sosial."
+          "x": "[C4] Model berpusatkan murid menekankan penglibatan aktif dengan bimbingan guru."
         },
         {
-          "q": "Situasi manakah menunjukkan model humanistik?",
+          "q": "Seorang guru menggunakan model yang sama untuk semua objektif. Apakah penilaian paling wajar?",
           "o": [
-            "Guru memaksa murid mengikut satu cara sahaja",
-            "Guru menyokong pilihan cara persembahan murid dan membimbing refleksi keyakinan diri",
-            "Guru memberi hukuman segera",
-            "Guru hanya menilai hafalan"
+            "Model yang sama pasti berkesan untuk semua",
+            "Model mungkin tidak sesuai untuk semua objektif kerana setiap model mempunyai kekuatan berbeza",
+            "Guru tidak perlu memilih model",
+            "Objektif tidak berkaitan dengan model"
           ],
           "a": 1,
-          "x": "Sokongan kepada pilihan, refleksi dan keyakinan diri ialah ciri humanistik."
+          "x": "[C5] Setiap model mempunyai kekuatan berbeza; kesesuaian dengan objektif perlu dinilai."
         },
         {
-          "q": "Model Pembelajaran Bersepadu bermaksud...",
+          "q": "Model kognitif menekankan proses mental. Apakah aktiviti yang paling selaras?",
           "o": [
-            "Satu mata pelajaran diajar sepanjang tahun",
-            "Guru mengajar tanpa merancang",
-            "Menggabungkan beberapa mata pelajaran dalam satu tema atau persoalan besar",
-            "Murid belajar tanpa guru"
+            "Memberi ganjaran untuk setiap jawapan betul",
+            "Mengulang fakta tanpa penjelasan",
+            "Menggunakan analogi dan pengatur awal untuk membantu murid membina konsep",
+            "Menghukum murid yang salah"
           ],
           "a": 2,
-          "x": "Bersepadu menggabungkan kandungan beberapa mata pelajaran dalam satu tema."
+          "x": "[C4] Model kognitif menyokong pemprosesan dan pembinaan konsep melalui contoh, analogi dan pengatur awal."
         },
         {
-          "q": "Pendekatan tematik bermaksud pembelajaran...",
+          "q": "Mengapakah contoh dan bukan contoh penting dalam model kognitif?",
           "o": [
-            "Bermula dengan definisi guru",
-            "Berakhir dengan peperiksaan",
-            "Berlaku di luar sekolah sahaja",
-            "Dstrukturkan berpaksikan tema"
+            "Ia menambah bilangan hafalan",
+            "Ia mengurangkan kefahaman murid",
+            "Ia menggantikan peranan guru",
+            "Ia membantu murid membezakan ciri penting konsep daripada ciri yang tidak berkaitan"
           ],
           "a": 3,
-          "x": "Pembelajaran tematik distrukturkan berpaksikan tema."
+          "x": "[C4] Perbandingan contoh dan bukan contoh membantu pembentukan konsep yang tepat."
         },
         {
-          "q": "Contoh Model Pembelajaran Bersepadu yang paling tepat ialah...",
+          "q": "Seorang guru mengajar pecahan melalui pelbagai representasi sebelum memperkenalkan simbol. Model apakah ini?",
           "o": [
-            "Tema Air merentas Sains, Bahasa Melayu, Matematik dan Kesihatan",
-            "Satu subjek diajar berasingan sepanjang minggu",
-            "Aktiviti rehat tanpa rancangan",
-            "Ujian bertulis satu subjek"
+            "Model kognitif",
+            "Model behavioral",
+            "Model humanistik",
+            "Model ekologi"
           ],
           "a": 0,
-          "x": "Tema Air sebagai pengintegrasian empat mata pelajaran ialah contoh bersepadu."
+          "x": "[C4] Pembinaan konsep melalui pelbagai representasi ialah ciri model kognitif."
         },
         {
-          "q": "Pembelajaran bersama dalam konteks pendidikan inklusif bermaksud...",
+          "q": "Apakah kelebihan model kognitif untuk pembelajaran konsep baharu?",
           "o": [
-            "Murid belajar bersendirian di rumah",
-            "Dua guru, iaitu guru arus perdana dan guru pendidikan khas, merancang dan mengajar bersama dalam kelas yang sama",
-            "Murid dikeluarkan daripada kelas",
-            "Guru mengajar tanpa bantuan rakan"
+            "Ia menjamin automasi kemahiran asas",
+            "Ia membantu murid membina struktur kefahaman yang boleh digunakan dalam situasi lain",
+            "Ia tidak memerlukan contoh",
+            "Ia hanya sesuai untuk hafalan"
           ],
           "a": 1,
-          "x": "Pembelajaran bersama inklusif melibatkan dua guru mengajar bersama dalam kelas yang sama."
+          "x": "[C5] Kefahaman konsep yang terbina boleh dipindahkan kepada situasi baharu."
         },
         {
-          "q": "Antara berikut, yang manakah merupakan bentuk pembelajaran bersama?",
+          "q": "Apakah batasan model kognitif jika digunakan tanpa pentaksiran?",
           "o": [
-            "Guru pulang awal meninggalkan kelas",
-            "Murid belajar di luar kawasan sekolah",
-            "Seorang mengajar dan seorang membantu, atau pengajaran stesen dan selari",
-            "Semua murid diuji serentak"
+            "Murid pasti menguasai semua konsep",
+            "Model tidak memerlukan bukti pembelajaran",
+            "Guru sukar mengetahui sama ada murid benar-benar memahami konsep",
+            "Pentaksiran tidak berkaitan dengan kefahaman"
           ],
           "a": 2,
-          "x": "Bentuk pembelajaran bersama termasuk seorang mengajar seorang membantu, stesen dan selari."
+          "x": "[C5] Pentaksiran diperlukan untuk mengesahkan kefahaman murid."
         },
         {
-          "q": "Model Kapasiti Pembelajaran Bermakna (KPPB) berpandukan prinsip...",
+          "q": "Model behavioral menekankan rangsangan dan gerak balas. Apakah amalan yang paling selaras?",
           "o": [
-            "Pembelajaran baharu mesti disambung kepada pengetahuan dan kapasiti sedia ada murid",
-            "Hafalan tanpa kefahaman",
-            "Pengajaran bermula dengan ujian akhir",
-            "Murid tidak perlu diberi jambatan idea"
-          ],
-          "a": 0,
-          "x": "KPPB mengaitkan pembelajaran baharu dengan pengetahuan sedia ada murid."
-        },
-        {
-          "q": "Dalam KPPB, guru menyusun pembelajaran dengan...",
-          "o": [
-            "Pengatur awal dan peta konsep, daripada mudah kepada kompleks dan daripada diketahui kepada baharu",
-            "Topik paling sukar dahulu",
-            "Tiada kaitan dengan pengalaman murid",
-            "Hanya definisi untuk dihafal"
-          ],
-          "a": 0,
-          "x": "KPPB menggunakan pengatur awal dan susunan mudah kepada kompleks."
-        },
-        {
-          "q": "Hasil pembelajaran bermakna ialah murid dapat...",
-          "o": [
-            "Mengulang definisi dengan tepat sahaja",
-            "Menerangkan dengan kata sendiri dan memindahkan kefahaman kepada situasi baharu",
-            "Mengingat jawapan guru",
-            "Menyiapkan latihan tanpa berfikir"
-          ],
-          "a": 1,
-          "x": "Pembelajaran bermakna membolehkan murid menerangkan dan memindahkan kefahaman."
-        },
-        {
-          "q": "Guru mengaitkan pecahan satu per dua dengan pengalaman berkongsi pizza di rumah sebelum memperkenalkan simbol. Ini ialah contoh...",
-          "o": [
-            "Hukuman behavior",
-            "Pembelajaran sosial",
-            "KPPB: mengaitkan ilmu baharu dengan pengalaman sedia ada",
-            "Pentaksiran sumatif"
-          ],
-          "a": 2,
-          "x": "Mengaitkan simbol baharu dengan pengalaman sedia ada ialah prinsip KPPB."
-        },
-        {
-          "q": "Model Pembelajaran Abad ke-21 menekankan kemahiran 4C iaitu...",
-          "o": [
-            "Cantik, Cepat, Canggih, Cerdas",
-            "Ceramah, Catatan, Cipta, Cuti",
-            "Copy, Cut, Paste, Print",
-            "Komunikasi, kolaborasi, pemikiran kritis dan kreativiti"
+            "Perbincangan terbuka tanpa hala tuju",
+            "Projek jangka panjang tanpa latihan",
+            "Refleksi perasaan murid sahaja",
+            "Latihan berstruktur dengan maklum balas dan pengukuhan segera"
           ],
           "a": 3,
-          "x": "4C ialah komunikasi, kolaborasi, pemikiran kritis dan kreativiti."
+          "x": "[C4] Model behavioral menekankan latihan berstruktur, maklum balas dan pengukuhan."
         },
         {
-          "q": "Teknologi dalam Model Pembelajaran Abad ke-21 berperanan sebagai...",
+          "q": "Mengapakah pengukuhan segera penting dalam model behavioral?",
           "o": [
-            "Matlamat yang mesti dicapai",
-            "Pengganti guru sepenuhnya",
-            "Hiburan semasa rehat",
-            "Alat sokongan kepada pembelajaran aktif dan bermakna"
+            "Ia membantu murid mengaitkan tindakan dengan hasil dan mengukuhkan tingkah laku yang betul",
+            "Ia menjadikan murid bergantung sepenuhnya pada ganjaran",
+            "Ia menggantikan latihan",
+            "Ia mengurangkan maklum balas"
           ],
           "a": 0,
-          "x": "Teknologi ialah alat sokongan, bukan matlamat atau pengganti guru."
+          "x": "[C4] Pengukuhan segera memperjelas hubungan antara tingkah laku dan akibatnya."
         },
         {
-          "q": "Situasi manakah menunjukkan Pembelajaran Abad ke-21?",
+          "q": "Seorang guru menggunakan latihan berulang dan ganjaran untuk fakta darab. Model apakah ini?",
           "o": [
-            "Murid duduk diam mendengar ceramah sepanjang hari",
-            "Pasukan murid mereka penapis air untuk menyelesaikan masalah sebenar dan mempersembahkan hasil",
-            "Murid menghafal fakta tanpa aktiviti",
-            "Ujian bertulis tanpa sebarang projek"
+            "Model kognitif",
+            "Model behavioral",
+            "Model humanistik",
+            "Model sosial"
           ],
           "a": 1,
-          "x": "Projek menyelesaikan masalah sebenar secara berpasukan ialah ciri abad ke-21."
+          "x": "[C4] Latihan berulang dengan pengukuhan ialah ciri model behavioral."
         },
         {
-          "q": "Adakah terdapat satu model pengajaran yang terbaik untuk semua keadaan?",
+          "q": "Apakah kelebihan model behavioral untuk kemahiran asas?",
           "o": [
-            "Ya, model kognitif sentiasa terbaik",
-            "Ya, model behavioral sentiasa terbaik",
-            "Tidak, pilihan model bergantung pada objektif, murid, kandungan dan konteks",
-            "Ya, guru bebas memilih tanpa mengambil kira objektif"
+            "Ia membina pemikiran abstrak dengan pantas",
+            "Ia tidak memerlukan latihan",
+            "Ia membantu murid mencapai automasi melalui latihan dan maklum balas yang konsisten",
+            "Ia menolak pengukuhan"
           ],
           "a": 2,
-          "x": "Tiada model terbaik untuk semua keadaan; guru memilih mengikut kesesuaian."
+          "x": "[C5] Automasi kemahiran asas terbina melalui latihan dan maklum balas berulang."
         },
         {
-          "q": "Pemilihan model pengajaran yang baik memerlukan jajaran antara...",
+          "q": "Apakah risiko model behavioral jika digunakan secara berlebihan?",
           "o": [
-            "Guru, buku dan pen",
-            "Sekolah, masa dan murid sahaja",
-            "Aktiviti menarik tanpa objektif",
-            "Objektif, langkah pembelajaran, aktiviti dan pentaksiran yang selaras"
+            "Murid pasti lebih kreatif",
+            "Murid tidak memerlukan latihan",
+            "Guru tidak perlu memberi maklum balas",
+            "Pembelajaran boleh menjadi hafalan tanpa kefahaman konsep"
           ],
           "a": 3,
-          "x": "Objektif, aktiviti dan pentaksiran mesti selaras."
+          "x": "[C5] Tumpuan berlebihan pada latihan tingkah laku boleh mengabaikan pembinaan kefahaman."
         },
         {
-          "q": "Guru melatih fakta darab melalui latih tubi pendek dengan maklum balas dan galakan segera sehingga murid automatik. Model yang paling sesuai ialah...",
+          "q": "Bagaimanakah guru boleh menggabungkan model kognitif dan behavioral untuk kemahiran membaca?",
           "o": [
-            "Behavioral",
-            "Humanistik",
-            "Sosial",
-            "Kognitif semata-mata"
+            "Membina kefahaman bunyi dan makna terlebih dahulu, kemudian berlatih sehingga lancar",
+            "Mengabaikan kefahaman dan hanya berlatih",
+            "Mengabaikan latihan sepenuhnya",
+            "Menggunakan projek tanpa pengukuhan"
           ],
           "a": 0,
-          "x": "Latih tubi dan pengukuhan segera untuk automatik ialah ciri behavioral."
+          "x": "[C5] Gabungan kefahaman konsep dan latihan menyokong kemahiran membaca yang lancar dan bermakna."
         },
         {
-          "q": "Guru memberi contoh dan bukan contoh fotosintesis dengan pengatur awal supaya murid mengkategorikan ciri daun. Model yang paling sesuai ialah...",
+          "q": "Seorang murid boleh menyebut fakta tetapi tidak dapat menerangkan konsep. Apakah analisis paling tepat tentang model yang digunakan?",
           "o": [
-            "Behavioral",
-            "Kognitif",
-            "Sosial",
-            "Humanistik"
+            "Model kognitif telah gagal sepenuhnya",
+            "Model behavioral telah membina automasi tetapi kefahaman konsep perlu diperkukuh",
+            "Murid tidak memerlukan kefahaman",
+            "Model sosial tidak berkaitan"
           ],
           "a": 1,
-          "x": "Pengkategorian dan pengatur awal ialah ciri model kognitif."
+          "x": "[C4] Automasi tanpa kefahaman menunjukkan keperluan menggabungkan pendekatan kognitif."
+        },
+        {
+          "q": "Apakah perbezaan fokus utama antara model kognitif dan behavioral?",
+          "o": [
+            "Kognitif menekankan ganjaran, behavioral menekankan perasaan",
+            "Kedua-duanya menolak latihan",
+            "Kognitif menekankan proses berfikir, behavioral menekankan tingkah laku yang boleh diperhatikan",
+            "Kedua-duanya hanya menekankan hafalan"
+          ],
+          "a": 2,
+          "x": "[C4] Kognitif berfokus pada pemprosesan mental, behavioral pada tingkah laku yang boleh diukur."
+        },
+        {
+          "q": "Mengapakah model behavioral sesuai untuk murid yang memerlukan struktur jelas?",
+          "o": [
+            "Kerana ia membenarkan murid membuat apa sahaja",
+            "Kerana ia tidak memerlukan objektif",
+            "Kerana ia menolak latihan",
+            "Kerana langkah, jangkaan dan maklum balasnya jelas serta berulang"
+          ],
+          "a": 3,
+          "x": "[C4] Struktur dan maklum balas yang jelas membantu murid memahami jangkaan."
+        },
+        {
+          "q": "Apakah kesan maklum balas yang tidak segera dalam latihan kemahiran?",
+          "o": [
+            "Murid mungkin mengulang kesilapan tanpa pembetulan",
+            "Murid pasti belajar lebih cepat",
+            "Murid tidak memerlukan pembetulan",
+            "Kesilapan tidak memberi kesan"
+          ],
+          "a": 0,
+          "x": "[C4] Maklum balas segera membantu membetulkan kesilapan sebelum ia menjadi kebiasaan."
+        },
+        {
+          "q": "Bagaimanakah guru boleh memastikan pengukuhan tidak menjadikan murid bergantung pada ganjaran?",
+          "o": [
+            "Menambah ganjaran sepanjang masa",
+            "Beralih daripada ganjaran luaran kepada maklum balas dan kepuasan mencapai kemahiran",
+            "Menghapuskan semua maklum balas",
+            "Mengabaikan kemajuan murid"
+          ],
+          "a": 1,
+          "x": "[C5] Pengukuhan perlu beralih kepada motivasi dalaman supaya murid tidak bergantung pada ganjaran."
+        },
+        {
+          "q": "Model sosial menekankan interaksi. Apakah peranan guru yang paling sesuai?",
+          "o": [
+            "Pensyarah yang mengawal semua jawapan",
+            "Pemerhati yang tidak campur tangan",
+            "Penganjur interaksi yang menetapkan norma perbincangan",
+            "Pemberi hukuman kepada murid yang bercakap"
+          ],
+          "a": 2,
+          "x": "[C4] Guru mengorganisasi interaksi dan menetapkan norma supaya perbincangan berkesan."
+        },
+        {
+          "q": "Mengapakah norma perbincangan penting dalam model sosial?",
+          "o": [
+            "Supaya hanya guru yang bercakap",
+            "Supaya perbincangan menjadi tidak teratur",
+            "Supaya murid tidak perlu bekerjasama",
+            "Supaya murid mendengar pendapat rakan dan menyumbang secara saksama"
+          ],
+          "a": 3,
+          "x": "[C4] Norma memastikan interaksi berjalan adil dan semua murid terlibat."
+        },
+        {
+          "q": "Seorang guru menggunakan main peranan untuk topik empati. Model apakah ini?",
+          "o": [
+            "Model sosial",
+            "Model behavioral",
+            "Model kognitif",
+            "Model humanistik sahaja"
+          ],
+          "a": 0,
+          "x": "[C4] Main peranan melibatkan interaksi sosial dan lakonan watak."
+        },
+        {
+          "q": "Apakah kelebihan model sosial untuk pembelajaran kandungan?",
+          "o": [
+            "Ia mengurangkan penglibatan murid",
+            "Interaksi membantu murid menjelaskan idea dan membina kefahaman bersama",
+            "Ia menggantikan semua kandungan",
+            "Ia menolak peranan guru"
+          ],
+          "a": 1,
+          "x": "[C5] Perbincangan membolehkan murid menguji dan memperjelas kefahaman mereka."
+        },
+        {
+          "q": "Apakah risiko aktiviti kumpulan tanpa struktur dalam model sosial?",
+          "o": [
+            "Semua murid pasti aktif",
+            "Kandungan pasti dikuasai",
+            "Perbincangan boleh tidak terarah dan sebahagian murid tidak menyumbang",
+            "Guru tidak perlu memantau"
+          ],
+          "a": 2,
+          "x": "[C4] Tanpa struktur, interaksi kumpulan boleh tidak seimbang dan tidak fokus."
+        },
+        {
+          "q": "Model humanistik berpusatkan murid dan perkembangan diri. Apakah amalan yang paling selaras?",
+          "o": [
+            "Mengawal semua keputusan murid",
+            "Mengabaikan perasaan murid",
+            "Menghukum murid yang tidak yakin",
+            "Memberi ruang refleksi dan pilihan pembelajaran kepada murid"
+          ],
+          "a": 3,
+          "x": "[C4] Model humanistik menghargai pilihan, refleksi dan perkembangan kendiri murid."
+        },
+        {
+          "q": "Mengapakah model humanistik sesuai untuk matlamat afektif?",
+          "o": [
+            "Kerana ia menekankan perasaan, sikap dan perkembangan kendiri murid",
+            "Kerana ia hanya menekankan fakta",
+            "Kerana ia menolak refleksi",
+            "Kerana ia mengabaikan murid"
+          ],
+          "a": 0,
+          "x": "[C4] Matlamat afektif berkaitan sikap dan emosi, selaras dengan fokus humanistik."
+        },
+        {
+          "q": "Apakah peranan guru dalam model humanistik?",
+          "o": [
+            "Satu-satunya sumber ilmu",
+            "Fasilitator yang menyokong pilihan, refleksi dan pembelajaran kendiri",
+            "Pemberi hukuman",
+            "Pemerhati yang tidak peduli"
+          ],
+          "a": 1,
+          "x": "[C4] Guru humanistik memudah cara pembelajaran dan menyokong perkembangan murid."
+        },
+        {
+          "q": "Apakah batasan model humanistik jika tidak disertai struktur?",
+          "o": [
+            "Murid pasti lebih fokus",
+            "Aktiviti pasti berkesan",
+            "Pembelajaran boleh hilang hala tuju dan objektif tidak tercapai",
+            "Guru tidak perlu merancang"
+          ],
+          "a": 2,
+          "x": "[C5] Kebebasan tanpa struktur boleh menyebabkan pembelajaran tidak terarah."
+        },
+        {
+          "q": "Seorang murid tidak yakin untuk bercakap. Bagaimanakah model humanistik boleh membantu?",
+          "o": [
+            "Memaksa murid bercakap serta-merta",
+            "Membandingkan murid dengan rakan",
+            "Mengabaikan murid tersebut",
+            "Memberi sokongan, ruang selamat dan peluang kejayaan kecil sebelum aktiviti lebih mencabar"
+          ],
+          "a": 3,
+          "x": "[C5] Sokongan berperingkat membina keyakinan murid secara beransur-ansur."
+        },
+        {
+          "q": "Apakah perbezaan utama antara model sosial dan humanistik?",
+          "o": [
+            "Sosial menekankan interaksi, humanistik menekankan perkembangan diri dan perasaan",
+            "Sosial menekankan hafalan, humanistik menekankan ganjaran",
+            "Kedua-duanya menolak interaksi",
+            "Kedua-duanya hanya berpusatkan guru"
+          ],
+          "a": 0,
+          "x": "[C4] Fokus sosial ialah interaksi, manakala humanistik menekankan perkembangan peribadi."
+        },
+        {
+          "q": "Bagaimanakah guru boleh menggabungkan model sosial dan humanistik dalam aktiviti kumpulan?",
+          "o": [
+            "Membiarkan kumpulan tanpa peraturan",
+            "Mewujudkan kumpulan yang menyokong, menetapkan norma dan memberi ruang refleksi",
+            "Mengabaikan perasaan murid",
+            "Menekankan persaingan tanpa sokongan"
+          ],
+          "a": 1,
+          "x": "[C5] Gabungan norma sosial dan sokongan humanistik menghasilkan kerjasama yang selamat."
+        },
+        {
+          "q": "Apakah kesan jika guru mengabaikan emosi murid dalam pembelajaran?",
+          "o": [
+            "Murid pasti lebih fokus",
+            "Emosi tidak berkaitan dengan pembelajaran",
+            "Murid mungkin kurang yakin, kurang terlibat dan sukar belajar dengan berkesan",
+            "Guru tidak perlu mengambil peduli"
+          ],
+          "a": 2,
+          "x": "[C4] Emosi mempengaruhi motivasi, keyakinan dan penglibatan murid."
+        },
+        {
+          "q": "Mengapakah struktur masih perlu dalam model humanistik dan sosial?",
+          "o": [
+            "Kerana struktur menghalang semua interaksi",
+            "Kerana murid tidak boleh membuat pilihan",
+            "Kerana objektif tidak diperlukan",
+            "Kerana kebebasan dan interaksi memerlukan hala tuju supaya pembelajaran bermakna"
+          ],
+          "a": 3,
+          "x": "[C5] Struktur memastikan kebebasan dan interaksi menyumbang kepada pembelajaran."
+        },
+        {
+          "q": "Apakah tujuan utama Model Pembelajaran Bersepadu?",
+          "o": [
+            "Menggabungkan kandungan beberapa mata pelajaran dalam satu tema supaya murid melihat kaitan ilmu",
+            "Mengasingkan setiap mata pelajaran sepenuhnya",
+            "Mengurangkan bilangan guru",
+            "Menghapuskan pentaksiran"
+          ],
+          "a": 0,
+          "x": "[C4] Pembelajaran bersepadu menghubungkan ilmu merentas mata pelajaran melalui tema."
+        },
+        {
+          "q": "Tema Air menyepadukan Sains, Bahasa, Matematik dan Kesihatan. Apakah kelebihan pendekatan ini?",
+          "o": [
+            "Murid belajar subjek secara berasingan",
+            "Murid melihat kaitan antara ilmu dan pembelajaran menjadi lebih bermakna",
+            "Guru tidak perlu merancang",
+            "Pentaksiran menjadi tidak perlu"
+          ],
+          "a": 1,
+          "x": "[C4] Tema merentas subjek membantu murid memahami hubungan antara bidang ilmu."
+        },
+        {
+          "q": "Apakah cabaran utama merancang pembelajaran bersepadu?",
+          "o": [
+            "Tiada cabaran langsung",
+            "Murid tidak perlu terlibat",
+            "Menyelaraskan hasil pembelajaran dan aktiviti merentas mata pelajaran",
+            "Guru tidak memerlukan perancangan"
+          ],
+          "a": 2,
+          "x": "[C5] Pembelajaran bersepadu memerlukan perancangan teliti supaya setiap subjek menyumbang kepada tema."
+        },
+        {
+          "q": "Bagaimanakah pentaksiran dalam pembelajaran bersepadu sepatutnya dijalankan?",
+          "o": [
+            "Hanya melalui ujian bertulis",
+            "Hanya melalui markah akhir tahun",
+            "Tanpa sebarang bukti pembelajaran",
+            "Secara holistik merangkumi pengetahuan, kemahiran dan sikap"
+          ],
+          "a": 3,
+          "x": "[C4] Pentaksiran bersepadu menilai pembelajaran secara menyeluruh, bukan satu aspek sahaja."
+        },
+        {
+          "q": "Apakah maksud pembelajaran bersama dalam konteks pendidikan inklusif?",
+          "o": [
+            "Dua guru merancang dan mengajar bersama dalam kelas yang sama",
+            "Murid belajar sendiri tanpa guru",
+            "Guru mengajar kelas berasingan sepenuhnya",
+            "Ibu bapa menggantikan guru"
+          ],
+          "a": 0,
+          "x": "[C4] Pembelajaran bersama melibatkan kerjasama guru arus perdana dan pendidikan khas dalam kelas yang sama."
+        },
+        {
+          "q": "Apakah manfaat pengajaran bersama dua guru dalam kelas inklusif?",
+          "o": [
+            "Murid berkeperluan khas diasingkan",
+            "Murid memperoleh sokongan tanpa dikeluarkan daripada kelas",
+            "Guru tidak perlu bekerjasama",
+            "Kurikulum tidak perlu disesuaikan"
+          ],
+          "a": 1,
+          "x": "[C5] Pengajaran bersama menyokong inklusi dengan menyediakan bantuan dalam persekitaran kelas biasa."
+        },
+        {
+          "q": "KPPB menekankan penyambungan pengetahuan sedia ada. Apakah langkah pertama guru?",
+          "o": [
+            "Terus mengajar kandungan baharu",
+            "Memberi ujian akhir tanpa pengajaran",
+            "Menyemak pengetahuan awal murid melalui soal jawab atau kuiz ringkas",
+            "Mengabaikan pengalaman murid"
+          ],
+          "a": 2,
+          "x": "[C4] Pengetahuan awal perlu disemak sebelum idea baharu diperkenalkan."
+        },
+        {
+          "q": "Mengapakah pengatur awal penting dalam KPPB?",
+          "o": [
+            "Ia menambah beban hafalan",
+            "Ia menggantikan objektif",
+            "Ia mengurangkan kefahaman",
+            "Ia menjadi jambatan antara pengetahuan sedia ada dengan idea baharu"
+          ],
+          "a": 3,
+          "x": "[C4] Pengatur awal membantu murid mengaitkan idea lama dengan kandungan baharu."
+        },
+        {
+          "q": "Seorang guru mengajar pecahan melalui pengalaman berkongsi makanan sebelum simbol. Model apakah ini?",
+          "o": [
+            "Model Kapasiti Pembelajaran Bermakna (KPPB)",
+            "Model behavioral",
+            "Model humanistik",
+            "Model pembelajaran abad ke-21 sahaja"
+          ],
+          "a": 0,
+          "x": "[C4] Pembelajaran bermula daripada pengalaman konkrit sedia ada sebelum simbol diperkenalkan."
+        },
+        {
+          "q": "Apakah maksud kapasiti dalam KPPB selain pengetahuan sedia ada?",
+          "o": [
+            "Bilangan buku teks",
+            "Kesediaan, minat dan keyakinan murid",
+            "Jadual waktu sekolah",
+            "Harga bahan pembelajaran"
+          ],
+          "a": 1,
+          "x": "[C4] Kapasiti merangkumi kesediaan, minat dan keyakinan yang mempengaruhi pembelajaran."
+        },
+        {
+          "q": "Apakah hasil pembelajaran yang menunjukkan KPPB berjaya?",
+          "o": [
+            "Murid hanya menghafal definisi",
+            "Murid menyalin jawapan rakan",
+            "Murid dapat menerangkan konsep dengan kata sendiri dan memindahkannya ke situasi baharu",
+            "Murid tidak dapat mengaitkan idea"
+          ],
+          "a": 2,
+          "x": "[C5] Kefahaman bermakna ditunjukkan melalui penjelasan sendiri dan pemindahan kefahaman."
+        },
+        {
+          "q": "Apakah risiko jika guru terus mengajar kandungan baharu tanpa menyemak pengetahuan awal?",
+          "o": [
+            "Murid pasti lebih faham",
+            "Guru tidak perlu menyesuaikan pengajaran",
+            "Pembelajaran menjadi lebih bermakna",
+            "Murid mungkin tidak dapat menyambungkan idea baharu dan hanya menghafal"
+          ],
+          "a": 3,
+          "x": "[C5] Tanpa asas yang kukuh, pembelajaran baharu sukar disambungkan dan mudah menjadi hafalan."
+        },
+        {
+          "q": "Bagaimanakah guru boleh membantu murid yang pengetahuan asasnya lemah sebelum topik baharu?",
+          "o": [
+            "Menyediakan pengajaran semula atau sokongan asas sebelum memperkenalkan konsep baharu",
+            "Meneruskan tanpa bantuan",
+            "Mengabaikan kelemahan murid",
+            "Memberi hukuman kerana tidak faham"
+          ],
+          "a": 0,
+          "x": "[C5] Sokongan asas membantu murid bersedia untuk menyambungkan idea baharu."
+        },
+        {
+          "q": "Apakah perbezaan KPPB daripada hafalan?",
+          "o": [
+            "KPPB hanya menekankan ulangan",
+            "KPPB mengaitkan idea baharu dengan pengetahuan sedia ada supaya murid memahami, bukan sekadar mengingati",
+            "KPPB menolak pengetahuan sedia ada",
+            "KPPB tidak memerlukan contoh"
+          ],
+          "a": 1,
+          "x": "[C4] KPPB menekankan kefahaman bermakna melalui penyambungan idea, bukan hafalan terpisah."
+        },
+        {
+          "q": "Apakah kemahiran utama yang disasarkan dalam pembelajaran abad ke-21?",
+          "o": [
+            "Hafalan, kepatuhan, diam dan ulangan",
+            "Menyalin, mendengar, menghafal dan menjawab",
+            "Komunikasi, kolaborasi, pemikiran kritis dan kreativiti",
+            "Berlari, melompat, menyanyi dan menari"
+          ],
+          "a": 2,
+          "x": "[C4] Pembelajaran abad ke-21 menekankan kemahiran 4C untuk menghadapi cabaran masa depan."
+        },
+        {
+          "q": "Mengapakah teknologi bukan matlamat dalam pembelajaran abad ke-21?",
+          "o": [
+            "Kerana teknologi tidak berguna",
+            "Kerana murid tidak boleh menggunakannya",
+            "Kerana teknologi menjamin kefahaman",
+            "Kerana teknologi perlu menyokong pembelajaran aktif dan pencapaian objektif"
+          ],
+          "a": 3,
+          "x": "[C4] Teknologi ialah alat untuk menyokong pembelajaran, bukan tujuan akhir."
+        },
+        {
+          "q": "Apakah ciri projek yang berkesan dalam pembelajaran abad ke-21?",
+          "o": [
+            "Projek selaras dengan objektif, memerlukan kolaborasi dan menghasilkan produk bermakna",
+            "Projek hanya untuk mengisi masa",
+            "Projek tanpa rubrik dan hala tuju",
+            "Projek yang tidak berkaitan dengan pembelajaran"
+          ],
+          "a": 0,
+          "x": "[C5] Projek berkesan mempunyai hala tuju, kerjasama dan hasil yang bermakna."
+        },
+        {
+          "q": "Seorang guru menggunakan teknologi hanya untuk menayangkan slaid kuliah. Apakah analisis paling tepat?",
+          "o": [
+            "Penggunaan teknologi sudah menjamin pembelajaran abad ke-21",
+            "Penggunaan teknologi belum tentu menyokong pembelajaran aktif abad ke-21",
+            "Slaid tidak boleh digunakan dalam pengajaran",
+            "Murid pasti lebih kreatif"
+          ],
+          "a": 1,
+          "x": "[C4] Teknologi perlu disertai aktiviti aktif dan bermakna untuk menyokong pembelajaran abad ke-21."
+        },
+        {
+          "q": "Bagaimanakah guru boleh memastikan aktiviti kolaboratif selaras dengan objektif?",
+          "o": [
+            "Membiarkan kumpulan tanpa arahan",
+            "Menilai hanya keriuhan kelas",
+            "Menetapkan peranan, hasil yang jelas dan kriteria kejayaan kumpulan",
+            "Mengabaikan sumbangan individu"
+          ],
+          "a": 2,
+          "x": "[C5] Peranan dan kriteria yang jelas memastikan kolaborasi menyumbang kepada objektif."
+        },
+        {
+          "q": "Apakah kesilapan biasa dalam memilih model pengajaran?",
+          "o": [
+            "Menetapkan objektif yang jelas",
+            "Menyediakan bahan sokongan",
+            "Menilai hasil pembelajaran",
+            "Memilih aktiviti menarik yang tidak selaras dengan objektif"
+          ],
+          "a": 3,
+          "x": "[C4] Aktiviti perlu selaras dengan objektif supaya pembelajaran berkesan."
+        },
+        {
+          "q": "Mengapakah pentaksiran perlu selaras dengan model dan aktiviti?",
+          "o": [
+            "Supaya bukti pembelajaran benar-benar mengukur hasil yang disasarkan",
+            "Supaya pentaksiran lebih sukar",
+            "Supaya murid tidak perlu belajar",
+            "Supaya aktiviti boleh diabaikan"
+          ],
+          "a": 0,
+          "x": "[C5] Keselarasan pentaksiran memastikan penilaian tepat dengan hasil pembelajaran."
+        },
+        {
+          "q": "Seorang guru menggunakan model humanistik untuk kemahiran darab. Apakah kelemahan pemilihan ini?",
+          "o": [
+            "Model humanistik terlalu berstruktur",
+            "Model humanistik kurang berstruktur untuk membina automasi kemahiran asas",
+            "Murid tidak memerlukan kemahiran darab",
+            "Model humanistik hanya untuk hafalan"
+          ],
+          "a": 1,
+          "x": "[C5] Kemahiran asas yang perlu automatik lebih sesuai dengan model berstruktur seperti behavioral."
+        },
+        {
+          "q": "Model manakah paling sesuai untuk membina kemahiran fonik secara automatik?",
+          "o": [
+            "Model humanistik",
+            "Model sosial",
+            "Model behavioral",
+            "Model pembelajaran bersepadu"
+          ],
+          "a": 2,
+          "x": "[C4] Kemahiran fonik memerlukan latihan berstruktur dan pengukuhan, selaras dengan model behavioral."
+        },
+        {
+          "q": "Model manakah paling sesuai untuk meneroka isu alam sekitar secara kumpulan?",
+          "o": [
+            "Model behavioral",
+            "Model hafalan",
+            "Model humanistik secara bersendirian",
+            "Model sosial"
+          ],
+          "a": 3,
+          "x": "[C4] Penerokaan isu secara kumpulan memerlukan interaksi dan kerjasama, selaras dengan model sosial."
+        },
+        {
+          "q": "Bagaimanakah guru boleh menggabungkan beberapa model dalam satu unit pembelajaran?",
+          "o": [
+            "Memilih model mengikut peringkat pembelajaran dan hasil yang berbeza",
+            "Menggunakan semua model serentak tanpa perancangan",
+            "Memilih satu model untuk semua peringkat",
+            "Mengabaikan objektif"
+          ],
+          "a": 0,
+          "x": "[C5] Gabungan model perlu dirancang mengikut keperluan setiap peringkat pembelajaran."
+        },
+        {
+          "q": "Apakah prinsip utama pemilihan model pengajaran?",
+          "o": [
+            "Memilih model yang paling popular",
+            "Kesesuaian model dengan objektif, tahap murid, aktiviti dan pentaksiran",
+            "Menggunakan model yang sama sepanjang tahun",
+            "Memilih model yang paling kompleks"
+          ],
+          "a": 1,
+          "x": "[C5] Tiada model terbaik secara mutlak; kesesuaian dengan konteks dan objektif ialah prinsip utama."
         }
-      ]
+      ],
+      "quizCount": 30
     },
     {
       "week": 3,
@@ -1693,336 +2575,777 @@
       "video": "/videos/pedagogi-m3-kartun.mp4",
       "quiz": [
         {
-          "q": "Pendekatan dalam pengajaran ialah...",
+          "q": "Apakah perbezaan antara pendekatan dan strategi dalam pengajaran?",
           "o": [
-            "Hala tuju atau cara pandang keseluruhan terhadap pembelajaran",
-            "Langkah kecil di dalam aktiviti",
-            "Alat tulis guru",
-            "Jenis papan putih"
+            "Pendekatan ialah hala tuju keseluruhan, strategi ialah pelan tindakan untuk mencapai objektif",
+            "Pendekatan ialah langkah kecil, strategi ialah teknik",
+            "Pendekatan ialah bahan, strategi ialah alat",
+            "Kedua-duanya merujuk perkara yang sama"
           ],
           "a": 0,
-          "x": "Pendekatan ialah hala tuju keseluruhan pembelajaran."
+          "x": "[C4] Pendekatan berada pada tahap hala tuju, manakala strategi ialah pelan tindakan yang lebih khusus."
         },
         {
-          "q": "Strategi pengajaran ialah...",
+          "q": "Apakah perbezaan antara kaedah dan teknik?",
           "o": [
-            "Satu soalan guru",
-            "Pelan tindakan keseluruhan untuk mencapai objektif",
-            "Warna slaid guru",
-            "Nama murid dalam kelas"
+            "Kaedah ialah hala tuju, teknik ialah strategi",
+            "Kaedah ialah cara menyampaikan kandungan, teknik ialah langkah kecil dalam aktiviti",
+            "Kaedah ialah bahan, teknik ialah objektif",
+            "Kedua-duanya merujuk pendekatan"
           ],
           "a": 1,
-          "x": "Strategi ialah pelan keseluruhan pengajaran."
+          "x": "[C4] Kaedah lebih luas daripada teknik; teknik ialah tindakan kecil dalam sesuatu aktiviti."
         },
         {
-          "q": "Kaedah pengajaran ialah...",
+          "q": "Seorang guru menggunakan pendekatan induktif, kaedah perbincangan dan teknik sumbangsaran. Apakah analisis tentang hierarki ini?",
           "o": [
-            "Matlamat tahunan sekolah",
-            "Jadual peperiksaan",
-            "Cara menyampaikan kandungan dalam sesuatu sesi",
-            "Jenis penanda"
+            "Ketiga-tiga istilah membawa maksud yang sama",
+            "Teknik berada pada tahap paling umum",
+            "Setiap tahap perancangan selaras daripada hala tuju kepada langkah kecil",
+            "Pendekatan ialah langkah paling kecil"
           ],
           "a": 2,
-          "x": "Kaedah ialah cara menyampaikan kandungan."
+          "x": "[C4] Hierarki pengajaran bergerak daripada pendekatan kepada strategi, kaedah dan teknik."
         },
         {
-          "q": "Teknik pengajaran ialah...",
+          "q": "Mengapakah guru perlu menentukan pendekatan sebelum memilih teknik?",
           "o": [
-            "Kurikulum kebangsaan",
-            "Bangunan sekolah",
-            "Buku teks",
-            "Langkah kecil yang digunakan di dalam aktiviti"
+            "Supaya guru boleh memilih teknik secara rawak",
+            "Supaya murid tidak perlu memahami objektif",
+            "Supaya pentaksiran boleh diabaikan",
+            "Supaya teknik yang dipilih selaras dengan hala tuju pembelajaran"
           ],
           "a": 3,
-          "x": "Teknik ialah langkah kecil guru di dalam aktiviti."
+          "x": "[C4] Pendekatan menjadi asas kepada pemilihan strategi, kaedah dan teknik yang selaras."
         },
         {
-          "q": "Pendekatan bersepadu bermaksud...",
+          "q": "Apakah kesan jika guru memilih teknik menarik tetapi tidak selaras dengan pendekatan?",
           "o": [
-            "Menggabungkan beberapa mata pelajaran dalam satu tema atau persoalan besar",
-            "Mengajar satu subjek sahaja",
-            "Mengasingkan setiap subjek sepenuhnya",
-            "Menghapuskan kurikulum"
+            "Aktiviti mungkin menyeronokkan tetapi tidak menyumbang kepada objektif",
+            "Murid pasti lebih faham",
+            "Pembelajaran menjadi lebih terarah",
+            "Objektif pasti tercapai"
           ],
           "a": 0,
-          "x": "Bersepadu menggabungkan beberapa mata pelajaran dalam satu tema."
+          "x": "[C5] Teknik perlu selaras dengan pendekatan dan objektif supaya aktiviti bermakna."
         },
         {
-          "q": "Pendekatan tematik bermaksud pembelajaran...",
+          "q": "Apakah maksud pendekatan sebagai cara pandang guru terhadap pembelajaran?",
           "o": [
-            "Bermula dengan peperiksaan",
-            "Dstrukturkan berpaksikan tema",
-            "Berlaku hanya di luar kelas",
-            "Tanpa sebarang perancangan"
+            "Senarai bahan yang digunakan",
+            "Pandangan keseluruhan tentang bagaimana pembelajaran sepatutnya berlaku",
+            "Jadual waktu harian",
+            "Bilangan murid dalam kelas"
           ],
           "a": 1,
-          "x": "Pembelajaran tematik berpaksikan tema."
+          "x": "[C4] Pendekatan mencerminkan falsafah dan hala tuju guru tentang pembelajaran."
         },
         {
-          "q": "Situasi manakah menunjukkan pendekatan bersepadu?",
+          "q": "Strategi pengajaran merangkumi susunan aktiviti, peranan dan sumber. Apakah implikasinya kepada perancangan?",
           "o": [
-            "Satu topik tematik tanpa kaitan subjek",
-            "Satu contoh khusus membawa kepada konsep",
-            "Tema Air merentas Sains, Bahasa Melayu, Matematik dan Kesihatan",
-            "Satu rumus diberi sebelum latihan"
+            "Guru hanya perlu menyediakan satu aktiviti",
+            "Guru tidak perlu menetapkan peranan",
+            "Guru perlu merancang keseluruhan aliran pembelajaran, bukan hanya satu aktiviti",
+            "Guru boleh mengabaikan sumber"
           ],
           "a": 2,
-          "x": "Merentas empat mata pelajaran dalam tema Air ialah pendekatan bersepadu."
+          "x": "[C4] Strategi menuntut perancangan menyeluruh tentang aktiviti, peranan dan sumber."
         },
         {
-          "q": "Pendekatan induktif bermula dengan...",
+          "q": "Seorang guru menyusun langkah pembelajaran mengikut objektif dan menetapkan peranan murid. Tahap perancangan manakah ini?",
           "o": [
-            "Definisi umum daripada guru",
-            "Ujian akhir",
-            "Hukuman",
-            "Contoh khusus, kemudian murid membina konsep"
+            "Teknik",
+            "Pendekatan",
+            "Pentaksiran",
+            "Strategi"
           ],
           "a": 3,
-          "x": "Induktif bermula dengan contoh khusus menuju konsep."
+          "x": "[C4] Penyusunan langkah, peranan dan sumber merupakan perancangan strategi."
         },
         {
-          "q": "Pendekatan deduktif bermula dengan...",
+          "q": "Apakah contoh teknik dalam sesuatu aktiviti pengajaran?",
           "o": [
-            "Konsep atau peraturan umum, kemudian contoh dan aplikasi",
-            "Permainan bebas",
-            "Projek tanpa panduan",
-            "Cerita guru sahaja"
+            "Memberi masa berfikir sebelum murid menjawab",
+            "Menetapkan hala tuju pembelajaran",
+            "Menyusun keseluruhan unit pembelajaran",
+            "Memilih falsafah pengajaran"
           ],
           "a": 0,
-          "x": "Deduktif bermula dengan konsep umum kemudian contoh."
+          "x": "[C4] Teknik ialah langkah kecil seperti memberi masa berfikir dalam aktiviti."
         },
         {
-          "q": "Guru menunjukkan pelbagai bentuk dan murid mengenal pasti ciri segi tiga sendiri. Ini ialah pendekatan...",
+          "q": "Mengapakah istilah pendekatan, strategi, kaedah dan teknik sering dikelirukan?",
+          "o": [
+            "Kerana semuanya mempunyai maksud yang sama",
+            "Kerana semuanya berkaitan dengan cara mengajar tetapi berada pada tahap perancangan berbeza",
+            "Kerana hanya satu istilah yang sah digunakan",
+            "Kerana istilah ini tidak berkaitan pengajaran"
+          ],
+          "a": 1,
+          "x": "[C4] Persamaan konteks menyebabkan kekeliruan, walaupun tahap perancangannya berbeza."
+        },
+        {
+          "q": "Bagaimanakah pemahaman hierarki ini membantu guru merancang pengajaran?",
+          "o": [
+            "Guru boleh memilih teknik tanpa memikirkan objektif",
+            "Guru tidak perlu merancang",
+            "Guru boleh memilih pendekatan, kemudian menyusun strategi, kaedah dan teknik yang selaras",
+            "Guru hanya perlu menyalin aktiviti rakan"
+          ],
+          "a": 2,
+          "x": "[C4] Hierarki membantu guru merancang secara sistematik daripada umum kepada khusus."
+        },
+        {
+          "q": "Apakah risiko jika guru hanya fokus pada teknik tanpa strategi?",
+          "o": [
+            "Pengajaran pasti lebih berkesan",
+            "Murid pasti mencapai objektif",
+            "Guru tidak perlu menilai pembelajaran",
+            "Pengajaran mungkin menarik tetapi tidak mempunyai hala tuju yang jelas"
+          ],
+          "a": 3,
+          "x": "[C5] Teknik tanpa strategi boleh menghasilkan aktiviti yang tidak menyumbang kepada objektif."
+        },
+        {
+          "q": "Seorang guru menukar teknik setiap lima minit tanpa hala tuju. Apakah penilaian paling wajar?",
+          "o": [
+            "Kepelbagaian aktiviti tanpa objektif boleh mengurangkan keberkesanan pembelajaran",
+            "Kepelbagaian sentiasa menjamin kejayaan",
+            "Murid pasti lebih fokus",
+            "Guru tidak perlu merancang strategi"
+          ],
+          "a": 0,
+          "x": "[C5] Kepelbagaian perlu diselaraskan dengan objektif dan strategi pembelajaran."
+        },
+        {
+          "q": "Apakah hubungan antara objektif pembelajaran dan pemilihan pendekatan, strategi, kaedah serta teknik?",
+          "o": [
+            "Objektif tidak berkaitan dengan pengajaran",
+            "Objektif menjadi asas pemilihan semua tahap perancangan pengajaran",
+            "Teknik menentukan objektif",
+            "Pendekatan menggantikan objektif"
+          ],
+          "a": 1,
+          "x": "[C4] Semua tahap perancangan perlu selaras dengan objektif pembelajaran."
+        },
+        {
+          "q": "Apakah perbezaan pendekatan bersepadu dan tematik?",
+          "o": [
+            "Bersepadu hanya untuk matematik, tematik hanya untuk bahasa",
+            "Kedua-duanya menolak tema",
+            "Bersepadu menggabungkan mata pelajaran, tematik menstruktur pembelajaran berpaksikan tema",
+            "Kedua-duanya tidak melibatkan mata pelajaran"
+          ],
+          "a": 2,
+          "x": "[C4] Bersepadu menekankan penggabungan ilmu, tematik menekankan struktur berpaksikan tema."
+        },
+        {
+          "q": "Mengapakah pendekatan bersepadu sesuai untuk murid sekolah rendah?",
+          "o": [
+            "Kerana murid tidak perlu belajar subjek",
+            "Kerana guru tidak perlu merancang",
+            "Kerana pentaksiran tidak diperlukan",
+            "Kerana dunia murid bersifat holistik dan pembelajaran lebih bermakna apabila dikaitkan dengan kehidupan"
+          ],
+          "a": 3,
+          "x": "[C4] Pembelajaran bersepadu selaras dengan cara murid memahami dunia secara menyeluruh."
+        },
+        {
+          "q": "Apakah ciri tema yang berkesan dalam pendekatan tematik?",
+          "o": [
+            "Tema berkaitan kehidupan murid dan boleh menyepadukan pelbagai hasil pembelajaran",
+            "Tema terlalu abstrak dan tidak berkaitan murid",
+            "Tema hanya melibatkan satu fakta",
+            "Tema tidak memerlukan aktiviti"
+          ],
+          "a": 0,
+          "x": "[C4] Tema yang bermakna menghubungkan pengalaman murid dengan pelbagai hasil pembelajaran."
+        },
+        {
+          "q": "Bagaimanakah guru boleh merancang tema merentas mata pelajaran?",
+          "o": [
+            "Memilih aktiviti secara rawak",
+            "Menetapkan tema, hasil pembelajaran dan aktiviti bersepadu sebelum melaksanakan",
+            "Mengabaikan hasil pembelajaran",
+            "Mengasingkan setiap subjek tanpa tema"
+          ],
+          "a": 1,
+          "x": "[C5] Perancangan tema perlu bermula dengan hasil pembelajaran dan aktiviti yang selaras."
+        },
+        {
+          "q": "Apakah risiko pendekatan tematik jika tema terlalu luas?",
+          "o": [
+            "Murid pasti lebih fokus",
+            "Guru tidak perlu merancang",
+            "Pembelajaran boleh cetek dan hasil pembelajaran tidak tercapai",
+            "Pentaksiran menjadi lebih mudah"
+          ],
+          "a": 2,
+          "x": "[C5] Tema yang terlalu luas menyukarkan pemfokusan dan pencapaian hasil pembelajaran."
+        },
+        {
+          "q": "Bagaimanakah pentaksiran dalam pendekatan bersepadu dijalankan?",
+          "o": [
+            "Hanya melalui satu ujian bertulis",
+            "Tanpa sebarang bukti",
+            "Hanya berdasarkan kehadiran",
+            "Secara menyeluruh merangkumi pengetahuan, kemahiran dan sikap"
+          ],
+          "a": 3,
+          "x": "[C4] Pentaksiran bersepadu menilai pembelajaran secara holistik."
+        },
+        {
+          "q": "Seorang guru menyepadukan Sains, Bahasa dan Matematik dalam tema Air. Apakah kelebihan utama?",
+          "o": [
+            "Murid melihat kaitan antara ilmu dan pembelajaran menjadi lebih bermakna",
+            "Murid belajar subjek secara berasingan",
+            "Guru tidak perlu merancang",
+            "Pentaksiran tidak diperlukan"
+          ],
+          "a": 0,
+          "x": "[C4] Penyepaduan ilmu membantu murid memahami hubungan antara bidang pembelajaran."
+        },
+        {
+          "q": "Apakah cabaran melaksanakan pendekatan bersepadu dari segi masa dan sumber?",
+          "o": [
+            "Tiada cabaran langsung",
+            "Guru memerlukan perancangan teliti dan bahan yang mencukupi",
+            "Murid tidak perlu terlibat",
+            "Guru tidak memerlukan bahan"
+          ],
+          "a": 1,
+          "x": "[C5] Pendekatan bersepadu menuntut penyelarasan dan sumber yang mencukupi."
+        },
+        {
+          "q": "Mengapakah murid mungkin lebih berminat dengan pembelajaran tematik?",
+          "o": [
+            "Kerana tiada objektif pembelajaran",
+            "Kerana guru tidak perlu mengajar",
+            "Kerana tema berkaitan kehidupan dan aktiviti lebih bermakna serta bersepadu",
+            "Kerana pentaksiran dihapuskan"
+          ],
+          "a": 2,
+          "x": "[C4] Kaitan dengan kehidupan menjadikan pembelajaran tematik lebih relevan dan menarik."
+        },
+        {
+          "q": "Apakah kesan jika aktiviti tematik tidak dikaitkan dengan hasil pembelajaran?",
+          "o": [
+            "Pembelajaran pasti lebih berkesan",
+            "Murid pasti mencapai objektif",
+            "Guru tidak perlu menilai",
+            "Aktiviti mungkin menyeronokkan tetapi tidak menyumbang kepada pembelajaran yang disasarkan"
+          ],
+          "a": 3,
+          "x": "[C5] Aktiviti perlu dikaitkan dengan hasil pembelajaran supaya tidak menjadi hiburan semata-mata."
+        },
+        {
+          "q": "Apakah ciri utama pendekatan induktif?",
+          "o": [
+            "Bermula dengan contoh khusus kemudian membimbing murid membuat generalisasi",
+            "Bermula dengan definisi umum kemudian memberi contoh",
+            "Bermula dengan ujian akhir",
+            "Bermula dengan hafalan rumus"
+          ],
+          "a": 0,
+          "x": "[C4] Induktif bergerak daripada contoh khusus kepada konsep atau generalisasi."
+        },
+        {
+          "q": "Apakah ciri utama pendekatan deduktif?",
+          "o": [
+            "Bermula dengan contoh khusus kemudian membuat generalisasi",
+            "Bermula dengan konsep umum kemudian memberi contoh dan latihan aplikasi",
+            "Bermula dengan permainan tanpa konsep",
+            "Bermula dengan refleksi perasaan"
+          ],
+          "a": 1,
+          "x": "[C4] Deduktif bermula dengan konsep atau peraturan umum sebelum aplikasi."
+        },
+        {
+          "q": "Seorang guru memberi contoh segi tiga sebelum menerangkan ciri. Pendekatan apakah ini?",
           "o": [
             "Deduktif",
+            "Eklektik",
             "Induktif",
-            "Bersepadu",
-            "Tematik"
+            "Behavioral"
           ],
-          "a": 1,
-          "x": "Murid membina konsep daripada contoh khusus ialah induktif."
+          "a": 2,
+          "x": "[C4] Pembelajaran bermula dengan contoh khusus sebelum generalisasi ialah induktif."
         },
         {
-          "q": "Guru memperkenalkan rumus luas terlebih dahulu, kemudian murid menggunakannya dalam soalan. Ini ialah pendekatan...",
+          "q": "Seorang guru menerangkan rumus dahulu kemudian memberi latihan. Pendekatan apakah ini?",
           "o": [
             "Induktif",
-            "Bersepadu",
-            "Deduktif",
-            "Tematik"
-          ],
-          "a": 2,
-          "x": "Rumus umum dahulu kemudian aplikasi ialah deduktif."
-        },
-        {
-          "q": "Pendekatan eklektik bermaksud guru...",
-          "o": [
-            "Menggunakan satu pendekatan sahaja selamanya",
-            "Tidak merancang pengajaran",
-            "Menolak semua pendekatan",
-            "Menggabungkan unsur pendekatan mengikut keperluan dan kesesuaian"
-          ],
-          "a": 3,
-          "x": "Eklektik menggabungkan pendekatan mengikut keperluan."
-        },
-        {
-          "q": "Strategi berpusatkan guru bermaksud guru...",
-          "o": [
-            "Bersikap pasif sahaja",
-            "Menyerahkan sepenuhnya kepada murid",
-            "Menjadi sumber dan pengarah dengan penerangan, soal jawab dan demonstrasi",
-            "Tidak terlibat langsung"
-          ],
-          "a": 2,
-          "x": "Strategi berpusatkan guru menekankan penerangan, soal jawab dan demonstrasi oleh guru."
-        },
-        {
-          "q": "Strategi berpusatkan murid bermaksud murid...",
-          "o": [
-            "Duduk diam mendengar sahaja",
-            "Menjadi pelaku utama melalui aktiviti dan penerokaan",
-            "Menunggu arahan sahaja",
-            "Menghafal tanpa berfikir"
-          ],
-          "a": 1,
-          "x": "Strategi berpusatkan murid menjadikan murid pelaku utama pembelajaran."
-        },
-        {
-          "q": "Strategi berpusatkan bahan bermaksud tumpuan pembelajaran ialah...",
-          "o": [
-            "Hukuman guru",
-            "Jadual sekolah",
-            "Bahan, media atau teknologi seperti modul dan stesen pembelajaran",
-            "Peperiksaan akhir"
-          ],
-          "a": 2,
-          "x": "Bahan, media dan teknologi menjadi tumpuan strategi berpusatkan bahan."
-        },
-        {
-          "q": "Strategi berpusatkan tugasan bermaksud pembelajaran distrukturkan di sekeliling...",
-          "o": [
-            "Ceramah guru sahaja",
-            "Hafalan sahaja",
-            "Rehat kelas",
-            "Tugasan atau projek yang mempunyai hasil yang jelas"
-          ],
-          "a": 3,
-          "x": "Tumpuan strategi berpusatkan tugasan ialah tugasan dengan hasil jelas."
-        },
-        {
-          "q": "Guru menunjukkan langkah memegang pensel satu demi satu dan murid meniru. Dari segi strategi, ini ialah strategi berpusatkan...",
-          "o": [
-            "Guru",
-            "Murid",
-            "Bahan",
-            "Tugasan"
-          ],
-          "a": 0,
-          "x": "Demonstrasi guru sebagai sumber dan pengarah ialah strategi berpusatkan guru."
-        },
-        {
-          "q": "Murid menggunakan modul kad bunyi dan belajar mengikut kadar sendiri di stesen. Dari segi strategi, ini ialah strategi berpusatkan...",
-          "o": [
-            "Guru",
-            "Bahan",
-            "Murid semata-mata",
-            "Tugasan"
-          ],
-          "a": 1,
-          "x": "Modul dan stesen sebagai tumpuan ialah strategi berpusatkan bahan."
-        },
-        {
-          "q": "Pembelajaran berasaskan projek ialah kaedah yang...",
-          "o": [
-            "Menghasilkan produk atau penyelesaian dalam tempoh tertentu",
-            "Menghafal definisi sahaja",
-            "Menyalin nota guru",
-            "Menjawab ujian sahaja"
-          ],
-          "a": 0,
-          "x": "Projek menghasilkan produk atau penyelesaian nyata."
-        },
-        {
-          "q": "Pembelajaran berasaskan inkuiri bermula dengan...",
-          "o": [
-            "Jawapan guru",
-            "Hukuman",
-            "Buku teks sahaja",
-            "Persoalan atau masalah yang disiasat murid dengan pengumpulan data"
-          ],
-          "a": 3,
-          "x": "Inkuiri bermula dengan persoalan dan penyiasatan data."
-        },
-        {
-          "q": "Pembelajaran terbeza menyesuaikan...",
-          "o": [
-            "Kandungan, proses, produk dan sokongan mengikut tahap, minat dan profil murid",
-            "Jadual sekolah sahaja",
-            "Pakaian seragam",
-            "Warna kelas"
-          ],
-          "a": 0,
-          "x": "Terbeza menyesuaikan sokongan mengikut keperluan individu murid."
-        },
-        {
-          "q": "Murid menyiasat faktor cahaya dan air terhadap pertumbuhan tumbuhan. Kaedah ini ialah pembelajaran berasaskan...",
-          "o": [
-            "Projek",
-            "Inkuiri",
-            "Terbeza",
-            "Hafalan"
-          ],
-          "a": 1,
-          "x": "Menyiasat dengan data ialah ciri inkuiri."
-        },
-        {
-          "q": "Murid menghasilkan poster kitar semula untuk pameran sekolah. Kaedah ini ialah pembelajaran berasaskan...",
-          "o": [
-            "Inkuiri",
-            "Terbeza",
-            "Projek",
-            "Ceramah"
-          ],
-          "a": 2,
-          "x": "Menghasilkan produk nyata ialah pembelajaran berasaskan projek."
-        },
-        {
-          "q": "Guru menyediakan bahan bacaan pada tiga tahap berbeza dalam kelas yang sama. Kaedah ini ialah pembelajaran...",
-          "o": [
-            "Projek",
-            "Inkuiri",
             "Tematik",
-            "Terbeza"
+            "Inkuiri",
+            "Deduktif"
           ],
           "a": 3,
-          "x": "Bahan pada tahap berbeza ialah pembelajaran terbeza."
+          "x": "[C4] Bermula dengan rumus umum kemudian aplikasi ialah deduktif."
         },
         {
-          "q": "Teknik sumbangsaran ialah teknik yang...",
+          "q": "Apakah kelebihan pendekatan induktif?",
           "o": [
-            "Murid menjana idea secara bebas sebelum idea dinilai",
-            "Guru bercerita sahaja",
-            "Murid meniru langkah guru",
-            "Murid bermain bebas"
+            "Murid membina kefahaman melalui penemuan dan pengalaman sendiri",
+            "Murid hanya menghafal rumus",
+            "Guru tidak perlu membimbing",
+            "Pembelajaran sentiasa lebih cepat"
           ],
           "a": 0,
-          "x": "Sumbangsaran menggalakkan penjanaan idea bebas dahulu."
+          "x": "[C5] Induktif menyokong penemuan dan kefahaman mendalam melalui pengalaman."
         },
         {
-          "q": "Teknik simulasi ialah teknik yang...",
+          "q": "Apakah kelemahan pendekatan induktif?",
           "o": [
-            "Meniru situasi sebenar dalam persekitaran terkawal",
-            "Menghafal fakta",
-            "Menulis karangan sahaja",
-            "Membaca senyap"
+            "Ia tidak memerlukan contoh",
+            "Ia mengambil masa lebih panjang dan memerlukan bimbingan yang teliti",
+            "Ia menjamin pembelajaran pantas",
+            "Ia tidak melibatkan murid"
           ],
           "a": 1,
-          "x": "Simulasi meniru situasi sebenar secara terkawal."
+          "x": "[C5] Penemuan melalui contoh memerlukan masa dan bimbingan yang mencukupi."
         },
         {
-          "q": "Teknik main peranan paling melatih...",
+          "q": "Apakah kelebihan pendekatan deduktif?",
           "o": [
-            "Empati dan kemahiran sosial melalui lakonan watak",
-            "Kiraan pantas",
-            "Ejaan sahaja",
-            "Ingatan fakta"
+            "Ia menjamin kefahaman mendalam tanpa contoh",
+            "Ia tidak memerlukan latihan",
+            "Ia efisien untuk menyampaikan kandungan yang sistematik",
+            "Ia hanya sesuai untuk permainan"
           ],
           "a": 2,
-          "x": "Main peranan melatih empati dan kemahiran sosial."
+          "x": "[C5] Deduktif boleh menyampaikan kandungan tersusun dengan lebih efisien."
         },
         {
-          "q": "Teknik demonstrasi ialah guru...",
+          "q": "Apakah risiko pendekatan deduktif?",
           "o": [
-            "Menunjukkan proses atau kemahiran secara langkah demi langkah",
-            "Meninggalkan kelas",
-            "Menguji sahaja",
-            "Menghukum murid"
+            "Murid pasti lebih kreatif",
+            "Guru tidak perlu memberi contoh",
+            "Pembelajaran sentiasa bermakna",
+            "Pembelajaran boleh menjadi hafalan jika contoh tidak mencukupi"
           ],
           "a": 3,
-          "x": "Demonstrasi menunjukkan langkah satu demi satu."
+          "x": "[C5] Tanpa contoh yang mencukupi, murid mungkin menghafal konsep tanpa memahami."
         },
         {
-          "q": "Teknik bercerita membantu murid...",
+          "q": "Mengapakah pendekatan eklektik sesuai untuk guru profesional?",
           "o": [
-            "Mengingat kandungan melalui naratif yang menarik",
-            "Mengira pantas",
-            "Menulis tanpa berfikir",
-            "Menghafal tanpa faham"
+            "Kerana guru boleh menggabungkan pendekatan mengikut kesesuaian topik dan murid",
+            "Kerana guru tidak perlu memilih pendekatan",
+            "Kerana semua topik memerlukan pendekatan yang sama",
+            "Kerana eklektik menolak contoh"
           ],
           "a": 0,
-          "x": "Bercerita menyampaikan kandungan melalui naratif yang menarik."
+          "x": "[C4] Eklektik membolehkan guru menyesuaikan pendekatan dengan keperluan pembelajaran."
         },
         {
-          "q": "Pemilihan pendekatan, strategi, kaedah dan teknik yang baik hendaklah...",
+          "q": "Seorang guru menggunakan induktif untuk konsep baharu dan deduktif untuk latihan pengukuhan. Apakah pendekatan ini?",
           "o": [
-            "Mengikut trend tanpa objektif",
-            "Selaras dengan objektif, tahap murid, kandungan, sumber dan masa yang tersedia",
-            "Sama untuk semua topik",
-            "Ditetapkan oleh murid sahaja"
+            "Induktif sahaja",
+            "Eklektik",
+            "Deduktif sahaja",
+            "Tematik sahaja"
           ],
           "a": 1,
-          "x": "Gabungan yang baik selaras dengan objektif, murid, kandungan, sumber dan masa."
+          "x": "[C4] Gabungan induktif dan deduktif mengikut keperluan ialah pendekatan eklektik."
+        },
+        {
+          "q": "Bagaimanakah guru boleh memilih antara induktif dan deduktif?",
+          "o": [
+            "Berdasarkan warna bilik darjah",
+            "Berdasarkan bilangan kerusi",
+            "Berdasarkan objektif, tahap murid, sifat kandungan dan masa yang tersedia",
+            "Berdasarkan jenama buku teks"
+          ],
+          "a": 2,
+          "x": "[C5] Pemilihan pendekatan perlu mengambil kira objektif, murid, kandungan dan masa."
+        },
+        {
+          "q": "Apakah kesan jika pendekatan deduktif digunakan tanpa contoh yang mencukupi?",
+          "o": [
+            "Murid pasti lebih faham",
+            "Murid tidak memerlukan contoh",
+            "Pembelajaran menjadi lebih bermakna",
+            "Murid mungkin menghafal rumus tanpa memahami penggunaannya"
+          ],
+          "a": 3,
+          "x": "[C5] Contoh yang mencukupi diperlukan untuk memahami aplikasi konsep."
+        },
+        {
+          "q": "Apakah kesan jika pendekatan induktif digunakan untuk topik abstrak tanpa bimbingan?",
+          "o": [
+            "Murid mungkin keliru dan sukar membuat generalisasi",
+            "Murid pasti lebih faham",
+            "Topik abstrak sentiasa mudah",
+            "Guru tidak perlu membimbing"
+          ],
+          "a": 0,
+          "x": "[C5] Topik abstrak memerlukan bimbingan supaya murid dapat membuat generalisasi."
+        },
+        {
+          "q": "Bagaimanakah guru boleh menggabungkan induktif dan deduktif dalam satu pelajaran?",
+          "o": [
+            "Mulakan dengan hafalan tanpa contoh",
+            "Mulakan dengan contoh untuk membina kefahaman, kemudian tegaskan konsep dan beri latihan",
+            "Gunakan hanya satu pendekatan sepanjang pelajaran",
+            "Abaikan latihan pengukuhan"
+          ],
+          "a": 1,
+          "x": "[C5] Gabungan contoh dan penegasan konsep menyokong kefahaman serta aplikasi."
+        },
+        {
+          "q": "Apakah ciri strategi berpusatkan guru?",
+          "o": [
+            "Murid meneroka tanpa bimbingan",
+            "Guru hanya memerhati",
+            "Guru sebagai sumber dan pengarah utama melalui penerangan, soal jawab dan demonstrasi",
+            "Tiada objektif pembelajaran"
+          ],
+          "a": 2,
+          "x": "[C4] Strategi berpusatkan guru meletakkan guru sebagai pengarah utama pembelajaran."
+        },
+        {
+          "q": "Bilakah strategi berpusatkan guru paling sesuai?",
+          "o": [
+            "Apabila murid perlu meneroka sepenuhnya",
+            "Apabila tiada objektif",
+            "Apabila guru tidak hadir",
+            "Apabila kandungan baharu perlu dijelaskan dengan jelas atau kemahiran asas diajar berperingkat"
+          ],
+          "a": 3,
+          "x": "[C4] Strategi berpusatkan guru sesuai untuk penyampaian jelas dan pengajaran kemahiran asas."
+        },
+        {
+          "q": "Apakah ciri strategi berpusatkan murid?",
+          "o": [
+            "Murid menjadi pelaku utama melalui aktiviti, penerokaan dan perbincangan",
+            "Guru mengawal semua jawapan",
+            "Murid hanya mendengar",
+            "Tiada aktiviti pembelajaran"
+          ],
+          "a": 0,
+          "x": "[C4] Strategi berpusatkan murid menekankan penglibatan aktif murid."
+        },
+        {
+          "q": "Apakah peranan guru dalam strategi berpusatkan murid?",
+          "o": [
+            "Menyampaikan semua jawapan",
+            "Membimbing daripada tepi dan menyediakan sokongan",
+            "Mengawal setiap langkah murid",
+            "Mengabaikan murid"
+          ],
+          "a": 1,
+          "x": "[C4] Guru membimbing dan menyokong murid yang menjadi pelaku utama pembelajaran."
+        },
+        {
+          "q": "Apakah ciri strategi berpusatkan bahan?",
+          "o": [
+            "Guru menjadi satu-satunya sumber",
+            "Murid tidak menggunakan bahan",
+            "Bahan, media atau teknologi menjadi tumpuan pembelajaran",
+            "Tiada interaksi dengan bahan"
+          ],
+          "a": 2,
+          "x": "[C4] Strategi berpusatkan bahan menjadikan bahan atau media sebagai tumpuan pembelajaran."
+        },
+        {
+          "q": "Apakah contoh strategi berpusatkan bahan?",
+          "o": [
+            "Kuliah sehala tanpa bahan",
+            "Hukuman kepada murid",
+            "Jadual peperiksaan",
+            "Stesen pembelajaran dan modul kendiri"
+          ],
+          "a": 3,
+          "x": "[C4] Stesen pembelajaran dan modul kendiri membolehkan murid belajar melalui bahan."
+        },
+        {
+          "q": "Apakah ciri strategi berpusatkan tugasan?",
+          "o": [
+            "Pembelajaran distrukturkan di sekeliling tugasan atau projek dengan hasil jelas",
+            "Tiada tugasan diberikan",
+            "Murid hanya menghafal",
+            "Guru tidak menetapkan hasil"
+          ],
+          "a": 0,
+          "x": "[C4] Strategi berpusatkan tugasan menyusun pembelajaran di sekitar tugasan yang mempunyai hasil."
+        },
+        {
+          "q": "Mengapakah guru perlu mengimbangi keempat-empat strategi berpusatkan?",
+          "o": [
+            "Kerana hanya satu strategi yang sah",
+            "Kerana setiap strategi sesuai untuk objektif dan situasi yang berbeza",
+            "Kerana semua strategi sama sahaja",
+            "Kerana murid tidak memerlukan kepelbagaian"
+          ],
+          "a": 1,
+          "x": "[C5] Keseimbangan strategi membolehkan guru menyesuaikan pengajaran dengan keperluan."
+        },
+        {
+          "q": "Apakah kesan kawalan guru yang terlalu tinggi?",
+          "o": [
+            "Murid pasti lebih kreatif",
+            "Pembelajaran sentiasa lebih berkesan",
+            "Penglibatan murid berkurang dan pembelajaran mungkin kurang bermakna",
+            "Murid tidak memerlukan ruang"
+          ],
+          "a": 2,
+          "x": "[C5] Kawalan berlebihan boleh mengekang penglibatan dan pembelajaran aktif murid."
+        },
+        {
+          "q": "Apakah kesan kebebasan murid tanpa struktur?",
+          "o": [
+            "Murid pasti lebih fokus",
+            "Guru tidak perlu membimbing",
+            "Pembelajaran sentiasa bermakna",
+            "Pembelajaran boleh hilang arah dan objektif tidak tercapai"
+          ],
+          "a": 3,
+          "x": "[C5] Kebebasan tanpa struktur boleh menyebabkan aktiviti tidak terarah."
+        },
+        {
+          "q": "Seorang guru menggunakan stesen pembelajaran dan modul kendiri. Strategi apakah ini?",
+          "o": [
+            "Berpusatkan bahan",
+            "Berpusatkan guru",
+            "Berpusatkan tugasan",
+            "Berpusatkan murid sepenuhnya"
+          ],
+          "a": 0,
+          "x": "[C4] Stesen dan modul kendiri menjadikan bahan sebagai tumpuan pembelajaran."
+        },
+        {
+          "q": "Bagaimanakah guru boleh memilih strategi berdasarkan objektif?",
+          "o": [
+            "Memilih strategi secara rawak",
+            "Menyesuaikan tahap kawalan dan aktiviti dengan hasil pembelajaran yang disasarkan",
+            "Mengabaikan objektif",
+            "Menggunakan satu strategi untuk semua topik"
+          ],
+          "a": 1,
+          "x": "[C5] Strategi perlu selaras dengan hasil pembelajaran dan keperluan murid."
+        },
+        {
+          "q": "Apakah ciri pembelajaran berasaskan projek?",
+          "o": [
+            "Murid hanya mendengar penerangan",
+            "Tiada produk dihasilkan",
+            "Pembelajaran distrukturkan di sekeliling penghasilan produk atau penyelesaian dalam tempoh tertentu",
+            "Pembelajaran tanpa perancangan"
+          ],
+          "a": 2,
+          "x": "[C4] Projek menekankan penghasilan produk atau penyelesaian melalui proses pembelajaran."
+        },
+        {
+          "q": "Apakah ciri pembelajaran berasaskan inkuiri?",
+          "o": [
+            "Bermula dengan hafalan definisi",
+            "Murid hanya menyalin nota",
+            "Tiada persoalan dikemukakan",
+            "Bermula dengan persoalan atau masalah, kemudian murid mengumpul data dan membuat kesimpulan"
+          ],
+          "a": 3,
+          "x": "[C4] Inkuiri bermula dengan persoalan dan melibatkan penyiasatan untuk membina kesimpulan."
+        },
+        {
+          "q": "Apakah perbezaan utama projek dan inkuiri?",
+          "o": [
+            "Projek menekankan penghasilan produk, inkuiri menekankan proses penyiasatan",
+            "Projek menekankan hafalan, inkuiri menekankan ganjaran",
+            "Kedua-duanya tidak melibatkan murid",
+            "Kedua-duanya hanya berpusatkan guru"
+          ],
+          "a": 0,
+          "x": "[C5] Fokus projek ialah produk, manakala inkuiri menekankan proses penyiasatan."
+        },
+        {
+          "q": "Apakah ciri pembelajaran terbeza?",
+          "o": [
+            "Menggunakan satu kaedah untuk semua murid",
+            "Menyesuaikan kandungan, proses, produk dan sokongan mengikut kesediaan, minat dan profil murid",
+            "Mengabaikan perbezaan murid",
+            "Menyeragamkan semua tugasan"
+          ],
+          "a": 1,
+          "x": "[C4] Pembelajaran terbeza menyesuaikan pembelajaran dengan keperluan pelbagai murid."
+        },
+        {
+          "q": "Mengapakah pembelajaran terbeza penting dalam kelas pelbagai tahap?",
+          "o": [
+            "Supaya semua murid mendapat tugasan yang sama",
+            "Supaya guru tidak perlu merancang",
+            "Supaya setiap murid memperoleh cabaran dan sokongan yang sesuai",
+            "Supaya murid cepat bosan"
+          ],
+          "a": 2,
+          "x": "[C5] Penyesuaian membolehkan setiap murid belajar pada tahap yang sesuai."
+        },
+        {
+          "q": "Seorang guru menyediakan bahan bacaan berbeza tahap. Kaedah apakah ini?",
+          "o": [
+            "Pembelajaran berasaskan projek",
+            "Pembelajaran berasaskan inkuiri",
+            "Pendekatan deduktif",
+            "Pembelajaran terbeza"
+          ],
+          "a": 3,
+          "x": "[C4] Bahan berbeza tahap ialah contoh penyesuaian dalam pembelajaran terbeza."
+        },
+        {
+          "q": "Seorang guru memulakan dengan persoalan dan murid mengumpul data. Kaedah apakah ini?",
+          "o": [
+            "Pembelajaran berasaskan inkuiri",
+            "Pembelajaran berasaskan projek",
+            "Pembelajaran terbeza",
+            "Kuliah sehala"
+          ],
+          "a": 0,
+          "x": "[C4] Persoalan dan pengumpulan data ialah ciri pembelajaran berasaskan inkuiri."
+        },
+        {
+          "q": "Seorang guru menetapkan penghasilan produk dalam tempoh tertentu. Kaedah apakah ini?",
+          "o": [
+            "Pembelajaran berasaskan inkuiri",
+            "Pembelajaran berasaskan projek",
+            "Pembelajaran terbeza",
+            "Pendekatan deduktif"
+          ],
+          "a": 1,
+          "x": "[C4] Penghasilan produk dalam tempoh tertentu ialah ciri pembelajaran berasaskan projek."
+        },
+        {
+          "q": "Apakah cabaran utama pembelajaran berasaskan projek?",
+          "o": [
+            "Tiada cabaran langsung",
+            "Murid tidak perlu bekerjasama",
+            "Memastikan murid kekal fokus, bekerjasama dan mencapai hasil dalam masa yang ditetapkan",
+            "Guru tidak perlu memantau"
+          ],
+          "a": 2,
+          "x": "[C5] Projek memerlukan pengurusan masa, kerjasama dan pemantauan yang teliti."
+        },
+        {
+          "q": "Bagaimanakah guru boleh memantau kemajuan dalam pembelajaran projek?",
+          "o": [
+            "Menunggu sehingga projek selesai",
+            "Mengabaikan proses",
+            "Menilai hanya keriuhan kumpulan",
+            "Menyemak peringkat kerja, memberi maklum balas dan menggunakan rubrik"
+          ],
+          "a": 3,
+          "x": "[C5] Pemantauan berperingkat dan rubrik membantu memastikan projek berjalan mengikut hala tuju."
+        },
+        {
+          "q": "Apakah kesan jika rubrik tidak disediakan dalam projek?",
+          "o": [
+            "Murid mungkin tidak jelas tentang jangkaan dan penilaian menjadi tidak konsisten",
+            "Murid pasti lebih kreatif",
+            "Penilaian menjadi lebih adil",
+            "Guru tidak perlu menilai"
+          ],
+          "a": 0,
+          "x": "[C5] Rubrik memperjelas jangkaan dan menyokong penilaian yang konsisten."
+        },
+        {
+          "q": "Bagaimanakah pembelajaran terbeza boleh dilaksanakan tanpa menambah beban guru secara berlebihan?",
+          "o": [
+            "Menyediakan bahan berbeza untuk setiap murid setiap hari",
+            "Menggunakan bahan dan tugasan berperingkat yang boleh diguna semula serta sokongan rakan",
+            "Mengabaikan perbezaan murid",
+            "Menyeragamkan semua tugasan"
+          ],
+          "a": 1,
+          "x": "[C5] Bahan berperingkat dan sokongan rakan menjadikan pembelajaran terbeza lebih mampan."
+        },
+        {
+          "q": "Apakah tujuan sumbangsaran?",
+          "o": [
+            "Menghukum murid yang salah",
+            "Menilai idea serta-merta",
+            "Menggalakkan murid menjana idea secara bebas sebelum idea dinilai",
+            "Mengurangkan penglibatan murid"
+          ],
+          "a": 2,
+          "x": "[C4] Sumbangsaran memberi ruang menjana idea tanpa penilaian awal."
+        },
+        {
+          "q": "Apakah perbezaan simulasi dan main peranan?",
+          "o": [
+            "Simulasi melibatkan lakonan, main peranan meniru situasi",
+            "Kedua-duanya sama sahaja",
+            "Kedua-duanya tidak melibatkan murid",
+            "Simulasi meniru situasi sebenar, main peranan melibatkan lakonan watak"
+          ],
+          "a": 3,
+          "x": "[C5] Simulasi menekankan situasi sebenar, manakala main peranan menekankan watak."
+        },
+        {
+          "q": "Bilakah demonstrasi paling sesuai digunakan?",
+          "o": [
+            "Apabila guru perlu menunjukkan proses atau kemahiran langkah demi langkah",
+            "Apabila murid perlu meneroka tanpa contoh",
+            "Apabila tiada kemahiran diajar",
+            "Apabila guru tidak hadir"
+          ],
+          "a": 0,
+          "x": "[C5] Demonstrasi sesuai untuk menunjukkan proses atau kemahiran secara jelas."
+        },
+        {
+          "q": "Apakah manfaat bercerita untuk murid sekolah rendah?",
+          "o": [
+            "Menggantikan semua aktiviti pembelajaran",
+            "Membantu murid memahami dan mengingati kandungan melalui naratif menarik",
+            "Mengurangkan kefahaman murid",
+            "Menghalang penglibatan murid"
+          ],
+          "a": 1,
+          "x": "[C4] Naratif membantu murid menghubungkan kandungan dengan pengalaman secara menarik."
+        },
+        {
+          "q": "Mengapakah teknik bermain sesuai untuk murid sekolah rendah?",
+          "o": [
+            "Ia tidak memerlukan objektif",
+            "Ia mengurangkan pembelajaran",
+            "Ia menjadikan pembelajaran menyeronokkan dan selaras dengan sifat semula jadi murid",
+            "Ia hanya sesuai untuk orang dewasa"
+          ],
+          "a": 2,
+          "x": "[C4] Bermain menyokong pembelajaran aktif dan menyeronokkan bagi murid muda."
+        },
+        {
+          "q": "Seorang guru menggunakan simulasi untuk situasi kecemasan. Apakah kelebihan teknik ini?",
+          "o": [
+            "Murid menghadapi risiko sebenar",
+            "Murid tidak perlu berfikir",
+            "Guru tidak perlu membimbing",
+            "Murid dapat berlatih membuat keputusan dalam persekitaran terkawal"
+          ],
+          "a": 3,
+          "x": "[C5] Simulasi membolehkan latihan keputusan dalam situasi selamat dan terkawal."
+        },
+        {
+          "q": "Bagaimanakah guru boleh memilih teknik yang selaras dengan objektif?",
+          "o": [
+            "Menentukan hasil pembelajaran dahulu, kemudian memilih teknik yang menyokong pencapaiannya",
+            "Memilih teknik secara rawak",
+            "Mengabaikan hasil pembelajaran",
+            "Menggunakan satu teknik untuk semua objektif"
+          ],
+          "a": 0,
+          "x": "[C5] Teknik perlu dipilih berdasarkan hasil pembelajaran yang ingin dicapai."
+        },
+        {
+          "q": "Apakah prinsip utama pemilihan pendekatan, strategi, kaedah dan teknik?",
+          "o": [
+            "Pilih yang paling popular sahaja",
+            "Semua tahap perlu selaras dengan objektif, tahap murid, kandungan, sumber dan masa",
+            "Gunakan satu pendekatan sepanjang tahun",
+            "Abaikan tahap murid"
+          ],
+          "a": 1,
+          "x": "[C5] Keselarasan semua tahap perancangan dengan konteks pembelajaran ialah prinsip utama."
         }
-      ]
+      ],
+      "quizCount": 30
     },
     {
       "week": 4,
